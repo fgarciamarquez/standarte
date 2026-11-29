@@ -29,6 +29,7 @@ jobs:
             i=$((i+1)); n=$(printf '%02d' $i)
             code=$(curl -sSL -A "$UA" --max-time 60 -o "fuentes/$n.bin" -w '%{http_code} %{content_type}' "$u" || echo "000 error")
             echo "$n  $code  $u" | tee -a fuentes/indice.txt
+            touch "fuentes/$n.bin"
             if head -c 4 "fuentes/$n.bin" | grep -q '%PDF'; then
               pdftotext -layout "fuentes/$n.bin" "fuentes/$n.txt" || true
               { echo; echo "----- (sin maquetación) -----"; pdftotext -raw "fuentes/$n.bin" - || true; } >> "fuentes/$n.txt"
@@ -42,6 +43,7 @@ jobs:
           t = '\n'.join(re.sub(r'[ \t]+', ' ', l).strip() for l in t.splitlines())
           open(sys.argv[2], 'w', encoding='utf-8').write(re.sub(r'\n{3,}', '\n\n', t))
           PY
+            [ -f "fuentes/$n.txt" ] || echo "(sin contenido legible)" > "fuentes/$n.txt"
             fi
             { echo "### $u"; echo; cat "fuentes/$n.txt" 2>/dev/null; } > "fuentes/$n.md"
             rm -f "fuentes/$n.bin" "fuentes/$n.txt"
