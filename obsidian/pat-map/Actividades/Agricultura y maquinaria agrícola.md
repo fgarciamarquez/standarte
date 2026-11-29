@@ -2,7 +2,7 @@
 tipo: actividad
 clave: agricultura-maquinaria
 sector: "Agroalimentario y Naturaleza"
-n_ferias: 38
+n_ferias: 39
 ---
 # Agricultura y maquinaria agrícola
 
@@ -21,6 +21,7 @@ Actividad del sector [[Agroalimentario y Naturaleza]].
 - [[Congreso Internacional de Frutos Rojos]]
 - [[EXPO Agritech Málaga]]
 - [[ExpoCalamocha]]
+- [[Expobiomasa]]
 - [[Expolevante]]
 - [[Expoliva]]
 - [[Expovicaman]]

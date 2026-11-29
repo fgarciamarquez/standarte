@@ -2,7 +2,7 @@
 tipo: actividad
 clave: energia
 sector: "Industria y Logística"
-n_ferias: 20
+n_ferias: 21
 ---
 # Energía
 
@@ -19,6 +19,7 @@ Actividad del sector [[Industria y Logística]].
 - [[Elec Expo]]
 - [[Ener Event]]
 - [[EnerGaïa]]
+- [[Expobiomasa]]
 - [[Genera]]
 - [[Lisbon Energy Summit & Exhibition]]
 - [[MATELEC]]
