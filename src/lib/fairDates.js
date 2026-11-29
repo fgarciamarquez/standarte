@@ -73,6 +73,8 @@ export const fairDates = {
   'stand-habitat-valencia': { start: '2026-09-28', end: '2026-10-01', cadence: 'annual', source: 'https://www.feriahabitatvalencia.com/' },
   'stand-textilhogar-valencia': { start: '2026-09-28', end: '2026-10-01', cadence: 'annual', source: 'https://www.textilhogar.com/' },
   'stand-aerospace-test-development-show-toulouse': { start: '2026-09-29', end: '2026-09-30', cadence: 'annual', source: 'https://aerotestdevelopmentshow.com/' },
+  // Bienal (años impares): 15.ª edición del 6 al 8 de mayo de 2025; la de 2027, del 28 al 30 de septiembre.
+  'stands-expobiomasa-valladolid': { start: '2027-09-28', end: '2027-09-30', cadence: 'biennial', source: 'https://www.expobiomasa.com/' },
   'stand-salon-gas-renovable-valladolid': { start: '2026-09-29', end: '2026-09-30', cadence: 'annual', source: 'https://www.salondelgasrenovable.com/en/' },
   'stand-feria-internacional-ganadera-zafra': { start: '2026-10-01', end: '2026-10-06', cadence: 'annual', source: 'https://fig.zafra.es/' },
   'stand-san-diego-comic-con-malaga': { start: '2026-10-01', end: '2026-10-04', cadence: 'annual', source: 'https://sandiegocomicconmalaga.com/' },

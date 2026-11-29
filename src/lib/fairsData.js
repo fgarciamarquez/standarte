@@ -2233,6 +2233,13 @@ export const fairsData = [
     "sector": "Turismo y Hostelería"
   },
   {
+    "name": "Expobiomasa",
+    "country": "es",
+    "slug": "stands-expobiomasa-valladolid",
+    "city": "Valladolid",
+    "sector": "Industria y Logística"
+  },
+  {
     "name": "Salón del Gas Renovable",
     "country": "es",
     "slug": "stand-salon-gas-renovable-valladolid",

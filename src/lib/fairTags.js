@@ -393,6 +393,7 @@ export const fairActivities = {
   "stand-coleccionismo-emerita-augusta-merida": ["cultura-arte"],
   "stand-feturex-merida": ["turismo"],
   "stand-salon-gas-renovable-valladolid": ["energia"],
+  "stands-expobiomasa-valladolid": ["energia", "agricultura-maquinaria"],
   "stand-genera-madrid": ["energia"],
   "stand-solar-storage-live-espana-valencia": ["energia"],
   "stands-anecorm-valencia": ["congreso-medico"],

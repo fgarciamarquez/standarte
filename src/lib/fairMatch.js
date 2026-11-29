@@ -38,6 +38,8 @@ export const fairAliases = {
   // El caso que destapó todo: la ficha es de la feria comercial, pero lo que se busca es
   // el congreso y, sobre todo, la sigla de la Orden.
   // Alta 15/11/2026. «AMT» ya está en el nombre; su desarrollo y lo que el sector teclea, no.
+  // Alta 29/11/2026. Se escribe también separado («Expo Biomasa») y se busca por su organizador.
+  'stands-expobiomasa-valladolid': ['Expo Biomasa', 'Expo Bio Masa', 'AVEBIOM', 'feria de la biomasa', 'bioenergía Valladolid'],
   'stands-gastronomic-forum-barcelona': ['Fòrum Gastronòmic', 'Forum Gastronomic', 'Fórum Gastronómico', 'Foro Gastronómico Barcelona'],
   'stands-advanced-factories-barcelona': ['Advanced Machine Tools', 'AMT Barcelona', 'Industry 4.0 Congress', 'máquina-herramienta'],
   'stands-expodentaria-lisboa': ['OMD', 'Congresso OMD', 'Congresso da OMD', 'Ordem dos Médicos Dentistas', 'congreso dental Portugal'],
