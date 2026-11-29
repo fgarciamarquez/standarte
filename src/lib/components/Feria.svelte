@@ -1219,6 +1219,23 @@
           </div>
         </details>
 
+        <!-- Preguntas frecuentes, a la vista (29/11/2026). Hasta ahora solo viajaban en el
+             FAQPage del JSON-LD y el visitante no las veía: el usuario no encontró en la
+             ficha de Expobiomasa la pregunta de altura recién añadida. Se pintan solo en
+             las fichas con preguntas propias (fairFaqExtra) y son EXACTAMENTE las del
+             JSON-LD, para que lo marcado coincida con lo visible. -->
+        {#if faqPairs && data.fairFaq && data.fairFaq[lang] && data.fairFaq[lang].length}
+          <section class="fair-faq" id="faq">
+            <h2>{fairH2(lang, fairDisplayName, 'faqs')}</h2>
+            {#each faqPairs as [q, a]}
+              <div class="fair-faq-item">
+                <h3>{q}</h3>
+                <p>{@html a}</p>
+              </div>
+            {/each}
+          </section>
+        {/if}
+
         <!-- Línea de tiempo sectorial: sitúa esta feria y las próximas de su misma
              actividad. Cierra el cuerpo, justo antes del formulario, para que el
              visitante llegue a pedir presupuesto ya orientado en el calendario. -->
@@ -1474,6 +1491,29 @@
   /* Párrafos del bloque único (inyectados con @html, fuera del scope de Svelte). */
   .fair-unique :global(p) {
     margin-bottom: 1.5rem;
+    color: var(--text-color);
+  }
+  .fair-unique :global(h3) {
+    margin: 2rem 0 0.75rem;
+    font-size: 1.15rem;
+  }
+  .fair-unique :global(ul) {
+    margin: 0 0 1.5rem 1.25rem;
+    color: var(--text-color);
+  }
+  .fair-unique :global(li) {
+    margin-bottom: 0.5rem;
+    line-height: 1.7;
+  }
+  .fair-faq {
+    margin: 2.5rem 0;
+  }
+  .fair-faq-item h3 {
+    font-size: 1.05rem;
+    margin: 1.5rem 0 0.5rem;
+  }
+  .fair-faq-item p {
+    margin: 0;
     color: var(--text-color);
   }
   .services-list {
