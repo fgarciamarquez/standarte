@@ -20,4 +20,11 @@ Expobiomasa es la feria profesional de la bioenergía en España. La organiza AV
 
 En esta feria el stand carga con producto pesado y voluminoso: una caldera industrial, una astilladora o un palé de sacos de pellet no se colocan como un expositor de folletos. Por eso lo planteamos desde el primer plano con el peso, el acceso de la maquinaria y la potencia eléctrica que haga falta, y dejamos el producto grande en su sitio antes de cerrar el stand. Standarte, con taller propio y montadores en plantilla, diseña, fabrica y monta tu stand a medida en la Feria de Valladolid, con un único interlocutor de principio a fin.
 
-Las reglas que hay que cumplir: en la Feria de Valladolid el stand se queda en 3 m salvo que la organización apruebe el proyecto, y aun así no pasa de 6 m con el truss, con la parte alta retirada un metro de la fachada; de la estructura del pabellón solo se cuelga iluminación, y una doble planta necesita proyecto firmado por técnico competente. En Expobiomasa las calderas solo se encienden enganchadas al sistema de extracción de humos de la organización, que existe en un área concreta y con plazas limitadas que se piden con antelación: encenderlas sin conectar supone un cargo mínimo de 3.000 €. En 2025 el montaje duró cuatro días y el último no entraban vehículos a los pabellones, así que la maquinaria grande se descarga antes. Las normas detalladas de montaje de AVEBIOM (su Anexo I) se solicitan a la organización: las pedimos y diseñamos con ellas delante.
+**Normas de montaje en Expobiomasa y en la Feria de Valladolid**
+
+- **Altura:** 3 m permitidos y un mínimo de 2,9 m con suelo y paredes. Para subir más, la organización tiene que aprobar el proyecto; lo que pase de 3 m se retira un metro de la fachada y el límite es de 6 m, truss incluido.
+- **Doble planta:** proyecto firmado por técnico competente.
+- **Colgados:** de la estructura del pabellón solo se cuelga iluminación, con proyecto aprobado; elementos decorativos, nunca.
+- **Calderas encendidas:** solo conectadas al sistema de extracción de humos de la organización, que existe en un área concreta y con plazas limitadas que se piden con antelación. Encender sin conectar supone un cargo mínimo de 3.000 €.
+- **Montaje:** en 2025 duró cuatro días y el último no entraban vehículos a los pabellones, así que la maquinaria grande se descarga antes.
+- **Normas detalladas:** el Anexo I de montaje de AVEBIOM se solicita a la organización; lo pedimos y diseñamos con él delante.
