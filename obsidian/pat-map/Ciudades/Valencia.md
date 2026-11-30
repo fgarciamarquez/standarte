@@ -1,7 +1,7 @@
 ---
 tipo: ciudad
 en_mapa: true
-n_ferias: 12
+n_ferias: 13
 lat: 39.47
 lon: -0.38
 ---
@@ -14,6 +14,7 @@ Ciudad dibujada en el mapa de Pat.
 - [[Beauty Forum Valencia]]
 - [[Cevisama]]
 - [[Congreso ANECORM]]
+- [[Congreso SOCE]]
 - [[Espacio Cocina SICI]]
 - [[Eurobrico]]
 - [[Feria Hábitat València]]

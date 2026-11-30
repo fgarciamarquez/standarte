@@ -2,7 +2,7 @@
 tipo: actividad
 clave: congreso-medico
 sector: "Salud y Medicina"
-n_ferias: 15
+n_ferias: 16
 ---
 # Congreso médico
 
@@ -15,6 +15,7 @@ Actividad del sector [[Salud y Medicina]].
 - [[Congreso SECPRE (Cirugía Plástica)]]
 - [[Congreso SET (Trasplante)]]
 - [[Congreso SEdO de Alineadores]]
+- [[Congreso SOCE]]
 - [[Congreso SPCPRE (Cirurgia Plástica)]]
 - [[ESICM LIVES Lisboa]]
 - [[ESRA Congress Lisboa]]
