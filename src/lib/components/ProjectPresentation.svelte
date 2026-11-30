@@ -8,6 +8,7 @@
   import { BRAND } from '$lib/brand.js';
   import { adminAction, adminUpload, notifySend, toggleClientOption, approveProject, saveBilling, saveFairPanel, saveTestimonial } from '$lib/clientProject.js';
   import ProjectDocs from '$lib/components/ProjectDocs.svelte';
+  import ProjectTimeline from '$lib/components/ProjectTimeline.svelte';
   import RichEditor from '$lib/components/RichEditor.svelte';
   import { paymentAccounts, paymentAccountById, paymentAccountByIban } from '$lib/paymentAccounts.js';
   const dispatch = createEventDispatcher();
@@ -127,7 +128,7 @@
     fairLoading = true;
     try {
       const [a, b] = await Promise.all([import('$lib/fairsData.js'), import('$lib/fairDates.js')]);
-      fairMod = { fairs: a.fairsData, fmt: b.formatFairDates };
+      fairMod = { fairs: a.fairsData, fmt: b.formatFairDates, dates: b.fairDates || {} };
     } catch (e) { fairMod = null; } finally { fairLoading = false; }
   }
   $: if (data && (data.fair_slug || admin)) loadFairs();
@@ -139,7 +140,8 @@
   $: fairInfo = (fairMod && currentFairSlug)
     ? (() => {
         const f = fairMod.fairs.find((x) => x.slug === currentFairSlug);
-        return f ? { slug: f.slug, name: f.name, city: f.city || '', dates: fairMod.fmt(f.slug, lang) || '' } : null;
+        const d = (fairMod.dates && fairMod.dates[f.slug]) || {};
+        return f ? { slug: f.slug, name: f.name, city: f.city || '', dates: fairMod.fmt(f.slug, lang) || '', start: d.start || '', end: d.end || d.start || '' } : null;
       })()
     : null;
 
@@ -933,6 +935,18 @@
       <h2 class="pz-h2">{L.synopsis}</h2>
       <div class="pz-synopsis" class:pz-blur={demo}>{@html data.synopsis[lang]}</div>
     </section>
+  {/if}
+
+  <!-- Cronograma de hitos (30/11/2026): se activa al aprobar el proyecto. El cliente lo
+       ve en cuanto hay hitos; el equipo lo prepara aquí mismo en modo edición. -->
+  {#if approved && (admin || (data.milestones && data.milestones.length))}
+    <section class="pz-block pz-timeline-block">
+      <ProjectTimeline milestones={data.milestones || []} {lang} {admin} {token} {reload}
+        projectTitle={data.title?.[lang] || ''} projectRef={data.ref || ''} approvedAt={data.approved_at || ''}
+        fairName={fairInfo ? fairInfo.name : ''} fairStart={fairInfo ? fairInfo.start : ''} fairEnd={fairInfo ? fairInfo.end : ''} />
+    </section>
+  {:else if admin}
+    <p class="pz-drive-hint pz-timeline-off">{lang === 'en' ? 'The project schedule becomes available once the client approves the quote.' : 'El cronograma del proyecto se activa cuando el cliente aprueba el presupuesto.'}</p>
   {/if}
 
   <section class="pz-block pz-media-block">

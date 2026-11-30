@@ -360,6 +360,62 @@ if ($action === 'del_budget') {
 	pa_out(array('ok' => $ok, 'price_notified' => $ok && cpx_price_drop_notify($projectId, $antes)));
 }
 
+/* ---------- Cronograma de hitos (30/11/2026) ----------
+ * Lo pidió un cliente (31C): fechas previstas e hitos de cada etapa, lo que ya está en
+ * curso y los días en que se necesita su opinión o aprobación, todo en un solo sitio.
+ * Solo existe con el proyecto aprobado (get_client_project tampoco lo devuelve antes).
+ * Se guarda la lista ENTERA de una vez: primero se insertan las filas nuevas y solo si
+ * eso sale bien se borran las anteriores, así un fallo a medias no deja el cronograma
+ * vacío. No avisa a nadie: los avisos por cambios están apagados (CPX_CHANGE_NOTICES). */
+if ($action === 'save_milestones') {
+	$p = cpx_rows('client_projects?id=eq.' . urlencode($projectId) . '&select=approved');
+	if (empty($p) || empty($p[0]['approved'])) pa_out(array('ok' => false, 'error' => 'not_approved'));
+	$in = json_decode(isset($_POST['milestones']) && is_string($_POST['milestones']) ? $_POST['milestones'] : '', true);
+	if (!is_array($in)) pa_out(array('ok' => false, 'error' => 'bad_json'));
+	if (count($in) > 80) pa_out(array('ok' => false, 'error' => 'too_many'));
+	$phases = array('general', 'diseno', 'taller', 'contenido', 'in_situ');
+	$statuses = array('pendiente', 'en_curso', 'hecho');
+	$txt = function ($v, $max) { $v = is_string($v) ? trim(strip_tags($v)) : ''; return function_exists('mb_substr') ? mb_substr($v, 0, $max) : substr($v, 0, $max); };
+	$isDate = function ($v) { return is_string($v) && preg_match('/^\d{4}-\d{2}-\d{2}$/', $v) && checkdate((int) substr($v, 5, 2), (int) substr($v, 8, 2), (int) substr($v, 0, 4)); };
+	$rows = array(); $n = 0;
+	foreach ($in as $m) {
+		if (!is_array($m)) pa_out(array('ok' => false, 'error' => 'bad_item'));
+		$start = isset($m['start']) ? $m['start'] : '';
+		$end = isset($m['end']) && $m['end'] !== '' && $m['end'] !== null ? $m['end'] : null;
+		if (!$isDate($start)) pa_out(array('ok' => false, 'error' => 'bad_date', 'item' => $n + 1));
+		if ($end !== null && (!$isDate($end) || $end < $start)) pa_out(array('ok' => false, 'error' => 'bad_end', 'item' => $n + 1));
+		$tEs = $txt(isset($m['title_es']) ? $m['title_es'] : '', 120);
+		$tEn = $txt(isset($m['title_en']) ? $m['title_en'] : '', 120);
+		if ($tEs === '' && $tEn === '') pa_out(array('ok' => false, 'error' => 'no_title', 'item' => $n + 1));
+		$url = $txt(isset($m['media_url']) ? $m['media_url'] : '', 500);
+		if ($url !== '' && !preg_match('#^https?://#i', $url)) pa_out(array('ok' => false, 'error' => 'bad_url', 'item' => $n + 1));
+		$rows[] = array(
+			'project_id' => $projectId,
+			'phase' => in_array(isset($m['phase']) ? $m['phase'] : '', $phases, true) ? $m['phase'] : 'general',
+			'start_date' => $start, 'end_date' => $end,
+			'title_es' => $tEs !== '' ? $tEs : $tEn, 'title_en' => $tEn !== '' ? $tEn : $tEs,
+			'desc_es' => $txt(isset($m['desc_es']) ? $m['desc_es'] : '', 600),
+			'desc_en' => $txt(isset($m['desc_en']) ? $m['desc_en'] : '', 600),
+			'status' => in_array(isset($m['status']) ? $m['status'] : '', $statuses, true) ? $m['status'] : 'pendiente',
+			'client_action' => !empty($m['client_action']),
+			'media_url' => $url !== '' ? $url : null,
+			'sort_order' => ++$n,
+		);
+	}
+	$newIds = array();
+	if (!empty($rows)) {
+		$r = cpx_sb('POST', 'client_project_milestones', $rows);
+		if ((int) $r['code'] < 200 || (int) $r['code'] >= 300 || !is_array($r['body'])) pa_out(array('ok' => false, 'error' => 'insert_failed'));
+		foreach ($r['body'] as $row) { if (isset($row['id'])) $newIds[] = $row['id']; }
+		if (count($newIds) !== count($rows)) pa_out(array('ok' => false, 'error' => 'insert_partial'));
+	}
+	$del = 'client_project_milestones?project_id=eq.' . urlencode($projectId);
+	if (!empty($newIds)) $del .= '&id=not.in.(' . implode(',', $newIds) . ')';
+	$d = cpx_sb('DELETE', $del);
+	if ((int) $d['code'] < 200 || (int) $d['code'] >= 300) pa_out(array('ok' => false, 'error' => 'delete_failed', 'saved' => count($newIds)));
+	pa_out(array('ok' => true, 'count' => count($newIds)));
+}
+
 if ($action === 'add_media') {
 	$type = pa_post('type', 'image');
 	if (!in_array($type, array('image', 'video', 'model'), true)) $type = 'image';
