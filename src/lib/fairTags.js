@@ -397,6 +397,7 @@ export const fairActivities = {
   "stand-genera-madrid": ["energia"],
   "stand-solar-storage-live-espana-valencia": ["energia"],
   "stands-anecorm-valencia": ["congreso-medico"],
+  "stands-congreso-soce-valencia": ["dental", "congreso-medico"],
   "stand-lisbon-energy-summit-lisboa": ["energia","congreso-profesional"],
   "stand-sbc-summit-lisboa": ["digital-software","congreso-profesional"],
   "stand-re-plus-portugal-oporto": ["energia","congreso-profesional"],

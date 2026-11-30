@@ -2261,6 +2261,13 @@ export const fairsData = [
     "sector": "Industria y Logística"
   },
   {
+    "name": "Congreso SOCE",
+    "country": "es",
+    "slug": "stands-congreso-soce-valencia",
+    "city": "Valencia",
+    "sector": "Salud y Medicina"
+  },
+  {
     "name": "Congreso ANECORM",
     "country": "es",
     "slug": "stands-anecorm-valencia",
