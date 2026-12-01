@@ -37,22 +37,24 @@ $items = cpx_rows('client_project_budget_items?project_id=eq.' . urlencode($p['i
 $T = $L === 'en' ? array(
 	'doc' => 'QUOTATION', 'number' => 'Quotation no.: %s', 'date' => 'Date of issue: %s', 'valid' => 'Valid until: %s',
 	'client' => 'Client', 'project' => 'Project', 'th_n' => '#', 'th_concept' => 'Description', 'th_amount' => 'Amount',
-	'included' => 'Included', 'subtotal' => 'Subtotal', 'disc_default' => 'Early-decision discount', 'disc_until' => ' (until %s)',
+	'included' => 'Included', 'subtotal' => 'Subtotal', 'disc_default' => 'Early-decision discount', 'disc_until' => 'until %s',
 	'base' => 'Taxable base', 'iva' => 'VAT (%s%%)', 'irpf' => 'Personal income tax withholding (−%s%%)', 'total' => 'TOTAL',
 	'opt_on' => '(optional, included)', 'options' => 'Optional items (not included in the total)', 'opt_note' => 'They can be added when approving the quote.',
 	'desc' => 'Description', 'inc' => 'Included', 'exc' => 'Not included', 'pay' => 'Payment terms',
 	'pay_single' => 'Single payment of 100% in advance, by bank transfer.', 'pay_two' => '%s%% advance payment and %s%% on delivery of the project, by bank transfer.',
+	'accept' => 'This quotation must be accepted through the Standarte online platform, from your private project area, before its expiry date', 'accept_until' => ' (%s)',
 	'approved' => 'Quote approved on %s.', 'online' => 'This quotation reflects the project as of its date of issue. The current version is always available in your private project area at standarte.es.',
 	'issuer_id' => 'Tax ID: 34779359R', 'page' => 'Page %d of %s', 'ref_none' => '—',
 	'fname' => 'Quotation'
 ) : array(
 	'doc' => 'PRESUPUESTO', 'number' => 'Presupuesto n.º: %s', 'date' => 'Fecha de emisión: %s', 'valid' => 'Válido hasta: %s',
 	'client' => 'Cliente', 'project' => 'Proyecto', 'th_n' => 'N.º', 'th_concept' => 'Concepto', 'th_amount' => 'Importe',
-	'included' => 'Incluido', 'subtotal' => 'Subtotal', 'disc_default' => 'Descuento por pronta decisión', 'disc_until' => ' (hasta el %s)',
+	'included' => 'Incluido', 'subtotal' => 'Subtotal', 'disc_default' => 'Descuento por pronta decisión', 'disc_until' => 'hasta el %s',
 	'base' => 'Base imponible', 'iva' => 'IVA (%s %%)', 'irpf' => 'Retención IRPF (−%s %%)', 'total' => 'TOTAL',
 	'opt_on' => '(opcional, incluida)', 'options' => 'Partidas opcionales (no incluidas en el total)', 'opt_note' => 'Se pueden añadir al aprobar el presupuesto.',
 	'desc' => 'Descripción', 'inc' => 'Incluye', 'exc' => 'No incluye', 'pay' => 'Forma de pago',
 	'pay_single' => 'Pago único del 100 % por adelantado, mediante transferencia bancaria.', 'pay_two' => '%s %% de anticipo y %s %% a la entrega del proyecto, mediante transferencia bancaria.',
+	'accept' => 'La aceptación de este presupuesto debe hacerse a través de la plataforma electrónica de Standarte, desde su zona privada de proyecto, dentro de la fecha de vencimiento', 'accept_until' => ' (%s)',
 	'approved' => 'Presupuesto aprobado el %s.', 'online' => 'Este presupuesto refleja el proyecto en su fecha de emisión. La versión vigente está siempre en su zona privada de proyecto en standarte.es.',
 	'issuer_id' => 'CIF: 34779359R', 'page' => 'Página %d de %s', 'ref_none' => '—',
 	'fname' => 'Presupuesto'
@@ -226,22 +228,32 @@ $n = 0;
 foreach ($counted as $r) { $n++; $itemRow($n, $r['label'], $r['amount'] > 0 ? $eur($r['amount']) : $T['included']); }
 
 /* Totales, alineados a la derecha. */
-$totRow = function ($label, $value, $bold = false, $big = false) use ($pdf, &$y, $newPageIfNeeded) {
+$totRow = function ($label, $value, $bold = false, $big = false, $red = '') use ($pdf, &$y, $newPageIfNeeded) {
 	$h = $big ? 9 : 5.8;
 	$newPageIfNeeded($h, false);
 	if ($big) { $pdf->SetFillColor(255, 196, 0); $pdf->Rect(104, $y, 88, $h, 'F'); }
 	$pdf->SetFont('Helvetica', $bold ? 'B' : '', $big ? 11 : 9);
 	$pdf->SetXY(106, $y + ($big ? 2.2 : 1)); $pdf->Cell(52, 4.6, $pdf->t($label), 0, 0, 'L');
+	/* Coletilla en rojo detrás de la etiqueta (la fecha de vencimiento de la oferta). Si no
+	 * cabe en la misma línea, baja a una segunda línea dentro de la fila. */
+	if ($red !== '') {
+		$lw = $pdf->GetStringWidth($pdf->t($label));
+		$pdf->SetFont('Helvetica', 'B', 8.5); $pdf->SetTextColor(198, 40, 40);
+		$rw = $pdf->GetStringWidth($pdf->t($red));
+		if ($lw + 1.5 + $rw <= 44) { $pdf->SetXY(106 + $lw + 1.2, $y + 1); $pdf->Cell($rw + 1, 4.6, $pdf->t($red), 0, 0, 'L'); }
+		else { $pdf->SetXY(106, $y + 5); $pdf->Cell(52, 4.2, $pdf->t($red), 0, 0, 'L'); $h += 4.2; }
+		$pdf->SetTextColor(0, 0, 0); $pdf->SetFont('Helvetica', $bold ? 'B' : '', 9);
+	}
 	$pdf->SetXY(150, $y + ($big ? 2.2 : 1)); $pdf->Cell(39, 4.6, $pdf->t($value), 0, 0, 'R');
 	$y += $h;
 };
 $y += 2;
+$yTot = $y; $pTot = $pdf->PageNo();   // las notas van a la izquierda de los totales, a esta altura
 $totRow($T['subtotal'], $eur($subtotal), true);
 if ($disc > 0) {
 	$dl = $pick(isset($p['discount_label_es']) ? $p['discount_label_es'] : '', isset($p['discount_label_en']) ? $p['discount_label_en'] : '');
 	if ($dl === '') $dl = $T['disc_default'];
-	if ($discShown) $dl .= sprintf($T['disc_until'], $fmtDate($discShown));
-	$totRow($dl, '− ' . $eur($disc));
+	$totRow($dl, '− ' . $eur($disc), false, false, $discShown ? sprintf($T['disc_until'], $fmtDate($discShown)) : '');
 	$totRow($T['base'], $eur($base), true);
 }
 if ($ivaRate > 0) $totRow(sprintf($T['iva'], $pct($ivaRate)), '+ ' . $eur($iva));
@@ -249,10 +261,27 @@ if ($irpfRate > 0) $totRow(sprintf($T['irpf'], $pct($irpfRate)), '− ' . $eur($
 $y += 1;
 $totRow($T['total'], $eur($total), true, true);
 
-/* Nota bajo el total (fecha del documento y dónde está la versión vigente). */
+/* Notas a la IZQUIERDA de los totales (ese hueco estaba vacío): fecha del documento y
+ * dónde está la versión vigente, y cómo se acepta. Si los totales saltaron de página, van
+ * debajo de ellos. */
+$yEndTot = $y;
+$sameP = ($pdf->PageNo() === $pTot);
+$nx = $sameP ? 18 : 104; $nw = $sameP ? 80 : 88;
+$y = $sameP ? $yTot + 1 : $y + 1.5;
 $pdf->SetFont('Helvetica', '', 7.5); $pdf->SetTextColor(110, 110, 110);
-$pdf->SetXY(104, $y + 1.5); $pdf->MultiCell(88, 3.4, $pdf->t($T['online']), 0, 'L');
+$pdf->SetXY($nx, $y); $pdf->MultiCell($nw, 3.4, $pdf->t($T['online']), 0, 'L');
 $y = $pdf->GetY();
+/* Cómo se acepta (01/12/2026, petición del usuario): solo desde la plataforma y dentro del
+ * vencimiento. La fecha que se cita es la de validez de la propuesta; si no la hay, la de la
+ * oferta. Un presupuesto ya aprobado no lleva la nota. */
+if (!$approved) {
+	$until = $valid ? $valid : ($discShown ? $discShown : null);
+	$accept = $T['accept'] . ($until ? sprintf($T['accept_until'], $fmtDate($until)) : '') . '.';
+	$pdf->SetFont('Helvetica', 'B', 7.5); $pdf->SetTextColor(60, 60, 60);
+	$pdf->SetXY($nx, $y + 1.5); $pdf->MultiCell($nw, 3.4, $pdf->t($accept), 0, 'L');
+	$y = $pdf->GetY();
+}
+$y = $sameP ? max($y, $yEndTot) : $y;
 $pdf->SetTextColor(0, 0, 0);
 
 /* Opcionales no incluidas: se ven con su importe, como en la página. */
