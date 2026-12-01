@@ -294,7 +294,7 @@ if (!function_exists('cpx_key')) {
 			 * nacía (recordatorio semanal y «Sus otros proyectos» la daban por comunicada), y
 			 * arrastraba el contador de recordatorios y el último precio avisado. */
 			'client_notified_at', 'reminder_sent_at', 'reminder_count', 'price_notice_total', 'price_notice_at',
-			'last_client_visit', 'visit_notified_at', 'offer_notice_sent_at',
+			'last_client_visit', 'visit_notified_at', 'offer_notice_sent_at', 'billing_reminder_sent_at', 'billing_reminder_count',
 			'paused', 'paused_reason',
 			'billing_company', 'billing_cif', 'billing_address', 'billing_postal_code',
 			'billing_city', 'billing_country',

@@ -1,0 +1,17 @@
+name: Billing Details Reminder
+
+on:
+  schedule:
+    # 07:13 y 08:13 UTC: una de las dos cae a las 09:xx de Madrid según el horario
+    # (verano/invierno). El PHP descarta la llamada antes de las 09:00 y la columna
+    # billing_reminder_sent_at evita mandar dos avisos el mismo día.
+    - cron: '13 7,8 * * *'
+  workflow_dispatch: # Permite ejecutarlo manualmente desde GitHub
+
+jobs:
+  billing-reminder:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Disparar el recordatorio de datos de facturación en OVH
+        run: |
+          curl -sS "https://standarte.es/admin/cron_facturacion.php?token=TKN-factura-7c3e91d24a"
