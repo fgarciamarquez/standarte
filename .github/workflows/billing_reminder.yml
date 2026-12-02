@@ -2,10 +2,11 @@ name: Billing Details Reminder
 
 on:
   schedule:
-    # 07:13 y 08:13 UTC: una de las dos cae a las 09:xx de Madrid según el horario
-    # (verano/invierno). El PHP descarta la llamada antes de las 09:00 y la columna
-    # billing_reminder_sent_at evita mandar dos avisos el mismo día.
-    - cron: '13 7,8 * * *'
+    # Cada 3 horas (02/12/2026): el 02/12 GitHub no lanzó NINGUNA de las dos llamadas
+    # previstas (07:13 y 08:13 UTC) en toda la mañana, y los demás avisos llegaban con
+    # horas de retraso. Con ocho intentos al día, alguno cae en la ventana del PHP
+    # (09:00-21:00 de Madrid); billing_reminder_sent_at evita dos avisos el mismo día.
+    - cron: '13 */3 * * *'
   workflow_dispatch: # Permite ejecutarlo manualmente desde GitHub
 
 jobs:

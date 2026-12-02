@@ -23,7 +23,9 @@ if (!isset($_GET['token']) || $_GET['token'] !== 'TKN-factura-7c3e91d24a') { htt
 date_default_timezone_set('Europe/Madrid');
 $force = isset($_GET['force']) && $_GET['force'] === '1';
 $dry = isset($_GET['dry']) && $_GET['dry'] === '1';
-if (!$force && !$dry && (int) date('G') < 9) { die('fuera de ventana (Madrid ' . date('H:i') . "), nada que hacer\n"); }
+/* Ventana 09:00-21:00 de Madrid: GitHub lanza los crones con horas de retraso y a veces
+ * de madrugada; fuera de la ventana no se manda nada (02/12/2026). */
+if (!$force && !$dry && ((int) date('G') < 9 || (int) date('G') >= 21)) { die('fuera de ventana (Madrid ' . date('H:i') . "), nada que hacer\n"); }
 
 require_once __DIR__ . '/../supabase-config.php';
 require_once __DIR__ . '/client_projects_lib.php';
