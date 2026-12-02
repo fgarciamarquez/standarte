@@ -14,4 +14,4 @@ jobs:
     steps:
       - name: Disparar cron de ofertas en OVH
         run: |
-          curl -sS "https://standarte.es/admin/cron_oferta.php?token=TKN-oferta-4e7b2a9c1f"
+          curl -sS --fail-with-body -A "Standarte-cron/1.0 (GitHub Actions)" "https://standarte.es/admin/cron_oferta.php?token=TKN-oferta-4e7b2a9c1f"

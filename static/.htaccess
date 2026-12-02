@@ -1203,6 +1203,11 @@ DirectorySlash Off
   # (15/09/2026: cron_oferta.php llevaba bloqueado con 403 por esta misma regla).
   RewriteCond %{REQUEST_URI} !^/admin/cron_oferta\.php [NC]
   RewriteCond %{REQUEST_URI} !^/admin/cron_recordatorio\.php [NC]
+  # 02/12/2026: cron_seguro.php y cron_facturacion.php también llevaban bloqueados con 403
+  # (el aviso del seguro desde su alta el 23/10; GitHub daba la ejecución por buena porque
+  # curl no fallaba ante un 403). Los workflows envían además su propio User-Agent.
+  RewriteCond %{REQUEST_URI} !^/admin/cron_seguro\.php [NC]
+  RewriteCond %{REQUEST_URI} !^/admin/cron_facturacion\.php [NC]
   RewriteCond %{HTTP_USER_AGENT} (HTTrack|WebCopier|WebZIP|WebReaper|Teleport|SiteSucker|Offline\ Explorer|WebStripper|larbin|libwww-perl|python-requests|python-urllib|^Scrapy|node-fetch|^Wget|^curl) [NC]
   RewriteRule ^ - [F,L]
 

@@ -15,4 +15,4 @@ jobs:
     steps:
       - name: Disparar el recordatorio de datos de facturación en OVH
         run: |
-          curl -sS "https://standarte.es/admin/cron_facturacion.php?token=TKN-factura-7c3e91d24a"
+          curl -sS --fail-with-body -A "Standarte-cron/1.0 (GitHub Actions)" "https://standarte.es/admin/cron_facturacion.php?token=TKN-factura-7c3e91d24a"

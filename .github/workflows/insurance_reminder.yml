@@ -14,4 +14,4 @@ jobs:
     steps:
       - name: Comprobar el vencimiento de la póliza de RC en OVH
         run: |
-          curl -sS "https://standarte.es/admin/cron_seguro.php?token=TKN-seguro-9d4c7f2b60"
+          curl -sS --fail-with-body -A "Standarte-cron/1.0 (GitHub Actions)" "https://standarte.es/admin/cron_seguro.php?token=TKN-seguro-9d4c7f2b60"
