@@ -775,7 +775,7 @@ function cpx_contract_issue($projectId, $opts = array()) {
 	$h = function ($x) { return htmlspecialchars((string) $x, ENT_QUOTES, 'UTF-8'); };
 	$html = "<!DOCTYPE html><html><head><meta charset='utf-8'></head>"
 		. "<body style='font-family:Arial,sans-serif;font-size:15px;color:#222;line-height:1.6;max-width:600px;margin:0 auto;padding:20px;'>"
-		. "<p style='margin:0 0 16px;'>" . sprintf($T['mail_body'], $h($p['title_' . $lang] !== '' ? $p['title_' . $lang] : $p['ref']), $h($p['ref']), $h($code)) . "</p>"
+		. "<p style='margin:0 0 16px;'>" . sprintf($T['mail_body'], $h(!empty($p['title_' . $lang]) ? $p['title_' . $lang] : (!empty($p['title_es']) ? $p['title_es'] : $p['ref'])), $h($p['ref']), $h($code)) . "</p>"
 		/* Reemisión: el cliente ya tiene otro contrato en su correo; hay que decirle cuál vale. */
 		. ($replaces ? "<p style='margin:0 0 16px;'>" . cpx_contract_replaces_mail($replaces, $lang) . "</p>" : '')
 		. "<p style='text-align:center;margin:20px 0 0;'><a href='" . $h($url) . "' style='display:inline-block;background:#1b1b1a;color:#fff;padding:12px 24px;border-radius:6px;text-decoration:none;font-family:monospace;'>" . $h($T['mail_button']) . "</a></p>"

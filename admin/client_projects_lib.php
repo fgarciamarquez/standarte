@@ -239,15 +239,15 @@ if (!function_exists('cpx_key')) {
 
 	/* Plantilla inicial: textos que suelen repetirse en cada propuesta (basados en
 	 * el proyecto IDh). Se aplican al crear un proyecto nuevo y luego se editan
-	 * in situ en su página. */
+	 * in situ en su página.
+	 * Solo en ESPAÑOL desde el 03/12/2026: el inglés vacío hereda el español (decisión del
+	 * usuario: «lo que escribo en español es por defecto en las dos versiones»). Con la
+	 * plantilla inglesa rellena, el inglés se quedaba desfasado al cambiar el español. */
 	function cpx_default_template() {
 		return array(
 			'memoria_es' => 'Stand de madera, foamX y arquitectura textil. Suelo de tarima blanca. Mobiliario y multimedia según prototipo (configuración flexible). Diseño de murales.',
-			'memoria_en' => 'Wooden stand, foamX and textile architecture. White raised floor. Furniture and multimedia as per prototype (flexible layout). Mural design.',
 			'includes_es' => array('Diseño, planificación y validación técnica.', 'Construcción, transporte, montaje y desmontaje.', 'Mobiliario, multimedia y gráfica.'),
-			'includes_en' => array('Design, planning and technical validation.', 'Construction, transport, assembly and dismantling.', 'Furniture, multimedia and graphics.'),
 			'excludes_es' => array('Costes de acometida eléctrica y caja de luz (de la feria).', 'Costes de consumo eléctrico.'),
-			'excludes_en' => array('Electrical connection and power box costs (fair).', 'Electricity consumption costs.'),
 			'interlocutor_name' => 'Javier G. Márquez',
 			'interlocutor_role_es' => 'Director de Proyectos',
 			'interlocutor_role_en' => 'Projects Director',

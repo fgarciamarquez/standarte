@@ -443,7 +443,7 @@ function cpx_invoice_issue($projectId, $which, $number, $opts = array()) {
 	), function ($x) { return $x !== ''; }));
 	if (count($clientLines) < 2) $warnings[] = 'el cliente no dejó dirección de facturación completa';
 
-	$title = trim((string) (!empty($p['title_' . $lang]) ? $p['title_' . $lang] : $p['ref']));
+	$title = trim((string) (!empty($p['title_' . $lang]) ? $p['title_' . $lang] : (!empty($p['title_es']) ? $p['title_es'] : $p['ref'])));   // el inglés vacío hereda el español (03/12/2026)
 	$logo = __DIR__ . '/lib/logo-sello.png';
 	/* TODOS los conceptos del presupuesto aprobado, también los de 0 €: verlos en la
 	 * factura es lo que le confirma al cliente que esos servicios están incluidos. */
@@ -615,7 +615,7 @@ function cpx_invoice_issue_extra($projectId, $number, $concept, $amount, $opts =
 	), function ($x) { return $x !== ''; }));
 	if (count($clientLines) < 2) $warnings[] = 'el cliente no dejó dirección de facturación completa';
 
-	$title = trim((string) (!empty($p['title_' . $lang]) ? $p['title_' . $lang] : $p['ref']));
+	$title = trim((string) (!empty($p['title_' . $lang]) ? $p['title_' . $lang] : (!empty($p['title_es']) ? $p['title_es'] : $p['ref'])));   // el inglés vacío hereda el español (03/12/2026)
 	$logo = __DIR__ . '/lib/logo-sello.png';
 	$d = array('lang' => $lang, 'which' => 3, 'number' => $number, 'issued' => $issued, 'client' => $client, 'client_lines' => $clientLines,
 		'bank' => $bank, 'iban' => $iban, 'bic' => $bic, 'matter' => $matter, 'title' => $title,
@@ -701,7 +701,7 @@ function cpx_doc_resend($projectId, $docId) {
 
 	$lang = (isset($p['approved_lang']) && $p['approved_lang'] === 'en') ? 'en' : 'es';
 	$kindLabel = cpx_doc_kind_label($doc['kind'], $lang);
-	$title = trim((string) (!empty($p['title_' . $lang]) ? $p['title_' . $lang] : $p['ref']));
+	$title = trim((string) (!empty($p['title_' . $lang]) ? $p['title_' . $lang] : (!empty($p['title_es']) ? $p['title_es'] : $p['ref'])));   // el inglés vacío hereda el español (03/12/2026)
 	$h = function ($x) { return htmlspecialchars((string) $x, ENT_QUOTES, 'UTF-8'); };
 	$url = 'https://standarte.es/proyecto?t=' . $p['access_token'];
 	if ($lang === 'en') {
