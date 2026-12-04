@@ -514,10 +514,155 @@ curl_close($ch);
 	// El nombre y la feria vienen del formulario: se escapan antes de entrar en el HTML.
 	$ack_nombre = htmlspecialchars($form_nombre, ENT_QUOTES, 'UTF-8');
 	$ack_feria  = htmlspecialchars($form_feria, ENT_QUOTES, 'UTF-8');
+	// 04/12/2026 (petición del usuario): el acuse presenta el panel de proyecto —auditoría
+	// exhaustiva, documentación unificada y línea de tiempo de hitos, con el premontaje en
+	// taller— y enseña un cronograma de EJEMPLO como el del panel (ProjectTimeline.svelte).
+	$ack_es['panel'] = array(
+		'intro' => '<strong>Tu proyecto, bajo control en tu propio panel.</strong> Cuando trabajemos juntos tendrás un panel privado de proyecto con todo a la vista:',
+		'items' => array(
+			'<strong>Auditoría exhaustiva del proyecto.</strong> Cada partida del presupuesto, cada versión del diseño, cada aprobación y cada comentario quedan registrados y revisados, para que no se escape ningún detalle y se construya exactamente lo que apruebas.',
+			'<strong>Documentación unificada.</strong> Contrato, facturas, certificados y demás documentos del proyecto en un solo sitio, siempre disponibles y a la vista, sin tener que buscarlos en el correo.',
+			'<strong>Línea de tiempo de hitos.</strong> Verás cómo se van superando las etapas del proyecto —diseño, fabricación, <strong>premontaje en nuestro taller</strong>, montaje en la feria— y en qué fechas necesitamos tu revisión o aprobación. Debajo tienes un ejemplo tal como lo encontrarás en tu panel.'
+		),
+		'more' => '<a href="https://standarte.es/proyecto-auditado" style="color:#1a73e8;text-decoration:underline;">Más sobre el Proyecto Auditado</a>'
+	);
+	$ack_en['panel'] = array(
+		'intro' => '<strong>Your project, under control in your own panel.</strong> When we work together you will have a private project panel with everything in view:',
+		'items' => array(
+			'<strong>Thorough project audit.</strong> Every budget line, every design version, every approval and every comment is recorded and checked, so no detail is overlooked and we build exactly what you approve.',
+			'<strong>Unified documentation.</strong> Contract, invoices, certificates and all other project documents in one place, always available and in view, with no need to dig through your inbox.',
+			'<strong>Milestone timeline.</strong> You will see each stage of the project being completed —design, manufacturing, <strong>pre-assembly in our workshop</strong>, build-up at the show— and the dates when we need your review or approval. Below is an example, just as you will find it in your panel.'
+		),
+		'more' => '<a href="https://standarte.es/en/audited-project" style="color:#1a73e8;text-decoration:underline;">More about the Audited Project</a>'
+	);
 	$ack_render = function ($txt) use ($ack_nombre, $ack_feria) {
+		$li = '';
+		foreach ($txt['panel']['items'] as $it) { $li .= "<li style='margin:0 0 8px;'>" . $it . "</li>"; }
 		return "<p style='margin:0 0 14px;'>" . str_replace('{nombre}', $ack_nombre, $txt['greeting']) . "</p>"
 			 . "<p style='margin:0 0 14px;'>" . str_replace('{feria}', $ack_feria, $txt['body']) . "</p>"
+			 . "<p style='margin:0 0 8px;'>" . $txt['panel']['intro'] . "</p>"
+			 . "<ul style='margin:0 0 8px;padding-left:20px;'>" . $li . "</ul>"
+			 . "<p style='margin:0 0 14px;font-size:14px;'>" . $txt['panel']['more'] . "</p>"
 			 . "<p style='margin:0;'>" . $txt['brief'] . "</p>";
+	};
+
+	/* Cronograma de EJEMPLO para el correo. Mismos carriles, colores y estados que el panel
+	 * (ProjectTimeline.svelte: PHASE_COLOR, hecho/en curso/pendiente, ★ = necesita al
+	 * cliente, línea roja de «Hoy»), pero hecho con tablas y estilos en línea, que es lo
+	 * único que respetan Gmail y Outlook. Escala en semanas antes de la feria, no fechas,
+	 * para que el ejemplo no caduque. Datos inventados a propósito: es una muestra. */
+	$ack_timeline = function () {
+		$mix = function ($hex, $p) { // $p = proporción del color sobre blanco (0..1)
+			$c = array_map('hexdec', str_split(ltrim($hex, '#'), 2));
+			return sprintf('#%02x%02x%02x', round($c[0] * $p + 255 * (1 - $p)), round($c[1] * $p + 255 * (1 - $p)), round($c[2] * $p + 255 * (1 - $p)));
+		};
+		$cols = array(-8, -7, -6, -5, -4, -3, -2, -1, 0);
+		$todayCol = -4;
+		$lanes = array(
+			'general'   => array('#6b6b63', 'Hitos generales', 'Key milestones'),
+			'diseno'    => array('#2f6fb3', 'Diseño y documentación', 'Design and documentation'),
+			'taller'    => array('#b8860b', 'Producción en taller', 'Workshop production'),
+			'contenido' => array('#8e44ad', 'Gráfica y contenidos', 'Graphics and content'),
+			'in_situ'   => array('#2e7d32', 'Trabajo in situ', 'On-site work'),
+		);
+		// n, carril, desde, hasta, estado, necesita al cliente, título es, título en, detalle es, detalle en
+		$ms = array(
+			array(1, 'general', -8, -8, 'hecho', false, 'Aprobación del presupuesto', 'Quote approved', '', ''),
+			array(2, 'diseno', -7, -7, 'hecho', true, 'Planos técnicos definitivos', 'Final technical drawings', '', ''),
+			array(3, 'diseno', -6, -6, 'hecho', false, 'Documentación al recinto', 'Documents to the venue', '', ''),
+			array(4, 'contenido', -5, -5, 'hecho', true, 'Artes finales de gráfica', 'Final graphic artwork', '', ''),
+			array(5, 'taller', -5, -3, 'en_curso', false, 'Fabricación en taller', 'Workshop manufacturing', 'Con fotos o vídeos de cada etapa.', 'With photos or videos of each stage.'),
+			array(6, 'taller', -2, -2, 'pendiente', true, 'Premontaje y pruebas en taller', 'Pre-assembly and tests in the workshop', 'Montamos el stand completo en nuestro taller y lo probamos contigo antes de llevarlo a la feria.', 'We assemble the complete stand in our workshop and test it with you before taking it to the show.'),
+			array(7, 'taller', -1, -1, 'pendiente', false, 'Embalaje y carga', 'Packing and loading', '', ''),
+			array(8, 'in_situ', -1, -1, 'pendiente', false, 'Montaje e instalación', 'Build-up and installation', '', ''),
+			array(9, 'in_situ', 0, 0, 'pendiente', true, 'Recorrido final y entrega del stand', 'Final walkthrough and handover', '', ''),
+		);
+		$stTxt = array('hecho' => array('Hecho', 'Done', '#c8e6c9', '#1b5e20'), 'en_curso' => array('En curso', 'In progress', '#ffe082', '#6d4c00'), 'pendiente' => array('Pendiente', 'Upcoming', '#e0e0e0', '#333'));
+		$circle = function ($m, $color, $size) {
+			$done = $m[4] === 'hecho';
+			$ring = $m[4] === 'en_curso' ? 'box-shadow:0 0 0 3px rgba(255,196,0,.75);' : ($m[5] ? 'box-shadow:0 0 0 2px #fff,0 0 0 4px #d97800;' : '');
+			$inner = $size - 6;
+			return "<div style='display:inline-block;width:{$inner}px;height:{$inner}px;line-height:{$inner}px;border:3px solid $color;border-radius:50%;background:" . ($done ? $color : '#fff') . ";color:" . ($done ? '#fff' : $color) . ";font:bold 11px Arial,sans-serif;text-align:center;$ring'>" . $m[0] . "</div>";
+		};
+		$wCol = 44; $wLab = 84;
+		$todayBorder = 'border-left:2px dashed #e53935;';
+
+		// Resumen, como las fichas de arriba del panel
+		$chip = function ($k, $v, $warn = false) {
+			return "<td style='padding:4px;' valign='top'><div style='background:" . ($warn ? '#fff3e0' : '#f4f1e8') . ";border-radius:10px;padding:8px 10px;font-size:12px;line-height:1.35;color:" . ($warn ? '#8a4b00' : '#333') . ";'>"
+				. "<span style='display:block;font-size:10px;text-transform:uppercase;letter-spacing:.04em;color:#777;'>$k</span>$v</div></td>";
+		};
+		$h = "<div style='margin:26px 0 0;padding:18px 14px;border:1px solid #e6e1d4;border-radius:12px;background:#fffdf8;'>"
+			. "<p style='margin:0 0 2px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:#b35c00;font-weight:bold;'>Ejemplo &middot; Example</p>"
+			. "<p style='margin:0 0 4px;font-size:18px;font-weight:bold;color:#222;'>Cronograma del proyecto <span style='color:#888;font-weight:normal;font-size:15px;'>&middot; Project schedule</span></p>"
+			. "<p style='margin:0 0 12px;font-size:12px;color:#777;'>Así verás el avance de tu proyecto en tu panel. &middot; This is how you will follow your project in your panel.</p>"
+			. "<table role='presentation' cellpadding='0' cellspacing='0' border='0' width='100%' style='border-collapse:separate;margin:0 0 12px;'><tr>"
+			. $chip('Próximo hito &middot; Next', '<strong>6</strong> Premontaje en taller<br><span style="color:#777;">Workshop pre-assembly</span>')
+			. $chip('Tu aprobación &middot; Your approval', '<strong>2</strong> pendientes<br><span style="color:#a0661c;">2 pending</span>', true)
+			. $chip('Feria &middot; Show', '<strong>28</strong> días para la feria<br><span style="color:#777;">28 days to the show</span>')
+			. "</tr></table>";
+
+		// Rejilla: carriles × semanas
+		$g = "<table role='presentation' cellpadding='0' cellspacing='0' border='0' width='100%' style='min-width:" . ($wLab + $wCol * count($cols)) . "px;border-collapse:collapse;background:#fff;border:1px solid #e6e1d4;font-family:Arial,sans-serif;'>";
+		$g .= "<tr><td width='$wLab' style='padding:6px 8px 0;font-size:10px;color:#888;line-height:1.2;' valign='bottom'>&nbsp;</td>";
+		foreach ($cols as $c) {
+			$g .= "<td width='$wCol' style='padding:6px 0 0 3px;font-size:10px;font-weight:bold;color:#e53935;" . ($c === $todayCol ? $todayBorder : '') . "' valign='bottom'>" . ($c === $todayCol ? 'HOY<br>TODAY' : '&nbsp;') . "</td>";
+		}
+		$g .= "</tr><tr><td style='padding:2px 8px 6px;font-size:10px;color:#888;line-height:1.2;border-bottom:1px solid #eee;'>Semanas antes de la feria<br>Weeks before the show</td>";
+		foreach ($cols as $c) {
+			$g .= "<td align='center' style='padding:2px 0 6px;font-size:11px;color:#888;border-bottom:1px solid #eee;" . ($c === $todayCol ? $todayBorder : 'border-left:1px solid #eee;') . "'>" . ($c === 0 ? '<strong style="color:#2e7d32;">Feria<br>Show</strong>' : '&minus;' . abs($c)) . "</td>";
+		}
+		$g .= "</tr>";
+		foreach ($lanes as $lk => $ln) {
+			$color = $ln[0]; $line = $mix($color, .25); $barSoft = $mix($color, .45);
+			$g .= "<tr><td style='padding:6px 8px;border-bottom:1px solid #f0ede4;line-height:1.15;'><span style='font-size:10px;font-weight:bold;text-transform:uppercase;letter-spacing:.04em;color:$color;'>" . $ln[1] . "</span><br><span style='font-size:9px;color:#999;'>" . $ln[2] . "</span></td>";
+			foreach ($cols as $c) {
+				$cell = "<div style='height:2px;line-height:2px;font-size:0;background:$line;'>&nbsp;</div>";
+				foreach ($ms as $m) {
+					if ($m[1] !== $lk || $c < $m[2] || $c > $m[3]) continue;
+					if ($m[2] === $m[3]) { // hito puntual: línea · círculo · línea
+						$seg = "<div style='height:2px;line-height:2px;font-size:0;background:$line;'>&nbsp;</div>";
+						$cell = "<table role='presentation' cellpadding='0' cellspacing='0' border='0' width='100%'><tr><td valign='middle'>$seg</td><td width='22' align='center' valign='middle'>" . $circle($m, $color, 22) . "</td><td valign='middle'>$seg</td></tr></table>";
+					} else { // barra de varios días, un tramo por columna
+						$first = $c === $m[2]; $last = $c === $m[3];
+						$bg = $m[4] === 'hecho' ? $color : $barSoft;
+						$rad = ($first ? '7px' : '0') . ' ' . ($last ? '7px' : '0') . ' ' . ($last ? '7px' : '0') . ' ' . ($first ? '7px' : '0');
+						$mid = (int) floor(($m[2] + $m[3]) / 2) === $c;
+						$cell = "<div style='height:14px;line-height:14px;background:$bg;border-radius:$rad;margin:0 " . ($last ? '3px' : '0') . " 0 " . ($first ? '3px' : '0') . ";text-align:center;font:bold 10px Arial,sans-serif;color:#5a4200;" . ($m[4] === 'en_curso' ? 'border-top:2px solid #ffc400;border-bottom:2px solid #ffc400;' . ($first ? 'border-left:2px solid #ffc400;' : '') . ($last ? 'border-right:2px solid #ffc400;' : '') : '') . "'>" . ($mid ? $m[0] : '&nbsp;') . "</div>";
+					}
+				}
+				$g .= "<td height='34' valign='middle' style='padding:0;border-bottom:1px solid #f0ede4;" . ($c === $todayCol ? $todayBorder : '') . "'>$cell</td>";
+			}
+			$g .= "</tr>";
+		}
+		$g .= "</table>";
+		// La rejilla ocupa todo el ancho de la caja (~530 px) con un mínimo de 480 px; en el móvil, el
+		// cliente de correo la escala o la desplaza.
+		$h .= "<div style='overflow-x:auto;'>" . $g . "</div>";
+
+		// Leyenda de símbolos
+		$h .= "<p style='margin:10px 0 6px;font-size:11px;color:#555;line-height:1.8;'>"
+			. "<span style='display:inline-block;width:8px;height:8px;border:2px solid #555;background:#555;border-radius:50%;vertical-align:middle;'></span> Hecho &middot; Done &nbsp;&nbsp; "
+			. "<span style='display:inline-block;width:8px;height:8px;border:2px solid #555;background:#fff;border-radius:50%;box-shadow:0 0 0 2px rgba(255,196,0,.75);vertical-align:middle;'></span> En curso &middot; In progress &nbsp;&nbsp; "
+			. "<span style='display:inline-block;width:8px;height:8px;border:2px solid #555;background:#fff;border-radius:50%;vertical-align:middle;'></span> Pendiente &middot; Upcoming &nbsp;&nbsp; "
+			. "<span style='color:#d97800;'>&#9733;</span> Tu revisión o aprobación &middot; Your review or approval</p>";
+
+		// Lista de hitos (en el panel, el detalle sale en el tooltip)
+		$h .= "<table role='presentation' cellpadding='0' cellspacing='0' border='0' width='100%' style='border-collapse:collapse;font-family:Arial,sans-serif;'>";
+		foreach ($ms as $m) {
+			$color = $lanes[$m[1]][0]; $st = $stTxt[$m[4]];
+			$star = $m[5] ? " <span style='color:#d97800;' title='Tu aprobación'>&#9733;</span>" : '';
+			$det = $m[8] !== '' ? "<br><span style='font-size:12px;color:#555;'>" . $m[8] . "</span><br><span style='font-size:12px;color:#999;'>" . $m[9] . "</span>" : '';
+			$hl = $m[0] === 6 ? 'background:#fff8e1;' : '';
+			$g2 = $m[2] === $m[3] ? ($m[2] === 0 ? 'Feria / Show' : '&minus;' . abs($m[2]) . ' sem.') : '&minus;' . abs($m[2]) . ' a &minus;' . abs($m[3]) . ' sem.';
+			$h .= "<tr style='$hl'><td width='30' valign='top' style='padding:7px 4px;border-bottom:1px solid #eee;'>" . $circle($m, $color, 22) . "</td>"
+				. "<td valign='top' style='padding:7px 6px;border-bottom:1px solid #eee;font-size:13px;line-height:1.35;'><strong style='color:#222;'>" . $m[6] . "</strong>$star<br><span style='color:#888;'>" . $m[7] . "</span>$det</td>"
+				. "<td width='86' valign='top' align='right' style='padding:7px 4px;border-bottom:1px solid #eee;font-size:11px;color:#777;white-space:nowrap;'>$g2<br><span style='display:inline-block;margin-top:3px;padding:1px 7px;border-radius:999px;background:" . $st[2] . ";color:" . $st[3] . ";font-weight:bold;'>" . $st[0] . "</span><br><span style='color:#999;'>" . $st[1] . "</span></td></tr>";
+		}
+		$h .= "</table>"
+			. "<p style='margin:10px 0 0;font-size:11px;color:#888;'>Datos de ejemplo. En tu panel, cada hito lleva sus fechas, su explicación y, cuando procede, fotos o vídeo; y puedes imprimirlo o añadirlo a tu calendario. &middot; Sample data. In your panel each milestone has its dates, an explanation and, where relevant, photos or video; you can print it or add it to your calendar.</p>"
+			. "</div>";
+		return $h;
 	};
 	$ack_signature = 'El equipo de Standarte &middot; The Standarte Team<br>info@standarte.es | +34 637 894 819';
 
@@ -536,6 +681,7 @@ curl_close($ch);
 			" . $ack_render($ack_es) . "
 			<hr style='border:0;border-top:1px solid #e9ecef;margin:24px 0;'>
 			" . $ack_render($ack_en) . "
+			" . $ack_timeline() . "
 			<p style='margin-top: 26px; border-top: 1px dotted #dee2e6; padding-top: 18px;'>" . $ack_signature . "</p>
 		</div>
 		<div style='margin-top: 20px; text-align: center; font-size: 12px; color: #6c757d;'>

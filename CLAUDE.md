@@ -110,6 +110,11 @@ Convención actual: **todo cambio de PHP se aplica en ambas copias**. Los ficher
 - **Edición** (modo edición, solo con el proyecto aprobado; si no, una nota lo dice): filas editables con vista previa en vivo y «Proponer cronograma», que rellena 14 hitos a partir de la fecha del evento (la del catálogo de ferias si el proyecto tiene `fair_slug`; editable). Son fechas ESTIMADAS para revisar: los plazos de planos y los días de montaje los fija cada recinto, y la propuesta lo dice en las explicaciones.
 - Probado en Chromium con datos simulados (escritorio y móvil, tooltip, propuesta + guardado, documento de impresión y `.ics` de 13 eventos). El guardado real exige la sesión de admin y no se ha podido probar desde la sesión.
 
+## Acuse de la solicitud de presupuesto: panel y cronograma de ejemplo (04/12/2026)
+
+- Petición del usuario: el correo que recibe quien rellena el formulario de presupuesto (`ajax_presupuesto_form.php`, las dos copias; asunto «Solicitud recibida / Request received - Standarte», bilingüe para todos) presenta ahora el panel de proyecto en tres puntos —**auditoría exhaustiva** del proyecto, **documentación unificada** (contrato, facturas, certificados) y **línea de tiempo de hitos** con el **premontaje en taller**— y enlaza a la página «Proyecto Auditado».
+- Debajo de los dos idiomas lleva un **cronograma de EJEMPLO** (`$ack_timeline`) que imita `ProjectTimeline.svelte` (mismos carriles, colores, estados, ★ y línea roja de «Hoy»), hecho con tablas y estilos en línea porque los clientes de correo no admiten otra cosa. Escala en semanas antes de la feria, no fechas, para que no caduque; los datos son inventados y lo dice. Si cambia el diseño del panel, actualizar también este ejemplo.
+
 ## Factura EXTRA (05/11/2026)
 
 - Motivo (caso real): el cliente de «SHINING 3D STAND SEdO Alineadores - Granada» (reparto `100`, factura única 2026-31 ya cobrada, IVA e IRPF a 0 por ser empresa alemana) pidió después un extra de 900 €. El generador solo sabía emitir los tramos del reparto (`which` 1 y 2, con sus estados en columnas del proyecto).
