@@ -675,7 +675,7 @@ curl_close($ch);
 	</head>
 	<body style='font-family: Arial, sans-serif; font-size: 16px; color: #2b303a; line-height: 1.6; max-width: 600px; margin: 0 auto; padding: 20px; background-color: #f8f9fa;'>
 		<div style='background-color: #292f35; padding: 25px; text-align: center; border-radius: 8px 8px 0 0;'>
-			<img src='https://standarte.es/img/logo_stand-arte_blanco.svg' alt='Standarte' style='width: 180px;'>
+			<img src='https://standarte.es/img/logo_blnaco.png' width='180' height='28' alt='Standarte' style='width:180px;height:auto;border:0;display:inline-block;'>
 		</div>
 		<div style='padding: 30px 20px; background-color: #ffffff; border: 1px solid #e9ecef; border-top: none; border-radius: 0 0 8px 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.03);'>
 			" . $ack_render($ack_es) . "

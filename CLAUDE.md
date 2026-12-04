@@ -114,6 +114,7 @@ Convención actual: **todo cambio de PHP se aplica en ambas copias**. Los ficher
 
 - Petición del usuario: el correo que recibe quien rellena el formulario de presupuesto (`ajax_presupuesto_form.php`, las dos copias; asunto «Solicitud recibida / Request received - Standarte», bilingüe para todos) presenta ahora el panel de proyecto en tres puntos —**auditoría exhaustiva** del proyecto, **documentación unificada** (contrato, facturas, certificados) y **línea de tiempo de hitos** con el **premontaje en taller**— y enlaza a la página «Proyecto Auditado».
 - Debajo de los dos idiomas lleva un **cronograma de EJEMPLO** (`$ack_timeline`) que imita `ProjectTimeline.svelte` (mismos carriles, colores, estados, ★ y línea roja de «Hoy»), hecho con tablas y estilos en línea porque los clientes de correo no admiten otra cosa. Escala en semanas antes de la feria, no fechas, para que no caduque; los datos son inventados y lo dice. Si cambia el diseño del panel, actualizar también este ejemplo.
+- **Logotipo de los correos en PNG (04/12/2026)**: Gmail y Outlook no muestran SVG, así que la cabecera de los correos (acuse de presupuesto, `ajax_advisor_form.php` y el correo de `presupuesto-filtro.php`) usa `img/logo_blnaco.png` (sic, ya publicado; 537×83, idéntico al SVG) con `width`/`height` en atributos, que es lo que respeta Outlook. La página web de `presupuesto-filtro.php` sigue con el SVG: en un navegador funciona.
 
 ## Factura EXTRA (05/11/2026)
 
