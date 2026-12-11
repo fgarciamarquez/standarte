@@ -42,6 +42,8 @@ export const fairAliases = {
   'stands-expobiomasa-valladolid': ['Expo Biomasa', 'Expo Bio Masa', 'AVEBIOM', 'feria de la biomasa', 'bioenergía Valladolid'],
   // Alta 30/11/2026. «SOCE» está en el nombre; lo que el sector teclea además, no.
   'stands-congreso-soce-valencia': ['SOCE 2027', 'SOCE Digital', 'odontología digital', 'Roig Arena'],
+  // Alta 11/12/2026. La sigla y los nombres de su congreso y su organizador, que no están en el nombre.
+  'stands-padel-world-summit-barcelona': ['PWS', 'Global Padel Conference', 'International Padel Cluster'],
   'stands-gastronomic-forum-barcelona': ['Fòrum Gastronòmic', 'Forum Gastronomic', 'Fórum Gastronómico', 'Foro Gastronómico Barcelona'],
   'stands-advanced-factories-barcelona': ['Advanced Machine Tools', 'AMT Barcelona', 'Industry 4.0 Congress', 'máquina-herramienta'],
   'stands-expodentaria-lisboa': ['OMD', 'Congresso OMD', 'Congresso da OMD', 'Ordem dos Médicos Dentistas', 'congreso dental Portugal'],

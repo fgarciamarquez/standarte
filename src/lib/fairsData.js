@@ -1092,6 +1092,13 @@ export const fairsData = [
     "sector": "Turismo y Hostelería"
   },
   {
+    "name": "Padel World Summit",
+    "country": "es",
+    "slug": "stands-padel-world-summit-barcelona",
+    "city": "Barcelona",
+    "sector": "Arte y Ocio"
+  },
+  {
     "name": "Advanced Factories + AMT",
     "country": "es",
     "slug": "stands-advanced-factories-barcelona",

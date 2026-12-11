@@ -419,6 +419,7 @@ export const fairActivities = {
   "stand-fiaa-madrid": ["transporte","movilidad","automocion"],
   "stand-global-mobility-call-madrid": ["movilidad","smart-city","congreso-profesional"],
   "stands-gastronomic-forum-barcelona": ["gastronomia-hosteleria", "alimentacion"],
+  "stands-padel-world-summit-barcelona": ["construccion", "digital-software"],
   "stands-advanced-factories-barcelona": ["maquinaria-industrial", "metal-subcontratacion"],
   "stands-rail-live-madrid": ["transporte","movilidad","congreso-profesional"],
   "stand-mubil-mobility-expo-irun": ["movilidad","energia"],
