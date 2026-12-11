@@ -1,7 +1,7 @@
 ---
 tipo: ciudad
 en_mapa: true
-n_ferias: 20
+n_ferias: 21
 lat: 41.39
 lon: 2.17
 ---
@@ -26,6 +26,7 @@ Ciudad dibujada en el mapa de Pat.
 - [[IoT Solutions World Congress Barcelona]]
 - [[Labelexpo Europe]]
 - [[MWC Barcelona]]
+- [[Padel World Summit]]
 - [[Piscina & Wellness Barcelona]]
 - [[SIL Barcelona]]
 - [[Seafood Expo Global Barcelona]]

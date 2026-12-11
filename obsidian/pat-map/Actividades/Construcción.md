@@ -2,7 +2,7 @@
 tipo: actividad
 clave: construccion
 sector: "Construcción e Infraestructuras"
-n_ferias: 31
+n_ferias: 32
 ---
 # Construcción
 
@@ -25,6 +25,7 @@ Actividad del sector [[Construcción e Infraestructuras]].
 - [[MIPIM]]
 - [[Mountain Planet]]
 - [[Municipàlia Lleida]]
+- [[Padel World Summit]]
 - [[Piscimad Madrid]]
 - [[Piscina & Wellness Barcelona]]
 - [[Piscine Global Europe]]

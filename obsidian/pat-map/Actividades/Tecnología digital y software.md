@@ -2,7 +2,7 @@
 tipo: actividad
 clave: digital-software
 sector: "Tecnología e Innovación"
-n_ferias: 24
+n_ferias: 25
 ---
 # Tecnología digital y software
 
@@ -24,6 +24,7 @@ Actividad del sector [[Tecnología e Innovación]].
 - [[Madrid Tech Show]]
 - [[Maker Faire Galicia Santiago de Compostela]]
 - [[Mundos Digitales]]
+- [[Padel World Summit]]
 - [[Portugal Smart Cities Summit]]
 - [[SBC Summit Lisbon]]
 - [[Smart City Expo World Congress Barcelona]]
