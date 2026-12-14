@@ -36,7 +36,10 @@ const config = {
     version: {
       name: 'standarte-static'
     },
-    inlineStyleThreshold: 102400
+    // CSS en fichero aparte (14/12/2026, decisión del usuario): con 102400 cada página llevaba
+    // 139 KB del mismo CSS incrustado (el 57 % de una ficha). En fichero, el navegador y
+    // Google lo descargan una vez y lo reutilizan en las 7.854 páginas.
+    inlineStyleThreshold: 0
   }
 };
 
