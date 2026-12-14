@@ -2,7 +2,7 @@ import { fairsData } from '$lib/fairsData.js';
 import { languages, routes, pathFor, portfolios, fairUrl, projectUrl, activityIndexUrl, activityUrl, SQ_REMOVED_SECTIONS } from '$lib/siteData.js';
 import { seoFreshness, fairFreshness, activityFreshness, projectFreshness } from '$lib/seoFreshness.js';
 import { tagOrder } from '$lib/fairTags.js';
-import { getAllProjectIds } from '$lib/projectData.js';
+import { getIndexableProjectIds } from '$lib/projectData.js';
 import { portfolioVideos, siteVideos } from '$lib/videosData.js';
 import { projectVideos } from '$lib/server/projectVideos.js';
 import news from '$lib/newsData.json';
@@ -87,7 +87,8 @@ export async function GET() {
 
   // 2. Proyectos: URL compartida /proyectos/{id} (x-default + no-ja) y URL propia ja
   //    /ja/プロジェクト/{slug}. Ambas se enlazan mutuamente por hreflang.
-  getAllProjectIds().forEach((id) => {
+  // Las copias con canónica a otro proyecto (canonicalOf) no van al sitemap.
+  getIndexableProjectIds().forEach((id) => {
     const alternates = [
       { hreflang: 'ja', href: `${siteUrl}${projectUrl(id, 'ja')}` },
       { hreflang: 'x-default', href: `${siteUrl}/proyectos/${id}` }

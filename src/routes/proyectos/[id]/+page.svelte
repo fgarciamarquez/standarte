@@ -196,48 +196,56 @@
     }
   }
 
-  // Schema and Meta localization helpers
+  // Schema and Meta localization helpers. Las páginas de /proyectos/ son PROTOTIPOS 3D
+  // (propuestas de diseño), no stands construidos, y no nombran a la empresa (decisión del
+  // usuario, 14/12/2026): título, sector y ciudad salen de projectData.js por idioma.
+  const pick = (o, l) => (o && (o[l] || o.es)) || '';
+  $: pTitle = project ? pick(project.title, lang) : '';
+  $: pSector = project ? pick(project.sector, lang) : '';
+  $: pCity = project ? pick(project.city, lang) : '';
+  $: nViews = project && project.images ? project.images.length : 0;
   $: seoNames = project ? {
-    es: `Diseño de Stand 3D para ${project.name} en ${project.location}`,
-    en: `3D Stand Design for ${project.name} in ${project.location}`,
-    de: `3D-Messestanddesign for ${project.name} in ${project.location}`,
-    pt: `Design de Stand 3D para ${project.name} em ${project.location}`,
-    zh: `专为 ${project.name} 在 ${project.location} 设计的3D展台`,
-    hi: `${project.location} में ${project.name} के लिए 3D स्टैंड डिज़ाइन`,
-    fr: `Design de Stand 3D pour ${project.name} à ${project.location}`,
-    it: `Design Stand 3D per ${project.name} a ${project.location}`,
-    ko: `${project.location}의 ${project.name} 3D 부스 디자인`,
-    ja: `${project.location}の${project.name}向け3Dスタンドデザイン`,
-    nl: `3D-standontwerp voor ${project.name} in ${project.location}`
+    es: `${pTitle}: propuesta de diseño 3D`,
+    en: `${pTitle}: 3D design proposal`,
+    de: `${pTitle}: 3D-Entwurf`,
+    pt: `${pTitle}: proposta de design 3D`,
+    zh: `${pTitle}：3D设计方案`,
+    hi: `${pTitle}: 3D डिज़ाइन प्रस्ताव`,
+    fr: `${pTitle} : proposition de design 3D`,
+    it: `${pTitle}: proposta di design 3D`,
+    ko: `${pTitle}: 3D 디자인 제안`,
+    ja: `${pTitle}：3Dデザイン提案`,
+    nl: `${pTitle}: 3D-ontwerpvoorstel`
   } : {};
 
   $: seoDescriptions = project ? {
-    es: `Detalles del diseño tridimensional de stand a medida para ${project.name} en ${project.location}. Conoce su relación con nuestros valores arquitectónicos.`,
-    en: `Details of the custom 3D stand design for ${project.name} in ${project.location}. Learn about its relationship with our architectural values.`,
-    de: `Details des maßgeschneiderten 3D-Messestanddesigns für ${project.name} in ${project.location}. Erfahren Sie mehr über das Verhältnis zu unseren architektonischen Werten.`,
-    pt: `Detalhes do design tridimensional de stand sob medida para ${project.name} em ${project.location}. Conheça sua relación com los nuestros valores arquitetônicos.`,
-    zh: `专为 ${project.name} 在 ${project.location} 设计的定制3D展台细节。了解其与我们建筑价值观的关系。`,
-    hi: `${project.location} में ${project.name} के लिए कस्टम 3D स्टैंड डिज़ाइन का विवरण。 हमारे वास्तुकला मूल्यों के साथ इसके संबंध के बारे में जानें。`,
-    fr: `Détails de la conception de stand 3D sur mesure pour ${project.name} à ${project.location}. Découvrez sa relation avec nos valeurs architecturales.`,
-    it: `Dettagli del design di stand 3D su misura per ${project.name} a ${project.location}. Scopri la sua relazione con i nostri valori architettonici.`,
-    ko: `${project.location}에서 진행된 ${project.name} 맞춤형 3D 부스 디자인 상세 정보. 당사의 건축적 가치와의 관계에 대해 알아보십시오.`,
-    ja: `${project.location}の${project.name}向けカスタム3Dスタンドデザインの詳細。当社の建築的価値との関係をご覧ください。`,
-    nl: `Details van het op maat gemaakte 3D-standontwerp voor ${project.name} in ${project.location}. Ontdek de relatie met onze architectonische waarden.`
+    es: `Prototipo 3D de stand que Standarte diseñó para ${pSector}, con ${pCity} como plaza de referencia: ${nViews} vistas renderizadas de la propuesta antes de encargarla.`,
+    en: `3D stand prototype that Standarte designed for ${pSector}, with ${pCity} as the reference city: ${nViews} rendered views of the proposal before it is ordered.`,
+    de: `3D-Standprototyp, den Standarte für ${pSector} entworfen hat, mit ${pCity} als Bezugsort: ${nViews} gerenderte Ansichten des Entwurfs vor der Beauftragung.`,
+    pt: `Protótipo 3D de stand que a Standarte desenhou para ${pSector}, com ${pCity} como praça de referência: ${nViews} vistas renderizadas da proposta antes da encomenda.`,
+    zh: `Standarte为某${pSector}设计的3D展台原型，参考城市为${pCity}：下单前的${nViews}张方案渲染图。`,
+    hi: `Standarte द्वारा ${pSector} के लिए डिज़ाइन किया गया 3D स्टैंड प्रोटोटाइप, संदर्भ शहर ${pCity}: ऑर्डर से पहले प्रस्ताव के ${nViews} रेंडर किए गए दृश्य।`,
+    fr: `Prototype 3D de stand conçu par Standarte pour ${pSector}, avec ${pCity} comme ville de référence : ${nViews} vues de rendu de la proposition avant la commande.`,
+    it: `Prototipo 3D di stand progettato da Standarte per ${pSector}, con ${pCity} come piazza di riferimento: ${nViews} viste renderizzate della proposta prima dell’ordine.`,
+    ko: `Standarte가 ${pSector} 고객을 위해 디자인한 3D 부스 프로토타입(기준 도시 ${pCity}): 발주 전 제안 렌더링 ${nViews}장.`,
+    ja: `Standarteが${pSector}向けに設計した3Dスタンドのプロトタイプ（想定都市：${pCity}）。発注前の提案レンダリング${nViews}枚。`,
+    nl: `3D-standprototype dat Standarte ontwierp voor ${pSector}, met ${pCity} als referentiestad: ${nViews} gerenderde beelden van het voorstel vóór de bestelling.`
   } : {};
 
   $: creativeWorkNames = project ? {
-    es: `Prototipo de Stand 3D - ${project.name}`,
-    en: `3D Stand Prototype - ${project.name}`,
-    de: `3D-Messestand-Prototyp - ${project.name}`,
-    pt: `Protótipo de Stand 3D - ${project.name}`,
-    zh: `3D展台原型 - ${project.name}`,
-    hi: `3D स्टैंड प्रोटोटाइप - ${project.name}`,
-    fr: `Prototype de Stand 3D - ${project.name}`,
-    it: `Prototipo Stand 3D - ${project.name}`,
-    ko: `3D 부스 프로토타입 - ${project.name}`,
-    ja: `3Dスタンドのプロトタイプ - ${project.name}`,
-    nl: `3D-standprototype - ${project.name}`
+    es: `Prototipo de stand 3D: ${pTitle}`,
+    en: `3D stand prototype: ${pTitle}`,
+    de: `3D-Messestand-Prototyp: ${pTitle}`,
+    pt: `Protótipo de stand 3D: ${pTitle}`,
+    zh: `3D展台原型：${pTitle}`,
+    hi: `3D स्टैंड प्रोटोटाइप: ${pTitle}`,
+    fr: `Prototype de stand 3D : ${pTitle}`,
+    it: `Prototipo di stand 3D: ${pTitle}`,
+    ko: `3D 부스 프로토타입: ${pTitle}`,
+    ja: `3Dスタンドのプロトタイプ：${pTitle}`,
+    nl: `3D-standprototype: ${pTitle}`
   } : {};
+  const protoLabel = { es: 'Prototipo 3D', en: '3D Prototype', de: '3D-Prototyp', pt: 'Protótipo 3D', fr: 'Prototype 3D', it: 'Prototipo 3D', zh: '3D原型', hi: '3D प्रोटोटाइप', ko: '3D 프로토타입', ja: '3Dプロトタイプ', nl: '3D-prototype' };
 
   const breadcrumbsInicio = {
     es: 'Inicio',
@@ -342,9 +350,9 @@
     es: 'Haz clic sobre cualquier imagen para explorarla en alta definición.',
     en: 'Click on any image to explore it in high definition.',
     de: 'Klicken Sie auf ein beliebiges Bild, um es in hoher Auflösung anzuzeigen.',
-    pt: 'Clique em qualquer imagem para explorá-la em alta definición.',
+    pt: 'Clique em qualquer imagem para explorá-la em alta definição.',
     zh: '点击任意图片以高清模式探索。',
-    hi: 'उच्च परिभाषा में इसका पता लगाने के लिए किसी भी छवि पर क्लिक करें。',
+    hi: 'उच्च परिभाषा में देखने के लिए किसी भी छवि पर क्लिक करें।',
     fr: 'Cliquez sur n’importe quelle image pour l’explorer en haute définition.',
     it: 'Clicca su qualsiasi immagine per esplorarla in alta definizione.',
     ko: '고화질로 보려면 이미지를 클릭하세요.',
@@ -353,7 +361,9 @@
   };
 
   // Canónica: ja tiene URL propia; el resto comparte /proyectos/{id} (sin ?lang).
-  $: canonicalPath = lang === 'ja' ? projectUrl(project.id, 'ja') : `/proyectos/${project.id}`;
+  // Las copias (mismos renders con otra URL) apuntan su canónica y sus hreflang al original.
+  $: canonId = project.canonicalOf || project.id;
+  $: canonicalPath = lang === 'ja' ? projectUrl(canonId, 'ja') : `/proyectos/${canonId}`;
 
   $: jsonLd = {
     "@context": "https://schema.org",
@@ -374,14 +384,11 @@
     "mainEntity": {
       "@type": "CreativeWork",
       "name": creativeWorkNames[lang] || creativeWorkNames.es,
+      "creativeWorkStatus": "Prototype",
       "creator": {
         "@type": "Organization",
         "name": "Standarte",
         "url": "https://standarte.es"
-      },
-      "locationCreated": {
-        "@type": "Place",
-        "name": project.location
       }
     }
   };
@@ -391,12 +398,12 @@
 <svelte:window on:keydown={handleKeydown} />
 
 <svelte:head>
-  <title>{project.name} | {lang === 'es' ? 'Prototipo 3D' : (lang === 'de' ? '3D-Prototyp' : (lang === 'pt' ? 'Protótipo 3D' : (lang === 'fr' ? 'Prototype 3D' : (lang === 'it' ? 'Prototipo 3D' : (lang === 'zh' ? '3D原型' : (lang === 'hi' ? '3D\u0020\u092a\u094d\u0930\u094b\u091f\u094b\u091f\u093e\u0907\u092a' : (lang === 'ko' ? '3D 프로토타입' : (lang === 'ja' ? '3Dプロトタイプ' : (lang === 'nl' ? '3D-prototype' : '3D Prototype')))))))))} | Standarte</title>
+  <title>{pTitle} | {protoLabel[lang] || protoLabel.es} | Standarte</title>
   <meta name="description" content={seoDescriptions[lang] || seoDescriptions.es} />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href={`https://standarte.es${canonicalPath}`} />
-  <link rel="alternate" hreflang="ja" href={`https://standarte.es${projectUrl(project.id, 'ja')}`} />
-  <link rel="alternate" hreflang="x-default" href={`https://standarte.es/proyectos/${project.id}`} />
+  <link rel="alternate" hreflang="ja" href={`https://standarte.es${projectUrl(canonId, 'ja')}`} />
+  <link rel="alternate" hreflang="x-default" href={`https://standarte.es/proyectos/${canonId}`} />
   {@html jsonLdString}
 </svelte:head>
 
@@ -471,7 +478,7 @@
           {breadcrumbsProyectos[lang] || breadcrumbsProyectos.es}
         </a></li>
         <li><span class="divider">/</span></li>
-        <li><span class="current" aria-current="page">{project.name}</span></li>
+        <li><span class="current" aria-current="page">{pTitle}</span></li>
       </ol>
     </nav>
   </div>
@@ -512,7 +519,7 @@
     <!-- G2: enlace a la página comercial de la ciudad del proyecto. -->
     {#if projCityKey}
       <p class="project-city-link">
-        <a href={pathFor(lang, projCityKey)}>{(cityLinkLabel[lang] || cityLinkLabel.es)(project.location)} →</a>
+        <a href={pathFor(lang, projCityKey)}>{(cityLinkLabel[lang] || cityLinkLabel.es)(pCity)} →</a>
       </p>
     {/if}
 
@@ -528,14 +535,14 @@
     <div class="project-gallery-grid">
       {#each media as item, index}
         <div class="gallery-item-wrap" class:gallery-item-video={item.type === 'video'}>
-          <button type="button" class="gallery-item-btn" on:click={() => openLightbox(index)} aria-label={item.type === 'video' ? `Ver vídeo de ${project.name}` : `Ver imagen ${index + 1} de ${project.name}`}>
+          <button type="button" class="gallery-item-btn" on:click={() => openLightbox(index)} aria-label={item.type === 'video' ? `Ver vídeo: ${pTitle}` : `Ver imagen ${index + 1}: ${pTitle}`}>
             {#if item.type === 'video'}
               <video class="gallery-video-thumb" src={item.src} muted playsinline preload="metadata" tabindex="-1"></video>
               <span class="gallery-item-overlay gallery-item-overlay-video">
                 <span class="play-icon-white"></span>
               </span>
             {:else}
-              <img src={item.src.replace('.avif', '-thumb.avif')} alt={`Vista del stand ${project.name} - ${index + 1}`} loading="lazy" />
+              <img src={item.src.replace('.avif', '-thumb.avif')} alt={`${pTitle} - ${index + 1}`} loading="lazy" />
               <span class="gallery-item-overlay">
                 <span class="eye-icon-white"></span>
               </span>
@@ -581,7 +588,7 @@
             {/if}
           </div>
         {:else}
-          <img src={media[activeImageIndex].src} alt={`Render de stand 3D ${activeImageIndex + 1} de ${project.name}`} class="lightbox-image" />
+          <img src={media[activeImageIndex].src} alt={`${pTitle} - ${activeImageIndex + 1}`} class="lightbox-image" />
           <!-- Marca de agua discreta: línea diagonal fina que cruza la foto con "STANDARTE"
                en el centro. Solo en imágenes ampliadas (no en los vídeos). -->
           <div class="lightbox-watermark" aria-hidden="true">

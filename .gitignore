@@ -35,3 +35,6 @@ admin/email_campaing/data/cron_status.json
 # Config local de Obsidian: si abres el repo como bóveda (obsidian/pat-map), Obsidian
 # crea .obsidian/ en la raíz con ajustes/plugins locales; no debe versionarse.
 .obsidian/
+
+# Datos privados que no deben publicarse (lista de prospección de los prototipos 3D, 14/12/2026)
+privado/

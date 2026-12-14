@@ -18,6 +18,10 @@ DirectorySlash Off
   RewriteCond %{HTTP_HOST} ^www\. [NC]
   RewriteRule ^ https://standarte.es%{REQUEST_URI} [R=301,L]
 
+  # Lista de prospección de los prototipos 3D (empresas y correos): estuvo publicada en
+  # /img/3D_prototype/ hasta el 14/12/2026. Ya no está en el repo ni en el build: 410.
+  RewriteRule ^img/3D_prototype/empresas_contactos\.txt$ - [G,L]
+
   # --- Legado del sitio PHP anterior (Google aún sondea estas URLs y daban 404) ---
   # No existe página de privacidad propia (el texto legal es un modal del pie) ni index.php: a la home.
   RewriteRule ^index\.php$ https://standarte.es/ [R=301,L]

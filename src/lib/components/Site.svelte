@@ -1474,12 +1474,14 @@
 
   // Leyendas del carrusel (23/09/2026): título completo CON la ciudad («Stand … en Madrid»),
   // que empuja la expresión «stand … en {ciudad}», y alt descriptivo con la autoría.
+  // 14/12/2026: son prototipos 3D (propuestas), no stands construidos: el alt ya no dice
+  // «diseñado y montado».
   const carouselAltSuffix = {
-    es: 'stand diseñado y montado por Standarte', en: 'stand designed and built by Standarte',
-    de: 'von Standarte entworfen und gebaut', pt: 'stand desenhado e montado pela Standarte',
-    fr: 'stand conçu et monté par Standarte', it: 'stand progettato e allestito da Standarte',
-    nl: 'stand ontworpen en gebouwd door Standarte', zh: 'Standarte 设计搭建的展台',
-    hi: 'Standarte द्वारा डिज़ाइन और निर्मित स्टैंड', ko: 'Standarte가 디자인하고 시공한 부스', ja: 'Standarteが設計・施工したブース'
+    es: 'propuesta de diseño 3D de Standarte', en: '3D design proposal by Standarte',
+    de: '3D-Entwurf von Standarte', pt: 'proposta de design 3D da Standarte',
+    fr: 'proposition de design 3D de Standarte', it: 'proposta di design 3D di Standarte',
+    nl: '3D-ontwerpvoorstel van Standarte', zh: 'Standarte 的3D设计方案',
+    hi: 'Standarte का 3D डिज़ाइन प्रस्ताव', ko: 'Standarte의 3D 디자인 제안', ja: 'Standarteによる3Dデザイン提案'
   };
   function carouselAlt(project) {
     return `${getProjectTitle(project)} — ${carouselAltSuffix[lang] || carouselAltSuffix.es}`;

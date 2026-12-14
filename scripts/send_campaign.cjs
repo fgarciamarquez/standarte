@@ -2,7 +2,8 @@ const fs = require('fs');
 const path = require('path');
 const https = require('https');
 
-const contactsPath = path.join(__dirname, '..', 'static', 'img', '3D_prototype', 'empresas_contactos.txt');
+// 14/12/2026: fuera de static/ (ya no se publica) y fuera de git.
+const contactsPath = path.join(__dirname, '..', 'privado', 'empresas_contactos.txt');
 const token = 'STANDARTE_MAIL_SECURE_2026';
 
 function parseContacts() {

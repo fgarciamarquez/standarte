@@ -15,7 +15,8 @@ export const projectVideos = projects
     // Google no admite AVIF en thumbnailUrl: usamos un JPG generado del render principal.
     thumb: p.video.replace(/\.mp4$/i, '_poster.jpg'),
     title: (p.title && (p.title.es || p.name)) || p.name,
-    description: `Recorrido en vídeo del stand a medida que Standarte diseñó, fabricó y montó para ${p.name} en ${p.location}.`,
+    // Prototipos 3D (propuestas), no stands construidos; sin nombre de empresa (14/12/2026).
+    description: `Recorrido en vídeo del prototipo 3D de stand que Standarte diseñó para ${(p.sector && p.sector.es) || 'una empresa'}, con ${p.location} como plaza de referencia.`,
     uploadDate: UPLOAD_DATE,
     projectId: p.id
   }));

@@ -50,15 +50,17 @@ export const siteVideos = [
   }
 ];
 
-// El 2º vídeo de la galería (slug proyecto-3d-2) muestra el stand de SKYLUXE (agencia
-// inmobiliaria, Dubai-Amsterdam) en lugar del genérico. Se mantiene el slug —su watch page
-// /videos/proyecto-3d-2 ya está indexada— y solo cambian el .mp4, la miniatura y los textos.
+// El 2º vídeo de la galería (slug proyecto-3d-2) muestra uno de los prototipos 3D (propuesta
+// para una agencia inmobiliaria; /proyectos/stand_para_agencia_viajes_madrid) en lugar del
+// genérico. Se mantiene el slug —su watch page /videos/proyecto-3d-2 ya está indexada— y solo
+// cambian el .mp4, la miniatura y los textos. 14/12/2026: es un prototipo, no un stand
+// construido, y no se nombra a la empresa (decisión del usuario).
 const sky = portfolioVideos.find((v) => v.slug === 'proyecto-3d-2');
 if (sky) {
   sky.src = '/img/skyluxe_video.mp4';
   sky.thumb = '/img/skyluxe_video_thumb.jpg';
-  sky.title = 'Stand para SKYLUXE — agencia inmobiliaria en Dubai-Amsterdam | Standarte';
-  sky.description = 'Recorrido en vídeo del stand a medida que Standarte diseñó, fabricó y montó para SKYLUXE, agencia inmobiliaria, en Dubai-Amsterdam.';
+  sky.title = 'Propuesta de stand 3D para una agencia inmobiliaria | Standarte';
+  sky.description = 'Recorrido en vídeo del prototipo 3D de stand que Standarte diseñó para una agencia inmobiliaria: cubierta ondulada en dorado, mesas altas y una pantalla elevada.';
 }
 
 // El 9.º vídeo (slug proyecto-3d-9, fichero 11): stand tecnológico para MWC Barcelona, añadido el

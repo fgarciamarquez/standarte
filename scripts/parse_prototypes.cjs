@@ -2,7 +2,17 @@ const fs = require('fs');
 const path = require('path');
 
 const prototypeDir = path.join(__dirname, '..', 'static', 'img', '3D_prototype');
-const txtPath = path.join(prototypeDir, 'empresas_contactos.txt');
+// 14/12/2026: la lista vive fuera de static/ (dejó de publicarse en la web) y fuera de git.
+const txtPath = path.join(__dirname, '..', 'privado', 'empresas_contactos.txt');
+
+// OBSOLETO: projectData.js ya no sale de aquí. Sus textos los genera
+// scripts/rewrite_project_texts.mjs (prototipos sin nombre de empresa, decisión del usuario,
+// 14/12/2026); ejecutar este script los sustituiría por los antiguos, que nombran a la
+// empresa y dicen que el stand se fabricó. Solo corre con --force.
+if (!process.argv.includes('--force')) {
+  console.error('parse_prototypes.cjs está obsoleto (ver scripts/rewrite_project_texts.mjs). Usa --force si de verdad lo necesitas.');
+  process.exit(1);
+}
 const outputPath = path.join(__dirname, '..', 'src', 'lib', 'projectData.js');
 
 console.log('==========================================================');
@@ -18,7 +28,8 @@ console.log(`-> Encontradas ${actualFiles.size} imágenes AVIF reales en disco.`
 // 2. Parsear el archivo empresas_contactos.txt
 const companies = [];
 const blocks = txtContent.split(/\n(?=EMPRESA:)/);
-blocks.forEach(block => {
+
+blocks.forEach(block => {
   if (!block.trim()) return;
   
   const empMatch = block.match(/EMPRESA:\s*([^\n]+)/);

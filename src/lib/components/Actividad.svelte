@@ -155,7 +155,7 @@
     ? { '@context': 'https://schema.org', '@type': 'ItemList', name: pageH1, itemListElement: tagOrder.map((tg, i) => ({ '@type': 'ListItem', position: i + 1, name: labelForTag(tg, lang), url: `https://standarte.es${activityUrl(tg, lang)}` })) }
     : { '@context': 'https://schema.org', '@type': 'ItemList', name: pageH1, itemListElement: [
         ...hubFairs.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.name, url: `https://standarte.es${fairUrl(f.slug, lang)}` })),
-        ...hubProjects.map((p, i) => ({ '@type': 'ListItem', position: hubFairs.length + i + 1, name: p.name, url: `https://standarte.es${projectUrl(p.id, lang)}` }))
+        ...hubProjects.map((p, i) => ({ '@type': 'ListItem', position: hubFairs.length + i + 1, name: (p.title && (p.title[lang] || p.title.es)) || p.name, url: `https://standarte.es${projectUrl(p.id, lang)}` }))
       ] };
 
   const headHrefHome = (l) => `https://standarte.es${pathFor(l, 'home')}`;
@@ -312,7 +312,7 @@
               {#each hubProjects as pr}
                 <li>
                   <a href={projectUrl(pr.id, lang)}>
-                    {#if pr.image && !HIDE_IMAGE_SECTIONS}<img src={pr.image.replace('.avif', '-thumb.avif')} alt={pr.name} loading="lazy" />{/if}
+                    {#if pr.image && !HIDE_IMAGE_SECTIONS}<img src={pr.image.replace('.avif', '-thumb.avif')} alt={(pr.title && (pr.title[lang] || pr.title.es)) || pr.name} loading="lazy" />{/if}
                     <span class="hp-text">
                       <span class="hp-name">{(pr.title && (pr.title[lang] || pr.title.es)) || pr.name}</span>
                       {#if pr.location}<span class="hp-loc">{pr.location}</span>{/if}

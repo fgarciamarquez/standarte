@@ -308,7 +308,8 @@ function chooseImage(fair, city, site, newsData, lang) {
 function figureHtml(pick, lang, city) {
   const title = (pick.p.title && (pick.p.title[lang] || pick.p.title.es)) || pick.p.name;
   const cityName = CITIES[city].name[lang];
-  const capTail = { es: `prototipo 3D de Standarte para ${esc(pick.p.name)}. Ver la ficha del proyecto.`, en: `Standarte 3D prototype for ${esc(pick.p.name)}. See the project.`, pt: `protótipo 3D da Standarte para ${esc(pick.p.name)}. Ver a ficha do projeto.` }[lang];
+  const sec = (pick.p.sector && (pick.p.sector[lang] || pick.p.sector.es)) || '';   // sin nombre de empresa (14/12/2026)
+  const capTail = { es: `prototipo 3D de Standarte para ${esc(sec)}. Ver la ficha del proyecto.`, en: `Standarte 3D prototype for ${esc(sec)}. See the project.`, pt: `protótipo 3D da Standarte para ${esc(sec)}. Ver a ficha do projeto.` }[lang];
   return `<figure class="news-figure" style="margin: 40px 0; text-align: center;"><a href="${projectUrl(pick.p.id, lang)}"><img src="${pick.img}" alt="${esc(title)}" loading="lazy" decoding="async" style="width: 100%; max-width: 750px; height: auto; border-radius: 6px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);"></a><figcaption style="font-size: 13px; color: #777; margin-top: 8px; font-style: italic;"><a href="${projectUrl(pick.p.id, lang)}" style="color:#777;">${esc(title)}</a> — ${capTail}</figcaption></figure>`;
 }
 
