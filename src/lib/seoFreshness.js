@@ -275,6 +275,11 @@ export const activityFreshness = '2026-08-28';
 // «montaje de stands en X» y «diseño y montaje de stands en X». Cambio visible en todas las
 // fichas que enlazan a su ciudad: fecha nueva.
 export const fairFreshness = {
+  'stand-seme-medicina-estetica': '2026-12-14',   // fechas del XLII Congreso, Málaga 18-20 feb 2027 (14/12/2026)
+  'stand-secpre-cirugia-plastica': '2026-12-14',   // fechas del 59.º Congreso, Málaga 2-4 jun 2027 (14/12/2026)
+  'stand-seo-oftalmologia': '2026-12-14',   // fechas del 103.º Congreso, Oviedo 22-24 sep 2027 (14/12/2026)
+  'stand-congreso-its-espana': '2026-12-14',   // fechas del 27.º CEITS, Madrid 9-11 mar 2027 (14/12/2026)
+  'stand-rno-reunion-nacional-optica': '2026-12-14',   // fechas de la XV RNO, Tarragona 29 jun-2 jul 2027 (14/12/2026)
   'stands-madrid-horse-week': '2026-10-19',   // alta de Madrid Horse Week (19/10/2026)
   'stands-sedo-alineadores-granada': '2026-10-14',   // alta del Congreso SEdO de Alineadores (14/10/2026)
   'stands-interihotel-madrid': '2026-10-13',   // alta de InteriHOTEL (13/10/2026)

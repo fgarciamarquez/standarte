@@ -138,6 +138,7 @@ export const fairDates = {
   // Leiria y XXIX en Évora. Ojo: hasta el 22/10/2026 esta entrada llevaba por error las fechas y
   // la fuente del Congresso da OMD, que es el congreso de ODONTOLOGÍA y otra feria distinta
   // (stands-expodentaria-lisboa); la ficha publicaba las fechas de un evento ajeno.
+  // XXIX CIOC: Hotel Vila Galé de Évora (página del evento de UPOOP; revisado el 14/12/2026).
   'stand-cioc-lisboa': { start: '2027-03-12', end: '2027-03-14', cadence: 'annual', source: 'https://upoop.pt/noticias/regulamento-para-as-submissoes-livres-dos-trabalhos-para-o-xxix-congresso-internacional-de-optometria-e-contactologia-12-13-e-14-de-marco-de-2027' },
   'stand-savim-marseille': { start: '2026-11-20', end: '2026-11-23', cadence: 'annual', source: 'https://www.salons-savim.fr/marseille/infos-pratiques-salon-savim-marseille/' },
   'stand-genera-madrid': { start: '2026-11-24', end: '2026-11-26', cadence: 'annual', source: 'https://www.ifema.es/en/genera' },
@@ -237,9 +238,19 @@ export const fairDates = {
   'stand-gustoko-bilbao': { start: '2026-03-13', end: '2026-03-15', cadence: 'annual', source: 'https://gustoko.bilbaoexhibitioncentre.com/' },
   'stand-optom-madrid': { start: '2026-04-09', end: '2026-04-11', cadence: 'biennial', source: 'https://www.optomcongreso.com/' },
   'stand-ciocv-braga': { start: '2026-05-30', end: '2026-05-31', cadence: 'annual', source: 'https://www.opticapro.pt/2025/11/26/23-a-edicao-do-ciocv-marcada-para-maio-de-2026/' },
-  'stand-seo-oftalmologia': { start: '2026-09-23', end: '2026-09-25', cadence: 'annual', source: 'https://paao.org/events/spain-2026/' },
-  'stand-secoir-cirugia-ocular': { start: '2027-05-19', end: '2027-05-21', cadence: 'annual', source: 'https://secoir.org/congresos/' },
-  'stand-rno-reunion-nacional-optica': { start: '2024-07-03', end: '2024-07-05', cadence: 'triennial', source: 'https://www.rno2024.es/' },
+  // Congreso SEO (itinerante): 103.º en el Palacio de Exposiciones y Congresos de Oviedo (revisado el 14/12/2026;
+  // la web de la SEO publica también 2028 en Madrid, 27-29 sep, y 2029, 26-28 sep).
+  'stand-seo-oftalmologia': { start: '2027-09-22', end: '2027-09-24', cadence: 'annual', source: 'https://www.oftalmoseo.com/proximos-congresos-seo/' },
+  // 42.º Congreso SECOIR (itinerante): Palacio de Congresos y Exposiciones de León (revisado el 14/12/2026).
+  'stand-secoir-cirugia-ocular': { start: '2027-05-19', end: '2027-05-21', cadence: 'annual', source: 'https://oftalmoseo.com/calendario-congreso/42o-congreso-de-la-sociedad-espanola-de-cirugia-ocular-implanto-refractiva-secoir-11o-curso-de-actualizacion-para-mir-y-post-mir-secomir/' },
+  // XV RNO (itinerante), conjunta con el congreso iberoamericano RIAO, en Tarragona (revisado el 14/12/2026).
+  'stand-rno-reunion-nacional-optica': { start: '2027-06-29', end: '2027-07-02', cadence: 'triennial', source: 'https://www.europeanoptics.org/events/other-events/riao-rno-2027.html' },
+  // XLII Congreso SEME (itinerante; con el VIII de SERECAP): Palacio de Ferias y Congresos de Málaga (revisado el 14/12/2026).
+  'stand-seme-medicina-estetica': { start: '2027-02-18', end: '2027-02-20', cadence: 'annual', source: 'https://www.seme.org/la-seme/congresos/42' },
+  // 59.º Congreso SECPRE (itinerante): FYCMA, Málaga, 2-4 jun; cursos precongreso el 1 jun en la Facultad de Medicina (revisado el 14/12/2026).
+  'stand-secpre-cirugia-plastica': { start: '2027-06-02', end: '2027-06-04', cadence: 'annual', source: 'https://secprecongreso.org/' },
+  // 27.º Congreso Español ITS (CEITS): Instituto de la Ingeniería de España, Madrid (convocatoria oficial; revisado el 14/12/2026).
+  'stand-congreso-its-espana': { start: '2027-03-09', end: '2027-03-11', cadence: 'annual', source: 'https://itsspain.com/wp-content/uploads/2026/11/Llamada-a-Participar.-27-CEITS_v.01.pdf' },
   'stand-interior-exterior-design-meetings-cannes': { start: '2026-11-24', end: '2026-11-26', cadence: 'annual', source: 'https://www.interior-exterior-design-meetings.fr/en/' },
   'stands-aratur-zaragoza': { start: '2026-05-15', end: '2026-05-17', cadence: 'annual', source: 'https://www.feriazaragoza.es/en/prensa/aratur-celebra-su-20a-edicion-nuevas-incorporaciones-nacionales-internacionales' },
   'stand-femoga-sarinena': { start: '2026-09-25', end: '2026-09-27', cadence: 'annual', source: 'https://www.femoga.com/' },
@@ -254,7 +265,8 @@ export const fairDates = {
   'stand-salon-vins-vignerons-independants-bordeaux': { start: '2027-03-12', end: '2027-03-14', cadence: 'annual', source: 'https://www.vignerons-independants.com/agenda-des-salons/bordeaux-2027' },
   'stand-global-industrie-lyon': { start: '2027-03-15', end: '2027-03-18', cadence: 'annual', source: 'https://www.global-industrie.com/' },
   'stands-figan-feria-zaragoza': { start: '2027-03-16', end: '2027-03-19', cadence: 'biennial', source: 'https://www.feriazaragoza.es/figan' },
-  'stand-infarma': { start: '2027-03-16', end: '2027-03-18', cadence: 'annual', source: 'https://www.stand-infarma.es/' },
+  // Infarma 2027: Barcelona, recinto Gran Via de Fira Barcelona (alterna Madrid/Barcelona; revisado el 14/12/2026).
+  'stand-infarma': { start: '2027-03-16', end: '2027-03-18', cadence: 'annual', source: 'https://www.infarma.es/infarma-barcelona-2027-abre-inscripciones/' },
   'stand-logimat-stuttgart': { start: '2027-03-16', end: '2027-03-18', cadence: 'annual', source: 'https://www.logimat-messe.de/en' },
   'stand-mipim-cannes': { start: '2027-03-16', end: '2027-03-19', cadence: 'annual', source: 'https://www.mipim.com/en-gb.html' },
   'stand-rebuild-madrid': { start: '2027-03-16', end: '2027-03-18', cadence: 'annual', source: 'https://www.interempresas.net/Construccion/652055-Rebuild-2027-pondra-foco-integracion-sistemas-impulsar-construccion-industrializada.html' },
