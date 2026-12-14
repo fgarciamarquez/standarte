@@ -265,7 +265,24 @@ const out = projects.map((p, i) => {
   return entry;
 });
 
-const banner = `// Proyectos 3D de /proyectos/<id>: PROTOTIPOS de diseño (propuestas), no stands construidos.
+// Una copia con canónica al original lleva su mismo título y texto: son los mismos renders y
+// así no compite con otra página por un título propio (pasó con «…bodega de vinos en
+// Almendralejo», que coincidía con otro proyecto indexable).
+const byId = new Map(out.map((e) => [e.id, e]));
+for (const e of out) {
+  if (!e.canonicalOf) continue;
+  const o = byId.get(e.canonicalOf);
+  if (!o) throw new Error(`Canónica inexistente: ${e.canonicalOf}`);
+  for (const k of ['name', 'location', 'sector', 'city', 'title', 'valuesText']) e[k] = o[k];
+}
+const seenTitles = new Map();
+for (const e of out) {
+  if (e.canonicalOf) continue;
+  if (seenTitles.has(e.title.es)) throw new Error(`Título repetido: ${e.title.es} (${seenTitles.get(e.title.es)} y ${e.id})`);
+  seenTitles.set(e.title.es, e.id);
+}
+
+const banner =`// Proyectos 3D de /proyectos/<id>: PROTOTIPOS de diseño (propuestas), no stands construidos.
 // Textos generados por scripts/rewrite_project_texts.mjs a partir de lo que muestran los renders
 // (scripts/data/proyectos_prototipos.mjs). Sin nombres de empresa (decisión del usuario, 14/12/2026).
 `;

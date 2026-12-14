@@ -60,7 +60,7 @@ if (sky) {
   sky.src = '/img/skyluxe_video.mp4';
   sky.thumb = '/img/skyluxe_video_thumb.jpg';
   sky.title = 'Propuesta de stand 3D para una agencia inmobiliaria | Standarte';
-  sky.description = 'Recorrido en vídeo del prototipo 3D de stand que Standarte diseñó para una agencia inmobiliaria: cubierta ondulada en dorado, mesas altas y una pantalla elevada.';
+  sky.description = 'Recorrido en vídeo del prototipo 3D de stand a medida que Standarte diseñó para una agencia inmobiliaria: cubierta ondulada en dorado, mesas altas y una pantalla elevada.';
 }
 
 // El 9.º vídeo (slug proyecto-3d-9, fichero 11): stand tecnológico para MWC Barcelona, añadido el

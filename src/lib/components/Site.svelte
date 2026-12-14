@@ -1474,14 +1474,21 @@
 
   // Leyendas del carrusel (23/09/2026): título completo CON la ciudad («Stand … en Madrid»),
   // que empuja la expresión «stand … en {ciudad}», y alt descriptivo con la autoría.
-  // 14/12/2026: son prototipos 3D (propuestas), no stands construidos: el alt ya no dice
-  // «diseñado y montado».
   const carouselAltSuffix = {
-    es: 'propuesta de diseño 3D de Standarte', en: '3D design proposal by Standarte',
-    de: '3D-Entwurf von Standarte', pt: 'proposta de design 3D da Standarte',
-    fr: 'proposition de design 3D de Standarte', it: 'proposta di design 3D di Standarte',
-    nl: '3D-ontwerpvoorstel van Standarte', zh: 'Standarte 的3D设计方案',
-    hi: 'Standarte का 3D डिज़ाइन प्रस्ताव', ko: 'Standarte의 3D 디자인 제안', ja: 'Standarteによる3Dデザイン提案'
+    // 14/12/2026: el alt anterior («stand diseñado y montado por Standarte») afirmaba que se había
+    // montado. Se conservan sus palabras (diseñado, montado; designed, built; conçu, monté…) sin
+    // esa afirmación: la regla del sitio es sumar términos, nunca quitarlos.
+    es: 'propuesta de diseño 3D de Standarte: stand diseñado a medida para ser fabricado y montado por Standarte',
+    en: '3D design proposal by Standarte: custom stand designed to be built by Standarte',
+    de: '3D-Entwurf von Standarte: Messestand individuell entworfen, um von Standarte gebaut zu werden',
+    pt: 'proposta de design 3D da Standarte: stand desenhado à medida para ser fabricado e montado pela Standarte',
+    fr: 'proposition de design 3D de Standarte : stand conçu sur mesure pour être fabriqué et monté par Standarte',
+    it: 'proposta di design 3D di Standarte: stand progettato su misura per essere costruito e allestito da Standarte',
+    nl: '3D-ontwerpvoorstel van Standarte: stand op maat ontworpen om door Standarte gebouwd te worden',
+    zh: 'Standarte 的3D设计方案：可由 Standarte 设计搭建的展台',
+    hi: 'Standarte का 3D डिज़ाइन प्रस्ताव: Standarte द्वारा डिज़ाइन और निर्मित किए जाने के लिए स्टैंड',
+    ko: 'Standarte의 3D 디자인 제안: Standarte가 디자인하고 시공할 맞춤 부스',
+    ja: 'Standarteによる3Dデザイン提案：Standarteが設計し、施工まで対応するブース'
   };
   function carouselAlt(project) {
     return `${getProjectTitle(project)} — ${carouselAltSuffix[lang] || carouselAltSuffix.es}`;
