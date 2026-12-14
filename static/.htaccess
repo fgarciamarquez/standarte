@@ -24,6 +24,16 @@ DirectorySlash Off
   RewriteRule ^privacy_policy\.php$ https://standarte.es/ [R=301,L]
   RewriteRule ^cookie_policy\.php$ https://standarte.es/ [R=301,L]
 
+  # Variantes duplicadas que respondían 200 (14/12/2026): la home de idioma sin barra (/en)
+  # y pedida como fichero (/en.html) servían la misma página que su canónica /en/. Ningún
+  # enlace interno las usa; Google las tenía como alternativas o duplicadas.
+  # Solo la petición ORIGINAL (THE_REQUEST): /en/ se reescribe internamente a en.html y, sin
+  # esta condición, la regla volvería a saltar sobre en.html y entraría en bucle.
+  RewriteCond %{THE_REQUEST} \s/+(en|de|pt|fr|it|nl|zh|hi|ko|ja)(\.html)?[\s?]
+  RewriteRule ^(en|de|pt|fr|it|nl|zh|hi|ko|ja)(\.html)?$ https://standarte.es/$1/ [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?]
+  RewriteRule ^index\.html$ https://standarte.es/ [R=301,L]
+
   # Redirigir carpetas de idiomas a sus archivos HTML correspondientes para evitar error 403/500 por no tener index.html
   RewriteCond %{REQUEST_URI} ^/en/?$
   RewriteRule ^ en.html [L]
@@ -918,6 +928,21 @@ DirectorySlash Off
   # /blog (listado) -> blog.html, evitando la colisión 403 con la carpeta /blog/ de artículos
   RewriteCond %{REQUEST_URI} ^/blog/?$
   RewriteRule ^ blog.html [L]
+
+  # Cualquier página pedida como fichero .html (14/12/2026): /ferias/x.html, /actividad/x.html…
+  # respondían 200 con la misma página que /ferias/x. THE_REQUEST mira la petición del
+  # navegador, no la reescritura interna de abajo (que sí añade .html), así que no hay bucle.
+  # Fuera: el panel PHP y el fichero de prueba de correo.
+  RewriteCond %{THE_REQUEST} \s/+([^\s?]+?)\.html[\s?]
+  RewriteCond %{REQUEST_URI} !^/admin
+  RewriteCond %{REQUEST_URI} !^/test_email_preview\.html$
+  RewriteRule ^(.+?)\.html$ https://standarte.es/$1 [R=301,L]
+
+  # /proyectos/<id>/ con barra respondía 200 (la regla general de abajo excluye /proyectos/ para
+  # no encadenar saltos con los slugs antiguos). Aquí solo se redirige si existe la página
+  # ACTUAL (<id>.html), así que los slugs antiguos siguen con su 301 propio.
+  RewriteCond %{DOCUMENT_ROOT}/proyectos/$1.html -f
+  RewriteRule ^proyectos/([^/]+)/$ https://standarte.es/proyectos/$1 [R=301,L]
 
   # --- Barra final -> canónica sin barra (301) ---
   # DEBE ir ANTES del enrutado a .html de abajo: esa regla (^(.+?)/?$ -> $1.html [L]) sirve

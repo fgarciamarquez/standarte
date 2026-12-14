@@ -9,3 +9,6 @@ Disallow: /unsubscribe.php
 Disallow: /test_email_preview.html
 
 Sitemap: https://standarte.es/sitemap.xml
+# Índice por tipo de página e idioma (14/12/2026): enviarlo en Search Console para ver
+# cuántas se indexan de cada trozo.
+Sitemap: https://standarte.es/sitemap-index.xml
