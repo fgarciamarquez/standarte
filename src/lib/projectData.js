@@ -6,25 +6,25 @@ export const projects = [
     "id": "stand_para_herrajes_puertas_ventanas_madrid",
     "name": "Stand para un fabricante de herrajes para puertas y ventanas en Madrid",
     "location": "Madrid",
-    "image": "/img/idh_veteco_madrid/idh_01.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_01.avif",
     "images": [
-      "/img/idh_veteco_madrid/idh_01.avif",
-      "/img/idh_veteco_madrid/idh_02.avif",
-      "/img/idh_veteco_madrid/idh_03.avif",
-      "/img/idh_veteco_madrid/idh_04.avif",
-      "/img/idh_veteco_madrid/idh_05.avif",
-      "/img/idh_veteco_madrid/idh_06.avif",
-      "/img/idh_veteco_madrid/idh_07.avif",
-      "/img/idh_veteco_madrid/idh_08.avif",
-      "/img/idh_veteco_madrid/idh_09.avif",
-      "/img/idh_veteco_madrid/idh_10.avif",
-      "/img/idh_veteco_madrid/idh_11.avif",
-      "/img/idh_veteco_madrid/idh_12.avif",
-      "/img/idh_veteco_madrid/idh_13.avif",
-      "/img/idh_veteco_madrid/idh_14.avif",
-      "/img/idh_veteco_madrid/idh_15.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_07.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_08.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_09.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_10.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_11.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_12.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_13.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_14.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_15.avif"
     ],
-    "video": "/img/idh_veteco_madrid/idh_video.mp4",
+    "video": "/img/proyectos-3d/stand-para-un-fabricante-de-herrajes-para-puertas-y-ventanas-en-madrid_video.mp4",
     "sector": {
       "es": "un fabricante de herrajes para puertas y ventanas",
       "en": "a door and window hardware manufacturer",
@@ -82,16 +82,16 @@ export const projects = [
     "id": "stand_para_bodega_familia_bujanda_ciudad_real",
     "name": "Stand para una bodega de vinos en Ciudad Real",
     "location": "Ciudad Real",
-    "image": "/img/familia_bujanda/bujanda_01.avif",
+    "image": "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-ciudad-real_01.avif",
     "images": [
-      "/img/familia_bujanda/bujanda_01.avif",
-      "/img/familia_bujanda/bujanda_02.avif",
-      "/img/familia_bujanda/bujanda_03.avif",
-      "/img/familia_bujanda/bujanda_04.avif",
-      "/img/familia_bujanda/bujanda_05.avif",
-      "/img/familia_bujanda/bujanda_06.avif"
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-ciudad-real_01.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-ciudad-real_02.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-ciudad-real_03.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-ciudad-real_04.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-ciudad-real_05.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-ciudad-real_06.avif"
     ],
-    "video": "/img/familia_bujanda/bujanda_video.mp4",
+    "video": "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-ciudad-real_video.mp4",
     "sector": {
       "es": "una bodega de vinos",
       "en": "a winery",
@@ -149,25 +149,25 @@ export const projects = [
     "id": "stand_para_distribucion_vinos_ciudad_real",
     "name": "Stand para una distribuidora de vinos en Ciudad Real",
     "location": "Ciudad Real",
-    "image": "/img/foodespain/foobespain_01.avif",
+    "image": "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_01.avif",
     "images": [
-      "/img/foodespain/foobespain_01.avif",
-      "/img/foodespain/foobespain_02.avif",
-      "/img/foodespain/foobespain_03.avif",
-      "/img/foodespain/foobespain_04.avif",
-      "/img/foodespain/foobespain_05.avif",
-      "/img/foodespain/foobespain_06.avif",
-      "/img/foodespain/foobespain_07.avif",
-      "/img/foodespain/foobespain_08.avif",
-      "/img/foodespain/foobespain_09.avif",
-      "/img/foodespain/foobespain_10.avif",
-      "/img/foodespain/foobespain_11.avif",
-      "/img/foodespain/foobespain_12.avif",
-      "/img/foodespain/foobespain_13.avif",
-      "/img/foodespain/foobespain_14.avif",
-      "/img/foodespain/foobespain_15.avif"
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_01.avif",
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_02.avif",
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_03.avif",
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_04.avif",
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_05.avif",
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_06.avif",
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_07.avif",
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_08.avif",
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_09.avif",
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_10.avif",
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_11.avif",
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_12.avif",
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_13.avif",
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_14.avif",
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_15.avif"
     ],
-    "video": "/img/foodespain/foobespain_video.mp4",
+    "video": "/img/proyectos-3d/stand-para-una-distribuidora-de-vinos-en-ciudad-real_video.mp4",
     "sector": {
       "es": "una distribuidora de vinos",
       "en": "a wine distributor",
@@ -225,13 +225,13 @@ export const projects = [
     "id": "stand_para_empresa_de_software_de_trafico_aereo_en_madrid",
     "name": "Stand para una empresa de software de tráfico aéreo en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/42solutions_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-software-de-trafico-aereo-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/42solutions_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/42solutions_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/42solutions_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/42solutions_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/42solutions_stand_fabricado_por_standarte_en_madrid_004.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-trafico-aereo-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-trafico-aereo-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-trafico-aereo-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-trafico-aereo-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-trafico-aereo-en-madrid_05.avif"
     ],
     "sector": {
       "es": "una empresa de software de tráfico aéreo",
@@ -290,13 +290,13 @@ export const projects = [
     "id": "stand_para_empresa_de_apuestas_online_en_madrid",
     "name": "Stand para una empresa de apuestas en línea en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/777_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-apuestas-en-linea-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/777_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/777_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/777_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/777_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/777_stand_fabricado_por_standarte_en_madrid_004.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-apuestas-en-linea-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-apuestas-en-linea-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-apuestas-en-linea-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-apuestas-en-linea-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-apuestas-en-linea-en-madrid_05.avif"
     ],
     "sector": {
       "es": "una empresa de apuestas en línea",
@@ -355,14 +355,14 @@ export const projects = [
     "id": "stand_para_empresa_de_software_de_apuestas_en_malaga",
     "name": "Stand para una empresa de software de apuestas en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/a_bet_a_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-software-de-apuestas-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/a_bet_a_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/a_bet_a_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/a_bet_a_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/a_bet_a_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/a_bet_a_stand_fabricado_por_standarte_en_malaga_004.avif",
-      "/img/3D_prototype/a_bet_a_stand_fabricado_por_standarte_en_malaga_005.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-apuestas-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-apuestas-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-apuestas-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-apuestas-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-apuestas-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-apuestas-en-malaga_06.avif"
     ],
     "sector": {
       "es": "una empresa de software de apuestas",
@@ -421,14 +421,14 @@ export const projects = [
     "id": "stand_para_empresa_de_auditoria_y_contabilidad_en_bilbao",
     "name": "Stand para una firma de auditoría y contabilidad en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/aab_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-firma-de-auditoria-y-contabilidad-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/aab_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/aab_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/aab_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/aab_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/aab_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/aab_stand_fabricado_por_standarte_en_bilbao_005.avif"
+      "/img/proyectos-3d/stand-para-una-firma-de-auditoria-y-contabilidad-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-firma-de-auditoria-y-contabilidad-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-firma-de-auditoria-y-contabilidad-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-firma-de-auditoria-y-contabilidad-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-firma-de-auditoria-y-contabilidad-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-una-firma-de-auditoria-y-contabilidad-en-bilbao_06.avif"
     ],
     "sector": {
       "es": "una firma de auditoría y contabilidad",
@@ -487,13 +487,13 @@ export const projects = [
     "id": "stand_para_aerolinea_de_carga_en_bilbao",
     "name": "Stand para una aerolínea de carga en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/aercaribe_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-aerolinea-de-carga-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/aercaribe_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/aercaribe_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/aercaribe_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/aercaribe_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/aercaribe_stand_fabricado_por_standarte_en_bilbao_004.avif"
+      "/img/proyectos-3d/stand-para-una-aerolinea-de-carga-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-aerolinea-de-carga-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-aerolinea-de-carga-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-aerolinea-de-carga-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-aerolinea-de-carga-en-bilbao_05.avif"
     ],
     "sector": {
       "es": "una aerolínea de carga",
@@ -552,15 +552,15 @@ export const projects = [
     "id": "stand_para_empresa_de_shisha_en_bilbao",
     "name": "Stand para una marca de cachimbas en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/afendi_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-marca-de-cachimbas-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/afendi_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/afendi_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/afendi_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/afendi_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/afendi_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/afendi_stand_fabricado_por_standarte_en_bilbao_005.avif",
-      "/img/3D_prototype/afendi_stand_fabricado_por_standarte_en_bilbao_006.avif"
+      "/img/proyectos-3d/stand-para-una-marca-de-cachimbas-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-cachimbas-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-cachimbas-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-cachimbas-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-cachimbas-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-cachimbas-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-cachimbas-en-bilbao_07.avif"
     ],
     "sector": {
       "es": "una marca de cachimbas",
@@ -619,13 +619,13 @@ export const projects = [
     "id": "stand_para_empresa_del_sector_sanitario_en_madrid",
     "name": "Stand para una empresa del sector sanitario en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/agena_saglik_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-del-sector-sanitario-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/agena_saglik_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/agena_saglik_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/agena_saglik_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/agena_saglik_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/agena_saglik_stand_fabricado_por_standarte_en_madrid_004.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-sanitario-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-sanitario-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-sanitario-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-sanitario-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-sanitario-en-madrid_05.avif"
     ],
     "sector": {
       "es": "una empresa del sector sanitario",
@@ -684,12 +684,12 @@ export const projects = [
     "id": "stand_para_fabricante_de_sistemas_de_conduccion_electrica_en_madrid",
     "name": "Stand para un fabricante de sistemas de conducción eléctrica en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/aiscan_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-sistemas-de-conduccion-electrica-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/aiscan_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/aiscan_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/aiscan_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/aiscan_stand_fabricado_por_standarte_en_madrid_003.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-sistemas-de-conduccion-electrica-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-sistemas-de-conduccion-electrica-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-sistemas-de-conduccion-electrica-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-sistemas-de-conduccion-electrica-en-madrid_04.avif"
     ],
     "sector": {
       "es": "un fabricante de sistemas de conducción eléctrica",
@@ -748,23 +748,23 @@ export const projects = [
     "id": "stand_para_empresa_exportadora_de_frutas_y_verduras_en_barcelona",
     "name": "Stand para una exportadora de frutas y verduras en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona_004.avif",
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona_005.avif",
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona_006.avif",
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona_007.avif",
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona_008.avif",
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona_009.avif",
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona_010.avif",
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona_011.avif",
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona_012.avif",
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona_013.avif",
-      "/img/3D_prototype/aksun_stand_fabricado_por_standarte_en_barcelona_014.avif"
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_06.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_07.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_08.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_09.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_10.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_11.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_12.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_13.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_14.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-frutas-y-verduras-en-barcelona_15.avif"
     ],
     "sector": {
       "es": "una exportadora de frutas y verduras",
@@ -823,12 +823,12 @@ export const projects = [
     "id": "stand_para_empresa_cro_europea_en_madrid",
     "name": "Stand para una organización europea de investigación por contrato (CRO) en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/apices_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-organizacion-europea-de-investigacion-por-contrato-cro-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/apices_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/apices_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/apices_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/apices_stand_fabricado_por_standarte_en_madrid_003.avif"
+      "/img/proyectos-3d/stand-para-una-organizacion-europea-de-investigacion-por-contrato-cro-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-organizacion-europea-de-investigacion-por-contrato-cro-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-organizacion-europea-de-investigacion-por-contrato-cro-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-organizacion-europea-de-investigacion-por-contrato-cro-en-madrid_04.avif"
     ],
     "sector": {
       "es": "una organización europea de investigación por contrato (CRO)",
@@ -887,17 +887,17 @@ export const projects = [
     "id": "stand_para_empresa_de_productos_para_unas_en_madrid",
     "name": "Stand para una marca de productos para uñas en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/apres_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-marca-de-productos-para-unas-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/apres_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/apres_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/apres_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/apres_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/apres_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/apres_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/apres_stand_fabricado_por_standarte_en_madrid_006.avif",
-      "/img/3D_prototype/apres_stand_fabricado_por_standarte_en_madrid_007.avif",
-      "/img/3D_prototype/apres_stand_fabricado_por_standarte_en_madrid_008.avif"
+      "/img/proyectos-3d/stand-para-una-marca-de-productos-para-unas-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-productos-para-unas-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-productos-para-unas-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-productos-para-unas-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-productos-para-unas-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-productos-para-unas-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-productos-para-unas-en-madrid_07.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-productos-para-unas-en-madrid_08.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-productos-para-unas-en-madrid_09.avif"
     ],
     "sector": {
       "es": "una marca de productos para uñas",
@@ -956,19 +956,19 @@ export const projects = [
     "id": "stand_para_distribuidor_de_uvas_de_mesa_en_madrid",
     "name": "Stand para un distribuidor de uvas de mesa en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/arra_backlight_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-un-distribuidor-de-uvas-de-mesa-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/arra_backlight_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/arra_backlight_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/arra_backlight_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/arra_backlight_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/arra_backlight_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/arra_backlight_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/arra_backlight_stand_fabricado_por_standarte_en_madrid_006.avif",
-      "/img/3D_prototype/arra_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/arra_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/arra_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/arra_stand_fabricado_por_standarte_en_bilbao_003.avif"
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-uvas-de-mesa-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-uvas-de-mesa-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-uvas-de-mesa-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-uvas-de-mesa-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-uvas-de-mesa-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-uvas-de-mesa-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-uvas-de-mesa-en-madrid_07.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-uvas-de-mesa-en-madrid_08.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-uvas-de-mesa-en-madrid_09.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-uvas-de-mesa-en-madrid_10.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-uvas-de-mesa-en-madrid_11.avif"
     ],
     "sector": {
       "es": "un distribuidor de uvas de mesa",
@@ -1027,16 +1027,16 @@ export const projects = [
     "id": "stand_para_empresa_de_automatizacion_por_vacio_en_bilbao",
     "name": "Stand para una empresa de automatización por vacío en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/ar_vacuum_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-por-vacio-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/ar_vacuum_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/ar_vacuum_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/ar_vacuum_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/ar_vacuum_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/ar_vacuum_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/ar_vacuum_stand_fabricado_por_standarte_en_bilbao_005.avif",
-      "/img/3D_prototype/ar_vacuum_stand_fabricado_por_standarte_en_bilbao_006.avif",
-      "/img/3D_prototype/ar_vacuum_stand_fabricado_por_standarte_en_bilbao_007.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-por-vacio-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-por-vacio-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-por-vacio-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-por-vacio-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-por-vacio-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-por-vacio-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-por-vacio-en-bilbao_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-por-vacio-en-bilbao_08.avif"
     ],
     "sector": {
       "es": "una empresa de automatización por vacío",
@@ -1095,15 +1095,15 @@ export const projects = [
     "id": "stand_para_operador_de_telecomunicaciones_en_madrid",
     "name": "Stand para un operador de telecomunicaciones en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/asteo_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-un-operador-de-telecomunicaciones-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/asteo_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/asteo_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/asteo_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/asteo_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/asteo_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/asteo_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/asteo_stand_fabricado_por_standarte_en_madrid_006.avif"
+      "/img/proyectos-3d/stand-para-un-operador-de-telecomunicaciones-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-un-operador-de-telecomunicaciones-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-un-operador-de-telecomunicaciones-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-un-operador-de-telecomunicaciones-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-un-operador-de-telecomunicaciones-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-un-operador-de-telecomunicaciones-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-un-operador-de-telecomunicaciones-en-madrid_07.avif"
     ],
     "sector": {
       "es": "un operador de telecomunicaciones",
@@ -1162,12 +1162,12 @@ export const projects = [
     "id": "stand_para_empresa_de_soluciones_informaticas_en_bilbao",
     "name": "Stand para una empresa de soluciones informáticas en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/avanzasis_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-informaticas-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/avanzasis_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/avanzasis_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/avanzasis_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/avanzasis_stand_fabricado_por_standarte_en_bilbao_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-informaticas-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-informaticas-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-informaticas-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-informaticas-en-bilbao_04.avif"
     ],
     "sector": {
       "es": "una empresa de soluciones informáticas",
@@ -1226,14 +1226,14 @@ export const projects = [
     "id": "stand_para_ayuntamiento_en_barcelona",
     "name": "Stand para un ayuntamiento en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/ayuntamiento_alcala_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-un-ayuntamiento-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/ayuntamiento_alcala_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/ayuntamiento_alcala_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/ayuntamiento_alcala_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/ayuntamiento_alcala_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/ayuntamiento_alcala_stand_fabricado_por_standarte_en_barcelona_004.avif",
-      "/img/3D_prototype/ayuntamiento_alcala_stand_fabricado_por_standarte_en_barcelona_005.avif"
+      "/img/proyectos-3d/stand-para-un-ayuntamiento-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-un-ayuntamiento-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-un-ayuntamiento-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-un-ayuntamiento-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-un-ayuntamiento-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-un-ayuntamiento-en-barcelona_06.avif"
     ],
     "sector": {
       "es": "un ayuntamiento",
@@ -1292,25 +1292,25 @@ export const projects = [
     "id": "stand_para_empresa_de_mobiliario_exterior_en_bilbao",
     "name": "Stand para un fabricante de mobiliario de exterior en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_005.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_006.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_007.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_008.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_009.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_010.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_011.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_012.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_013.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_014.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_015.avif",
-      "/img/3D_prototype/balliu_stand_fabricado_por_standarte_en_bilbao_016.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_07.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_08.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_09.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_10.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_11.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_12.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_13.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_14.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_15.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_16.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-mobiliario-de-exterior-en-bilbao_17.avif"
     ],
     "sector": {
       "es": "un fabricante de mobiliario de exterior",
@@ -1369,15 +1369,15 @@ export const projects = [
     "id": "stand_para_red_de_distribucion_de_materiales_de_construccion_en_barcelona",
     "name": "Stand para una red de distribución de materiales de construcción en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/bdb_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-red-de-distribucion-de-materiales-de-construccion-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/bdb_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/bdb_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/bdb_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/bdb_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/bdb_stand_fabricado_por_standarte_en_barcelona_004.avif",
-      "/img/3D_prototype/bdb_stand_fabricado_por_standarte_en_barcelona_005.avif",
-      "/img/3D_prototype/bdb_stand_fabricado_por_standarte_en_barcelona_006.avif"
+      "/img/proyectos-3d/stand-para-una-red-de-distribucion-de-materiales-de-construccion-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-red-de-distribucion-de-materiales-de-construccion-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-red-de-distribucion-de-materiales-de-construccion-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-red-de-distribucion-de-materiales-de-construccion-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-red-de-distribucion-de-materiales-de-construccion-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-una-red-de-distribucion-de-materiales-de-construccion-en-barcelona_06.avif",
+      "/img/proyectos-3d/stand-para-una-red-de-distribucion-de-materiales-de-construccion-en-barcelona_07.avif"
     ],
     "sector": {
       "es": "una red de distribución de materiales de construcción",
@@ -1436,12 +1436,12 @@ export const projects = [
     "id": "stand_para_fabricante_de_equipos_de_analisis_medico_en_malaga",
     "name": "Stand para un fabricante de equipos de análisis médico en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/bedfont_stand_fabricado_por_standarte_en_malaga_001.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-de-analisis-medico-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/bedfont_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/bedfont_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/bedfont_stand_fabricado_por_standarte_en_malaga_004.avif",
-      "/img/3D_prototype/bedfont_stand_fabricado_por_standarte_en_malaga_006.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-de-analisis-medico-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-de-analisis-medico-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-de-analisis-medico-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-de-analisis-medico-en-malaga_04.avif"
     ],
     "sector": {
       "es": "un fabricante de equipos de análisis médico",
@@ -1500,13 +1500,13 @@ export const projects = [
     "id": "stand_para_bodega_de_vinos_en_madrid",
     "name": "Stand para una bodega de vinos en Almendralejo",
     "location": "Almendralejo",
-    "image": "/img/3D_prototype/bodegas_im_stand_fabricado_por_standarte_en_madrid_005.avif",
+    "image": "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-almendralejo_01.avif",
     "images": [
-      "/img/3D_prototype/bodegas_im_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/bodegas_im_stand_fabricado_por_standarte_en_madrid_006.avif",
-      "/img/3D_prototype/bodegas_im_stand_fabricado_por_standarte_en_madrid_007.avif",
-      "/img/3D_prototype/bodegas_im_stand_fabricado_por_standarte_en_madrid_008.avif",
-      "/img/3D_prototype/bodegas_im_stand_fabricado_por_standarte_en_madrid_009.avif"
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-almendralejo_01.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-almendralejo_02.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-almendralejo_03.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-almendralejo_04.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-almendralejo_05.avif"
     ],
     "sector": {
       "es": "una bodega de vinos",
@@ -1565,20 +1565,20 @@ export const projects = [
     "id": "stand_para_empresa_del_sector_dental_en_bilbao",
     "name": "Stand para una empresa del sector dental en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/bredent_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-del-sector-dental-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/bredent_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/bredent_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/bredent_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/bredent_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/bredent_stand_fabricado_por_standarte_en_bilbao_005.avif",
-      "/img/3D_prototype/bredent_stand_fabricado_por_standarte_en_bilbao_006.avif",
-      "/img/3D_prototype/bredent_stand_fabricado_por_standarte_en_bilbao_007.avif",
-      "/img/3D_prototype/bredent_stand_fabricado_por_standarte_en_bilbao_008.avif",
-      "/img/3D_prototype/bredent_stand_fabricado_por_standarte_en_bilbao_009.avif",
-      "/img/3D_prototype/bredent_stand_fabricado_por_standarte_en_bilbao_010.avif",
-      "/img/3D_prototype/bredent_stand_fabricado_por_standarte_en_bilbao_011.avif",
-      "/img/3D_prototype/bredent_stand_fabricado_por_standarte_en_bilbao_012.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-dental-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-dental-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-dental-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-dental-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-dental-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-dental-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-dental-en-bilbao_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-dental-en-bilbao_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-dental-en-bilbao_09.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-dental-en-bilbao_10.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-dental-en-bilbao_11.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-dental-en-bilbao_12.avif"
     ],
     "sector": {
       "es": "una empresa del sector dental",
@@ -1637,12 +1637,12 @@ export const projects = [
     "id": "stand_para_empresa_de_fabricacion_y_venta_de_gafas_en_barcelona",
     "name": "Stand para una empresa de fabricación y venta de gafas en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/charly_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-fabricacion-y-venta-de-gafas-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/charly_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/charly_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/charly_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/charly_stand_fabricado_por_standarte_en_barcelona_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-fabricacion-y-venta-de-gafas-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-fabricacion-y-venta-de-gafas-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-fabricacion-y-venta-de-gafas-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-fabricacion-y-venta-de-gafas-en-barcelona_04.avif"
     ],
     "sector": {
       "es": "una empresa de fabricación y venta de gafas",
@@ -1701,16 +1701,16 @@ export const projects = [
     "id": "stand_para_sociedad_medica_europea_en_malaga",
     "name": "Stand para una sociedad médica europea en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/cirse_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-sociedad-medica-europea-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/cirse_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/cirse_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/cirse_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/cirse_stand_fabricado_por_standarte_en_malaga_004.avif",
-      "/img/3D_prototype/cirse_stand_fabricado_por_standarte_en_malaga_005.avif",
-      "/img/3D_prototype/cirse_stand_fabricado_por_standarte_en_malaga_006.avif",
-      "/img/3D_prototype/cirse_stand_fabricado_por_standarte_en_malaga_007.avif",
-      "/img/3D_prototype/cirse_stand_fabricado_por_standarte_en_malaga_009.avif"
+      "/img/proyectos-3d/stand-para-una-sociedad-medica-europea-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-sociedad-medica-europea-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-sociedad-medica-europea-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-sociedad-medica-europea-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-una-sociedad-medica-europea-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-una-sociedad-medica-europea-en-malaga_06.avif",
+      "/img/proyectos-3d/stand-para-una-sociedad-medica-europea-en-malaga_07.avif",
+      "/img/proyectos-3d/stand-para-una-sociedad-medica-europea-en-malaga_08.avif"
     ],
     "sector": {
       "es": "una sociedad médica europea",
@@ -1769,18 +1769,18 @@ export const projects = [
     "id": "stand_para_distribuidor_de_materiales_de_construccion_en_malaga",
     "name": "Stand para un distribuidor de materiales de construcción en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/collvila_sabierto_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-un-distribuidor-de-materiales-de-construccion-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/collvila_sabierto_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/collvila_sabierto_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/collvila_sabierto_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/collvila_sabierto_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/collvila_sabierto_stand_fabricado_por_standarte_en_malaga_004.avif",
-      "/img/3D_prototype/collvila_sabierto_stand_fabricado_por_standarte_en_malaga_005.avif",
-      "/img/3D_prototype/collvila_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/collvila_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/collvila_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/collvila_stand_fabricado_por_standarte_en_bilbao_003.avif"
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-materiales-de-construccion-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-materiales-de-construccion-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-materiales-de-construccion-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-materiales-de-construccion-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-materiales-de-construccion-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-materiales-de-construccion-en-malaga_06.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-materiales-de-construccion-en-malaga_07.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-materiales-de-construccion-en-malaga_08.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-materiales-de-construccion-en-malaga_09.avif",
+      "/img/proyectos-3d/stand-para-un-distribuidor-de-materiales-de-construccion-en-malaga_10.avif"
     ],
     "sector": {
       "es": "un distribuidor de materiales de construcción",
@@ -1839,19 +1839,19 @@ export const projects = [
     "id": "stand_para_empresa_de_diseno_y_marketing_en_malaga",
     "name": "Stand para una agencia de diseño y marketing en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/creative_1_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-agencia-de-diseno-y-marketing-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/creative_1_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/creative_2_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/creative_3_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/creative_4_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/creative_5_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/creatives_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/creatives_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/creatives_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/creatives_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/creatives_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/creatives_stand_fabricado_por_standarte_en_bilbao_005.avif"
+      "/img/proyectos-3d/stand-para-una-agencia-de-diseno-y-marketing-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-de-diseno-y-marketing-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-de-diseno-y-marketing-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-de-diseno-y-marketing-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-de-diseno-y-marketing-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-de-diseno-y-marketing-en-malaga_06.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-de-diseno-y-marketing-en-malaga_07.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-de-diseno-y-marketing-en-malaga_08.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-de-diseno-y-marketing-en-malaga_09.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-de-diseno-y-marketing-en-malaga_10.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-de-diseno-y-marketing-en-malaga_11.avif"
     ],
     "sector": {
       "es": "una agencia de diseño y marketing",
@@ -1910,15 +1910,15 @@ export const projects = [
     "id": "stand_para_empresa_de_bisuteria_en_malaga",
     "name": "Stand para una marca de bisutería en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/cucocuca_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-marca-de-bisuteria-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/cucocuca_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/cucocuca_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/cucocuca_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/cucocuca_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/cucocuca_stand_fabricado_por_standarte_en_malaga_004.avif",
-      "/img/3D_prototype/cucocuca_stand_fabricado_por_standarte_en_malaga_005.avif",
-      "/img/3D_prototype/cucocuca_stand_fabricado_por_standarte_en_malaga_006.avif"
+      "/img/proyectos-3d/stand-para-una-marca-de-bisuteria-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-bisuteria-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-bisuteria-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-bisuteria-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-bisuteria-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-bisuteria-en-malaga_06.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-bisuteria-en-malaga_07.avif"
     ],
     "sector": {
       "es": "una marca de bisutería",
@@ -1977,14 +1977,14 @@ export const projects = [
     "id": "stand_para_empresa_de_soluciones_globales_en_malaga",
     "name": "Stand para una empresa de soluciones globales en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/dar_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-globales-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/dar_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/dar_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/dar_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/dar_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/dar_stand_fabricado_por_standarte_en_malaga_004.avif",
-      "/img/3D_prototype/dar_stand_fabricado_por_standarte_en_malaga_005.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-globales-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-globales-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-globales-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-globales-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-globales-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-globales-en-malaga_06.avif"
     ],
     "sector": {
       "es": "una empresa de soluciones globales",
@@ -2043,11 +2043,11 @@ export const projects = [
     "id": "stand_para_empresa_de_almacenes_automaticos_en_malaga",
     "name": "Stand para una empresa de almacenes automáticos en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/dimasimma_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-almacenes-automaticos-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/dimasimma_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/dimasimma_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/dimasimma_stand_fabricado_por_standarte_en_malaga_002.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-almacenes-automaticos-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-almacenes-automaticos-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-almacenes-automaticos-en-malaga_03.avif"
     ],
     "sector": {
       "es": "una empresa de almacenes automáticos",
@@ -2106,15 +2106,15 @@ export const projects = [
     "id": "stand_para_mayorista_de_golosinas_y_juguetes_en_madrid",
     "name": "Stand para un mayorista de golosinas y juguetes en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/disgo_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-un-mayorista-de-golosinas-y-juguetes-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/disgo_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/disgo_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/disgo_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/disgo_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/disgo_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/disgo_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/disgo_stand_fabricado_por_standarte_en_madrid_006.avif"
+      "/img/proyectos-3d/stand-para-un-mayorista-de-golosinas-y-juguetes-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-un-mayorista-de-golosinas-y-juguetes-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-un-mayorista-de-golosinas-y-juguetes-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-un-mayorista-de-golosinas-y-juguetes-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-un-mayorista-de-golosinas-y-juguetes-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-un-mayorista-de-golosinas-y-juguetes-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-un-mayorista-de-golosinas-y-juguetes-en-madrid_07.avif"
     ],
     "sector": {
       "es": "un mayorista de golosinas y juguetes",
@@ -2173,20 +2173,20 @@ export const projects = [
     "id": "stand_para_fabricante_de_morteros_en_barcelona",
     "name": "Stand para un fabricante de morteros en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/dracfort_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-morteros-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/dracfort_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/dracfort_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/dracfort_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/dracfort_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/dracfort_stand_fabricado_por_standarte_en_barcelona_004.avif",
-      "/img/3D_prototype/dracfort_stand_fabricado_por_standarte_en_barcelona_005.avif",
-      "/img/3D_prototype/dracfort_stand_fabricado_por_standarte_en_barcelona_006.avif",
-      "/img/3D_prototype/dracfort_stand_fabricado_por_standarte_en_barcelona_007.avif",
-      "/img/3D_prototype/dracfort_stand_fabricado_por_standarte_en_barcelona_008.avif",
-      "/img/3D_prototype/dracfort_stand_fabricado_por_standarte_en_barcelona_009.avif",
-      "/img/3D_prototype/dracfort_stand_fabricado_por_standarte_en_barcelona_010.avif",
-      "/img/3D_prototype/dracfort_stand_fabricado_por_standarte_en_barcelona_011.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-morteros-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-morteros-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-morteros-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-morteros-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-morteros-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-morteros-en-barcelona_06.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-morteros-en-barcelona_07.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-morteros-en-barcelona_08.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-morteros-en-barcelona_09.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-morteros-en-barcelona_10.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-morteros-en-barcelona_11.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-morteros-en-barcelona_12.avif"
     ],
     "sector": {
       "es": "un fabricante de morteros",
@@ -2245,13 +2245,13 @@ export const projects = [
     "id": "stand_para_empresa_de_software_de_emergencias_en_madrid",
     "name": "Stand para una empresa de software de emergencias en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/drag_barato_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-software-de-emergencias-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/drag_barato_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/drag_barato_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/drag_barato_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/drag_barato_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/drag_barato_stand_fabricado_por_standarte_en_madrid_004.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-emergencias-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-emergencias-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-emergencias-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-emergencias-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-software-de-emergencias-en-madrid_05.avif"
     ],
     "sector": {
       "es": "una empresa de software de emergencias",
@@ -2310,16 +2310,16 @@ export const projects = [
     "id": "stand_para_empresa_de_tecnologia_agricola_en_barcelona",
     "name": "Stand para una empresa de tecnología agrícola en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/ecorobotix_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-agricola-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/ecorobotix_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/ecorobotix_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/ecorobotix_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/ecorobotix_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/ecorobotix_stand_fabricado_por_standarte_en_barcelona_004.avif",
-      "/img/3D_prototype/ecorobotix_stand_fabricado_por_standarte_en_barcelona_005.avif",
-      "/img/3D_prototype/ecorobotix_stand_fabricado_por_standarte_en_barcelona_006.avif",
-      "/img/3D_prototype/ecorobotix_stand_fabricado_por_standarte_en_barcelona_007.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-agricola-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-agricola-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-agricola-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-agricola-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-agricola-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-agricola-en-barcelona_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-agricola-en-barcelona_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-agricola-en-barcelona_08.avif"
     ],
     "sector": {
       "es": "una empresa de tecnología agrícola",
@@ -2378,16 +2378,16 @@ export const projects = [
     "id": "stand_para_empresa_de_equipos_de_aviacion_en_madrid",
     "name": "Stand para una empresa de equipos de aviación en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/einsa_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-equipos-de-aviacion-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/einsa_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/einsa_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/einsa_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/einsa_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/einsa_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/einsa_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/einsa_stand_fabricado_por_standarte_en_madrid_006.avif",
-      "/img/3D_prototype/einsa_stand_fabricado_por_standarte_en_madrid_007.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-equipos-de-aviacion-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-equipos-de-aviacion-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-equipos-de-aviacion-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-equipos-de-aviacion-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-equipos-de-aviacion-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-equipos-de-aviacion-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-equipos-de-aviacion-en-madrid_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-equipos-de-aviacion-en-madrid_08.avif"
     ],
     "sector": {
       "es": "una empresa de equipos de aviación",
@@ -2446,15 +2446,15 @@ export const projects = [
     "id": "stand_para_empresa_de_soluciones_de_pago_en_malaga",
     "name": "Stand para una empresa de soluciones de pago en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/emerchantpay_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-de-pago-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/emerchantpay_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/emerchantpay_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/emerchantpay_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/emerchantpay_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/emerchantpay_stand_fabricado_por_standarte_en_malaga_004.avif",
-      "/img/3D_prototype/emerchantpay_stand_fabricado_por_standarte_en_malaga_005.avif",
-      "/img/3D_prototype/emerchantpay_stand_fabricado_por_standarte_en_malaga_006.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-de-pago-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-de-pago-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-de-pago-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-de-pago-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-de-pago-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-de-pago-en-malaga_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-de-pago-en-malaga_07.avif"
     ],
     "sector": {
       "es": "una empresa de soluciones de pago",
@@ -2513,13 +2513,13 @@ export const projects = [
     "id": "stand_para_empresa_de_perfumeria_artistica_en_malaga",
     "name": "Stand para una casa de perfumería artística en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/esxence_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-casa-de-perfumeria-artistica-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/esxence_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/esxence_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/esxence_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/esxence_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/esxence_stand_fabricado_por_standarte_en_malaga_004.avif"
+      "/img/proyectos-3d/stand-para-una-casa-de-perfumeria-artistica-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-casa-de-perfumeria-artistica-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-casa-de-perfumeria-artistica-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-casa-de-perfumeria-artistica-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-una-casa-de-perfumeria-artistica-en-malaga_05.avif"
     ],
     "sector": {
       "es": "una casa de perfumería artística",
@@ -2578,17 +2578,17 @@ export const projects = [
     "id": "stand_para_fabricante_de_elastomeros_en_bilbao",
     "name": "Stand para un fabricante de elastómeros en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/exsto_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-elastomeros-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/exsto_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/exsto_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/exsto_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/exsto_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/exsto_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/exsto_stand_fabricado_por_standarte_en_bilbao_005.avif",
-      "/img/3D_prototype/exsto_stand_fabricado_por_standarte_en_bilbao_006.avif",
-      "/img/3D_prototype/exsto_stand_fabricado_por_standarte_en_bilbao_007.avif",
-      "/img/3D_prototype/exsto_stand_fabricado_por_standarte_en_bilbao_008.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-elastomeros-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-elastomeros-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-elastomeros-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-elastomeros-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-elastomeros-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-elastomeros-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-elastomeros-en-bilbao_07.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-elastomeros-en-bilbao_08.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-elastomeros-en-bilbao_09.avif"
     ],
     "sector": {
       "es": "un fabricante de elastómeros",
@@ -2647,12 +2647,12 @@ export const projects = [
     "id": "stand_para_fabricante_de_equipos_industriales_en_madrid",
     "name": "Stand para un fabricante de equipos industriales en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/fazendas_0_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-industriales-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/fazendas_0_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/fazendas_0_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/fazendas_0_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/fazendas_0_stand_fabricado_por_standarte_en_madrid_003.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-industriales-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-industriales-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-industriales-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-industriales-en-madrid_04.avif"
     ],
     "sector": {
       "es": "un fabricante de equipos industriales",
@@ -2711,12 +2711,12 @@ export const projects = [
     "id": "stand_para_empresa_de_soluciones_avicolas_en_madrid",
     "name": "Stand para una empresa de soluciones avícolas en Don Benito",
     "location": "Don Benito",
-    "image": "/img/3D_prototype/fienhage_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-avicolas-en-don-benito_01.avif",
     "images": [
-      "/img/3D_prototype/fienhage_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/fienhage_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/fienhage_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/fienhage_stand_fabricado_por_standarte_en_madrid_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-avicolas-en-don-benito_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-avicolas-en-don-benito_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-avicolas-en-don-benito_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-avicolas-en-don-benito_04.avif"
     ],
     "sector": {
       "es": "una empresa de soluciones avícolas",
@@ -2775,21 +2775,21 @@ export const projects = [
     "id": "stand_para_empresa_de_packaging_en_bilbao",
     "name": "Stand para una empresa de packaging en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/flexomed_mofificaciones_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-packaging-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/flexomed_mofificaciones_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/flexomed_mofificaciones_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/flexomed_mofificaciones_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/flexomed_mofificaciones_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/flexomed_mofificaciones_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/flexomed_mofificaciones_stand_fabricado_por_standarte_en_bilbao_005.avif",
-      "/img/3D_prototype/flexomed_mofificaciones_stand_fabricado_por_standarte_en_bilbao_006.avif",
-      "/img/3D_prototype/flexomed_mofificaciones_stand_fabricado_por_standarte_en_bilbao_007.avif",
-      "/img/3D_prototype/flexomed_mofificaciones_stand_fabricado_por_standarte_en_bilbao_008.avif",
-      "/img/3D_prototype/flexomed_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/flexomed_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/flexomed_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/flexomed_stand_fabricado_por_standarte_en_malaga_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-packaging-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-packaging-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-packaging-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-packaging-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-packaging-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-packaging-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-packaging-en-bilbao_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-packaging-en-bilbao_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-packaging-en-bilbao_09.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-packaging-en-bilbao_10.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-packaging-en-bilbao_11.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-packaging-en-bilbao_12.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-packaging-en-bilbao_13.avif"
     ],
     "sector": {
       "es": "una empresa de packaging",
@@ -2848,17 +2848,17 @@ export const projects = [
     "id": "stand_para_empresa_de_alimentos_congelados_en_madrid",
     "name": "Stand para una empresa de alimentos congelados en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/fripozo_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-alimentos-congelados-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/fripozo_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/fripozo_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/fripozo_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/fripozo_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/fripozo_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/fripozo_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/fripozo_stand_fabricado_por_standarte_en_madrid_006.avif",
-      "/img/3D_prototype/fripozo_stand_fabricado_por_standarte_en_madrid_007.avif",
-      "/img/3D_prototype/fripozo_stand_fabricado_por_standarte_en_madrid_008.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentos-congelados-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentos-congelados-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentos-congelados-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentos-congelados-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentos-congelados-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentos-congelados-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentos-congelados-en-madrid_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentos-congelados-en-madrid_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentos-congelados-en-madrid_09.avif"
     ],
     "sector": {
       "es": "una empresa de alimentos congelados",
@@ -2917,15 +2917,15 @@ export const projects = [
     "id": "stand_para_fundacion_de_formacion_en_bilbao",
     "name": "Stand para una fundación de formación en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/fundae_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-fundacion-de-formacion-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/fundae_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/fundae_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/fundae_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/fundae_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/fundae_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/fundae_stand_fabricado_por_standarte_en_bilbao_005.avif",
-      "/img/3D_prototype/fundae_stand_fabricado_por_standarte_en_bilbao_006.avif"
+      "/img/proyectos-3d/stand-para-una-fundacion-de-formacion-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-fundacion-de-formacion-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-fundacion-de-formacion-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-fundacion-de-formacion-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-fundacion-de-formacion-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-una-fundacion-de-formacion-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-una-fundacion-de-formacion-en-bilbao_07.avif"
     ],
     "sector": {
       "es": "una fundación de formación",
@@ -2984,11 +2984,11 @@ export const projects = [
     "id": "stand_para_empresa_vitivinicola_en_madrid",
     "name": "Stand para una empresa vitivinícola en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/gabelloto_clayver_mureco_almacén_cuadrado_stand_fabricado_por_standarte_en_madrid_004.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-vitivinicola-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/gabelloto_clayver_mureco_almacén_cuadrado_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/gabelloto_clayver_mureco_almacén_cuadrado_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/gabelloto_clayver_mureco_almacén_cuadrado_stand_fabricado_por_standarte_en_madrid_006.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-vitivinicola-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-vitivinicola-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-vitivinicola-en-madrid_03.avif"
     ],
     "sector": {
       "es": "una empresa vitivinícola",
@@ -3047,13 +3047,13 @@ export const projects = [
     "id": "stand_para_empresa_de_garantia_mutua_en_barcelona",
     "name": "Stand para una sociedad de garantía mutua en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/garantia_mutua_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-sociedad-de-garantia-mutua-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/garantia_mutua_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/garantia_mutua_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/garantia_mutua_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/garantia_mutua_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/garantia_mutua_stand_fabricado_por_standarte_en_barcelona_004.avif"
+      "/img/proyectos-3d/stand-para-una-sociedad-de-garantia-mutua-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-sociedad-de-garantia-mutua-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-sociedad-de-garantia-mutua-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-sociedad-de-garantia-mutua-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-sociedad-de-garantia-mutua-en-barcelona_05.avif"
     ],
     "sector": {
       "es": "una sociedad de garantía mutua",
@@ -3112,12 +3112,12 @@ export const projects = [
     "id": "stand_para_empresa_de_diseno_hostelero_en_malaga",
     "name": "Stand para una empresa de diseño hostelero en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/gastro_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-diseno-hostelero-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/gastro_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/gastro_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/gastro_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/gastro_stand_fabricado_por_standarte_en_malaga_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-diseno-hostelero-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diseno-hostelero-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diseno-hostelero-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diseno-hostelero-en-malaga_04.avif"
     ],
     "sector": {
       "es": "una empresa de diseño hostelero",
@@ -3176,15 +3176,15 @@ export const projects = [
     "id": "stand_para_empresa_de_helados_artesanales_en_barcelona",
     "name": "Stand para una marca de helados artesanales en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/gelatidino_vista_1_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-marca-de-helados-artesanales-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/gelatidino_vista_1_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/gelatidino_vista_2_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/gelatidino_vista_3_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/gelatidino_vista_4_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/gelatidino_vista_5_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/gelatidino_vista_6_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/gelatidino_vista_planta_stand_fabricado_por_standarte_en_malaga.avif"
+      "/img/proyectos-3d/stand-para-una-marca-de-helados-artesanales-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-helados-artesanales-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-helados-artesanales-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-helados-artesanales-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-helados-artesanales-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-helados-artesanales-en-barcelona_06.avif",
+      "/img/proyectos-3d/stand-para-una-marca-de-helados-artesanales-en-barcelona_07.avif"
     ],
     "sector": {
       "es": "una marca de helados artesanales",
@@ -3243,14 +3243,14 @@ export const projects = [
     "id": "stand_para_empresa_de_fragancias_en_madrid",
     "name": "Stand para una empresa de fragancias en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/gisada_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-fragancias-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/gisada_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/gisada_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/gisada_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/gisada_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/gisada_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/gisada_stand_fabricado_por_standarte_en_madrid_005.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-fragancias-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-fragancias-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-fragancias-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-fragancias-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-fragancias-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-fragancias-en-madrid_06.avif"
     ],
     "sector": {
       "es": "una empresa de fragancias",
@@ -3309,12 +3309,12 @@ export const projects = [
     "id": "stand_para_empresa_de_cruceros_en_bilbao",
     "name": "Stand para una compañía de cruceros en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/global_cruise_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-compania-de-cruceros-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/global_cruise_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/global_cruise_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/global_cruise_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/global_cruise_stand_fabricado_por_standarte_en_bilbao_003.avif"
+      "/img/proyectos-3d/stand-para-una-compania-de-cruceros-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-compania-de-cruceros-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-compania-de-cruceros-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-compania-de-cruceros-en-bilbao_04.avif"
     ],
     "sector": {
       "es": "una compañía de cruceros",
@@ -3373,24 +3373,24 @@ export const projects = [
     "id": "stand_para_empresa_de_tecnologia_industrial_en_bilbao",
     "name": "Stand para una empresa de tecnología industrial en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/grupo_alava_normal_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/grupo_alava_normal_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/grupo_alava_normal_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/grupo_alava_normal_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/grupo_alava_normal_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/grupo_alava_normal_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/grupo_alava_normal_stand_fabricado_por_standarte_en_bilbao_005.avif",
-      "/img/3D_prototype/grupo_alava_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/grupo_alava_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/grupo_alava_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/grupo_alava_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/grupo_alava_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/grupo_alava_stand_fabricado_por_standarte_en_bilbao_005.avif",
-      "/img/3D_prototype/grupo_alava_stand_fabricado_por_standarte_en_bilbao_006.avif",
-      "/img/3D_prototype/grupo_alava_stand_fabricado_por_standarte_en_bilbao_007.avif",
-      "/img/3D_prototype/grupo_alava_stand_fabricado_por_standarte_en_bilbao_008.avif",
-      "/img/3D_prototype/grupo_alava_stand_fabricado_por_standarte_en_bilbao_009.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_09.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_10.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_11.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_12.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_13.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_14.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_15.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-industrial-en-bilbao_16.avif"
     ],
     "sector": {
       "es": "una empresa de tecnología industrial",
@@ -3449,11 +3449,11 @@ export const projects = [
     "id": "stand_para_empresa_de_excavaciones_en_barcelona",
     "name": "Stand para una empresa de excavaciones en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/hervem_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-excavaciones-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/hervem_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/hervem_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/hervem_stand_fabricado_por_standarte_en_barcelona_002.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-excavaciones-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-excavaciones-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-excavaciones-en-barcelona_03.avif"
     ],
     "sector": {
       "es": "una empresa de excavaciones",
@@ -3512,13 +3512,13 @@ export const projects = [
     "id": "stand_para_empresa_de_digitalizacion_del_agua_en_barcelona",
     "name": "Stand para una empresa de digitalización del agua en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/hidroconta_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-digitalizacion-del-agua-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/hidroconta_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/hidroconta_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/hidroconta_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/hidroconta_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/hidroconta_stand_fabricado_por_standarte_en_barcelona_004.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-digitalizacion-del-agua-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-digitalizacion-del-agua-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-digitalizacion-del-agua-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-digitalizacion-del-agua-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-digitalizacion-del-agua-en-barcelona_05.avif"
     ],
     "sector": {
       "es": "una empresa de digitalización del agua",
@@ -3577,14 +3577,14 @@ export const projects = [
     "id": "stand_para_fabricante_de_sistemas_de_calefaccion_en_malaga",
     "name": "Stand para un fabricante de sistemas de calefacción en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/hjm_elementos_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-sistemas-de-calefaccion-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/hjm_elementos_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/hjm_elementos_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/hjm_elementos_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/hjm_elementos_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/hjm_elementos_stand_fabricado_por_standarte_en_malaga_004.avif",
-      "/img/3D_prototype/hjm_elementos_stand_fabricado_por_standarte_en_malaga_005.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-sistemas-de-calefaccion-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-sistemas-de-calefaccion-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-sistemas-de-calefaccion-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-sistemas-de-calefaccion-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-sistemas-de-calefaccion-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-sistemas-de-calefaccion-en-malaga_06.avif"
     ],
     "sector": {
       "es": "un fabricante de sistemas de calefacción",
@@ -3643,12 +3643,12 @@ export const projects = [
     "id": "stand_para_empresa_de_soluciones_de_empleo_en_bilbao",
     "name": "Stand para una empresa de soluciones de empleo en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/hns_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-de-empleo-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/hns_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/hns_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/hns_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/hns_stand_fabricado_por_standarte_en_bilbao_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-de-empleo-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-de-empleo-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-de-empleo-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-de-empleo-en-bilbao_04.avif"
     ],
     "sector": {
       "es": "una empresa de soluciones de empleo",
@@ -3707,14 +3707,14 @@ export const projects = [
     "id": "stand_para_empresa_de_materiales_autoadhesivos_en_malaga",
     "name": "Stand para una empresa de materiales autoadhesivos en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/innadhex_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-materiales-autoadhesivos-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/innadhex_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/innadhex_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/innadhex_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/innadhex_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/innadhex_stand_fabricado_por_standarte_en_malaga_004.avif",
-      "/img/3D_prototype/innadhex_stand_fabricado_por_standarte_en_malaga_005.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-autoadhesivos-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-autoadhesivos-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-autoadhesivos-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-autoadhesivos-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-autoadhesivos-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-autoadhesivos-en-malaga_06.avif"
     ],
     "sector": {
       "es": "una empresa de materiales autoadhesivos",
@@ -3773,14 +3773,14 @@ export const projects = [
     "id": "stand_para_empresa_tecnologica_en_madrid",
     "name": "Stand para una empresa tecnológica en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/inoi_2_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-tecnologica-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/inoi_2_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/inoi_2_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/inoi_2_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/inoi_2_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/inoi_2_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/inoi_2_stand_fabricado_por_standarte_en_madrid_005.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-tecnologica-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-tecnologica-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-tecnologica-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-tecnologica-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-tecnologica-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-tecnologica-en-madrid_06.avif"
     ],
     "sector": {
       "es": "una empresa tecnológica",
@@ -3839,18 +3839,18 @@ export const projects = [
     "id": "stand_para_empresa_de_tecnologia_y_datos_moviles_en_bilbao",
     "name": "Stand para una empresa de tecnología y datos móviles en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/intersec_definitivo_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-y-datos-moviles-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/intersec_definitivo_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/intersec_definitivo_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/intersec_definitivo_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/intersec_definitivo_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/intersec_definitivo_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/intersec_definitivo_stand_fabricado_por_standarte_en_bilbao_005.avif",
-      "/img/3D_prototype/intersec_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/intersec_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/intersec_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/intersec_stand_fabricado_por_standarte_en_madrid_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-y-datos-moviles-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-y-datos-moviles-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-y-datos-moviles-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-y-datos-moviles-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-y-datos-moviles-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-y-datos-moviles-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-y-datos-moviles-en-bilbao_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-y-datos-moviles-en-bilbao_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-y-datos-moviles-en-bilbao_09.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-y-datos-moviles-en-bilbao_10.avif"
     ],
     "sector": {
       "es": "una empresa de tecnología y datos móviles",
@@ -3909,28 +3909,28 @@ export const projects = [
     "id": "stand_para_empresa_de_estetica_y_dermatologia_en_malaga",
     "name": "Stand para una empresa de estética y dermatología en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_004.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_005.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_006.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_007.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_008.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_009.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_010.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_011.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_012.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_013.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_014.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_015.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_016.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_017.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_018.avif",
-      "/img/3D_prototype/jalupro_stand_fabricado_por_standarte_en_malaga_019.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_09.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_10.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_11.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_12.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_13.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_14.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_15.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_16.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_17.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_18.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_19.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-y-dermatologia-en-malaga_20.avif"
     ],
     "sector": {
       "es": "una empresa de estética y dermatología",
@@ -3989,14 +3989,14 @@ export const projects = [
     "id": "stand_para_fabricante_de_modulos_solares_en_barcelona",
     "name": "Stand para un fabricante de módulos solares en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/jinko_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-modulos-solares-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/jinko_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/jinko_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/jinko_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/jinko_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/jinko_stand_fabricado_por_standarte_en_barcelona_004.avif",
-      "/img/3D_prototype/jinko_stand_fabricado_por_standarte_en_barcelona_005.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-modulos-solares-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-modulos-solares-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-modulos-solares-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-modulos-solares-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-modulos-solares-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-modulos-solares-en-barcelona_06.avif"
     ],
     "sector": {
       "es": "un fabricante de módulos solares",
@@ -4055,13 +4055,13 @@ export const projects = [
     "id": "stand_para_desarrollador_de_software_de_recursos_humanos_en_malaga",
     "name": "Stand para un desarrollador de software de recursos humanos en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/kelio_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-un-desarrollador-de-software-de-recursos-humanos-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/kelio_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/kelio_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/kelio_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/kelio_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/kelio_stand_fabricado_por_standarte_en_malaga_004.avif"
+      "/img/proyectos-3d/stand-para-un-desarrollador-de-software-de-recursos-humanos-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-un-desarrollador-de-software-de-recursos-humanos-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-un-desarrollador-de-software-de-recursos-humanos-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-un-desarrollador-de-software-de-recursos-humanos-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-un-desarrollador-de-software-de-recursos-humanos-en-malaga_05.avif"
     ],
     "sector": {
       "es": "un desarrollador de software de recursos humanos",
@@ -4120,15 +4120,15 @@ export const projects = [
     "id": "stand_para_empresa_farmaceutica_en_madrid",
     "name": "Stand para una empresa farmacéutica en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/lofarma_sin_almacen_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-farmaceutica-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/lofarma_sin_almacen_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/lofarma_sin_almacen_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/lofarma_sin_almacen_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/lofarma_sin_almacen_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/lofarma_sin_almacen_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/lofarma_sin_almacen_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/lofarma_sin_almacen_stand_fabricado_por_standarte_en_madrid_006.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-farmaceutica-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-farmaceutica-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-farmaceutica-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-farmaceutica-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-farmaceutica-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-farmaceutica-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-farmaceutica-en-madrid_07.avif"
     ],
     "sector": {
       "es": "una empresa farmacéutica",
@@ -4187,17 +4187,17 @@ export const projects = [
     "id": "stand_para_consultoria_de_innovacion_y_diseno_en_bilbao",
     "name": "Stand para una consultoría de innovación y diseño en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/lucid_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-consultoria-de-innovacion-y-diseno-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/lucid_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/lucid_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/lucid_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/lucid_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/lucid_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/lucid_stand_fabricado_por_standarte_en_bilbao_005.avif",
-      "/img/3D_prototype/lucid_stand_fabricado_por_standarte_en_bilbao_006.avif",
-      "/img/3D_prototype/lucid_stand_fabricado_por_standarte_en_bilbao_007.avif",
-      "/img/3D_prototype/lucid_stand_fabricado_por_standarte_en_bilbao_008.avif"
+      "/img/proyectos-3d/stand-para-una-consultoria-de-innovacion-y-diseno-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-consultoria-de-innovacion-y-diseno-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-consultoria-de-innovacion-y-diseno-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-consultoria-de-innovacion-y-diseno-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-consultoria-de-innovacion-y-diseno-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-una-consultoria-de-innovacion-y-diseno-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-una-consultoria-de-innovacion-y-diseno-en-bilbao_07.avif",
+      "/img/proyectos-3d/stand-para-una-consultoria-de-innovacion-y-diseno-en-bilbao_08.avif",
+      "/img/proyectos-3d/stand-para-una-consultoria-de-innovacion-y-diseno-en-bilbao_09.avif"
     ],
     "sector": {
       "es": "una consultoría de innovación y diseño",
@@ -4256,11 +4256,11 @@ export const projects = [
     "id": "stand_para_empresa_de_soluciones_climaticas_en_malaga",
     "name": "Stand para una empresa de soluciones climáticas en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/magnovent_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-climaticas-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/magnovent_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/magnovent_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/magnovent_stand_fabricado_por_standarte_en_malaga_002.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-climaticas-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-climaticas-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-climaticas-en-malaga_03.avif"
     ],
     "sector": {
       "es": "una empresa de soluciones climáticas",
@@ -4319,12 +4319,12 @@ export const projects = [
     "id": "stand_para_empresa_de_eventos_y_musica_en_bilbao",
     "name": "Stand para una empresa de eventos y música en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/marenostrum_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-eventos-y-musica-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/marenostrum_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/marenostrum_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/marenostrum_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/marenostrum_stand_fabricado_por_standarte_en_bilbao_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-eventos-y-musica-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-eventos-y-musica-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-eventos-y-musica-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-eventos-y-musica-en-bilbao_04.avif"
     ],
     "sector": {
       "es": "una empresa de eventos y música",
@@ -4383,16 +4383,16 @@ export const projects = [
     "id": "stand_para_empresa_de_estetica_medica_en_barcelona",
     "name": "Stand para una empresa de estética médica en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/marllor_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-estetica-medica-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/marllor_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/marllor_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/marllor_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/marllor_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/marllor_stand_fabricado_por_standarte_en_barcelona_004.avif",
-      "/img/3D_prototype/marllor_stand_fabricado_por_standarte_en_barcelona_005.avif",
-      "/img/3D_prototype/marllor_stand_fabricado_por_standarte_en_barcelona_006.avif",
-      "/img/3D_prototype/marllor_stand_fabricado_por_standarte_en_barcelona_007.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-medica-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-medica-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-medica-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-medica-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-medica-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-medica-en-barcelona_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-medica-en-barcelona_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-estetica-medica-en-barcelona_08.avif"
     ],
     "sector": {
       "es": "una empresa de estética médica",
@@ -4451,16 +4451,16 @@ export const projects = [
     "id": "stand_para_empresa_de_soluciones_tecnologicas_en_barcelona",
     "name": "Stand para una empresa de soluciones tecnológicas para refrigeración industrial en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/mh_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-tecnologicas-para-refrigeracion-industrial-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/mh_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/mh_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/mh_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/mh_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/mh_stand_fabricado_por_standarte_en_barcelona_004.avif",
-      "/img/3D_prototype/mh_stand_fabricado_por_standarte_en_barcelona_005.avif",
-      "/img/3D_prototype/mh_stand_fabricado_por_standarte_en_barcelona_006.avif",
-      "/img/3D_prototype/mh_stand_fabricado_por_standarte_en_barcelona_007.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-tecnologicas-para-refrigeracion-industrial-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-tecnologicas-para-refrigeracion-industrial-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-tecnologicas-para-refrigeracion-industrial-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-tecnologicas-para-refrigeracion-industrial-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-tecnologicas-para-refrigeracion-industrial-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-tecnologicas-para-refrigeracion-industrial-en-barcelona_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-tecnologicas-para-refrigeracion-industrial-en-barcelona_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-tecnologicas-para-refrigeracion-industrial-en-barcelona_08.avif"
     ],
     "sector": {
       "es": "una empresa de soluciones tecnológicas para refrigeración industrial",
@@ -4519,14 +4519,14 @@ export const projects = [
     "id": "stand_para_empresa_de_construccion_de_stands_en_barcelona",
     "name": "Stand para un organismo de promoción de inversiones en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/mn_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-un-organismo-de-promocion-de-inversiones-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/mn_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/mn_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/mn_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/mn_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/mn_stand_fabricado_por_standarte_en_barcelona_004.avif",
-      "/img/3D_prototype/mn_stand_fabricado_por_standarte_en_barcelona_005.avif"
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-de-inversiones-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-de-inversiones-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-de-inversiones-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-de-inversiones-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-de-inversiones-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-de-inversiones-en-barcelona_06.avif"
     ],
     "sector": {
       "es": "un organismo de promoción de inversiones",
@@ -4585,18 +4585,18 @@ export const projects = [
     "id": "stand_para_empresa_medtech_veterinaria_en_bilbao",
     "name": "Stand para una empresa de tecnología médica veterinaria en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/movora_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-medica-veterinaria-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/movora_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/movora_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/movora_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/movora_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/movora_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/movora_stand_fabricado_por_standarte_en_bilbao_005.avif",
-      "/img/3D_prototype/movora_stand_fabricado_por_standarte_en_bilbao_006.avif",
-      "/img/3D_prototype/movora_stand_fabricado_por_standarte_en_bilbao_007.avif",
-      "/img/3D_prototype/movora_stand_fabricado_por_standarte_en_bilbao_008.avif",
-      "/img/3D_prototype/movora_stand_fabricado_por_standarte_en_bilbao_009.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-medica-veterinaria-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-medica-veterinaria-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-medica-veterinaria-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-medica-veterinaria-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-medica-veterinaria-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-medica-veterinaria-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-medica-veterinaria-en-bilbao_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-medica-veterinaria-en-bilbao_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-medica-veterinaria-en-bilbao_09.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tecnologia-medica-veterinaria-en-bilbao_10.avif"
     ],
     "sector": {
       "es": "una empresa de tecnología médica veterinaria",
@@ -4655,16 +4655,16 @@ export const projects = [
     "id": "stand_para_empresa_de_energia_y_cogeneracion_en_malaga",
     "name": "Stand para una empresa de energía y cogeneración en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/mtm_energia_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-energia-y-cogeneracion-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/mtm_energia_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/mtm_energia_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/mtm_energia_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/mtm_modificado_b_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/mtm_modificado_b_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/mtm_modificado_b_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/mtm_modificado_b_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/mtm_modificado_b_stand_fabricado_por_standarte_en_bilbao_004.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-energia-y-cogeneracion-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-energia-y-cogeneracion-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-energia-y-cogeneracion-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-energia-y-cogeneracion-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-energia-y-cogeneracion-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-energia-y-cogeneracion-en-malaga_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-energia-y-cogeneracion-en-malaga_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-energia-y-cogeneracion-en-malaga_08.avif"
     ],
     "sector": {
       "es": "una empresa de energía y cogeneración",
@@ -4723,13 +4723,13 @@ export const projects = [
     "id": "stand_para_consultoria_de_aviacion_y_drones_en_bilbao",
     "name": "Stand para una consultoría de aviación y drones en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/murzilli_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-consultoria-de-aviacion-y-drones-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/murzilli_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/murzilli_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/murzilli_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/murzilli_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/murzilli_stand_fabricado_por_standarte_en_bilbao_004.avif"
+      "/img/proyectos-3d/stand-para-una-consultoria-de-aviacion-y-drones-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-consultoria-de-aviacion-y-drones-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-consultoria-de-aviacion-y-drones-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-consultoria-de-aviacion-y-drones-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-consultoria-de-aviacion-y-drones-en-bilbao_05.avif"
     ],
     "sector": {
       "es": "una consultoría de aviación y drones",
@@ -4788,17 +4788,17 @@ export const projects = [
     "id": "stand_para_empresa_de_motocicletas_y_bicicletas_en_malaga",
     "name": "Stand para una empresa de motocicletas y bicicletas en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/muti_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-motocicletas-y-bicicletas-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/muti_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/muti_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/muti_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/muti_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/muti_stand_fabricado_por_standarte_en_malaga_004.avif",
-      "/img/3D_prototype/muti_stand_fabricado_por_standarte_en_malaga_005.avif",
-      "/img/3D_prototype/muti_stand_fabricado_por_standarte_en_malaga_006.avif",
-      "/img/3D_prototype/muti_stand_fabricado_por_standarte_en_malaga_007.avif",
-      "/img/3D_prototype/muti_stand_fabricado_por_standarte_en_malaga_008.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-motocicletas-y-bicicletas-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-motocicletas-y-bicicletas-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-motocicletas-y-bicicletas-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-motocicletas-y-bicicletas-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-motocicletas-y-bicicletas-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-motocicletas-y-bicicletas-en-malaga_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-motocicletas-y-bicicletas-en-malaga_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-motocicletas-y-bicicletas-en-malaga_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-motocicletas-y-bicicletas-en-malaga_09.avif"
     ],
     "sector": {
       "es": "una empresa de motocicletas y bicicletas",
@@ -4857,13 +4857,13 @@ export const projects = [
     "id": "stand_para_empresa_de_ia_de_drones_en_barcelona",
     "name": "Stand para una empresa de inteligencia artificial para drones en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/nearthlab_black_1_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-inteligencia-artificial-para-drones-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/nearthlab_black_1_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/nearthlab_black_2_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/nearthlab_black_3_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/nearthlab_black_4_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/nearthlab_black_5_stand_fabricado_por_standarte_en_bilbao.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-inteligencia-artificial-para-drones-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-inteligencia-artificial-para-drones-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-inteligencia-artificial-para-drones-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-inteligencia-artificial-para-drones-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-inteligencia-artificial-para-drones-en-barcelona_05.avif"
     ],
     "sector": {
       "es": "una empresa de inteligencia artificial para drones",
@@ -4922,13 +4922,13 @@ export const projects = [
     "id": "stand_para_empresa_de_juegos_de_casino_online_en_barcelona",
     "name": "Stand para una empresa de juegos de casino en línea en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/netgame_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-juegos-de-casino-en-linea-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/netgame_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/netgame_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/netgame_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/netgame_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/netgame_stand_fabricado_por_standarte_en_barcelona_004.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-juegos-de-casino-en-linea-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-juegos-de-casino-en-linea-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-juegos-de-casino-en-linea-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-juegos-de-casino-en-linea-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-juegos-de-casino-en-linea-en-barcelona_05.avif"
     ],
     "sector": {
       "es": "una empresa de juegos de casino en línea",
@@ -4987,15 +4987,15 @@ export const projects = [
     "id": "stand_para_empresa_de_almacenaje_industrial_en_madrid",
     "name": "Stand para una empresa de almacenaje industrial en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/nibec_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-almacenaje-industrial-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/nibec_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/nibec_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/nibec_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/nibec_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/nibec_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/nibec_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/nibec_stand_fabricado_por_standarte_en_madrid_006.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-almacenaje-industrial-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-almacenaje-industrial-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-almacenaje-industrial-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-almacenaje-industrial-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-almacenaje-industrial-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-almacenaje-industrial-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-almacenaje-industrial-en-madrid_07.avif"
     ],
     "sector": {
       "es": "una empresa de almacenaje industrial",
@@ -5054,15 +5054,15 @@ export const projects = [
     "id": "stand_para_empresa_de_nutricion_animal_en_madrid",
     "name": "Stand para una empresa de nutrición animal en Zafra",
     "location": "Zafra",
-    "image": "/img/3D_prototype/nuproxa_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-nutricion-animal-en-zafra_01.avif",
     "images": [
-      "/img/3D_prototype/nuproxa_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/nuproxa_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/nuproxa_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/nuproxa_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/nuproxa_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/nuproxa_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/nuproxa_stand_fabricado_por_standarte_en_madrid_006.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-nutricion-animal-en-zafra_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-nutricion-animal-en-zafra_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-nutricion-animal-en-zafra_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-nutricion-animal-en-zafra_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-nutricion-animal-en-zafra_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-nutricion-animal-en-zafra_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-nutricion-animal-en-zafra_07.avif"
     ],
     "sector": {
       "es": "una empresa de nutrición animal",
@@ -5121,15 +5121,15 @@ export const projects = [
     "id": "stand_para_organizacion_de_pesca_en_madrid",
     "name": "Stand para una organización de productores pesqueros en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/orpagu_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-organizacion-de-productores-pesqueros-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/orpagu_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/orpagu_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/orpagu_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/orpagu_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/orpagu_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/orpagu_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/orpagu_stand_fabricado_por_standarte_en_madrid_006.avif"
+      "/img/proyectos-3d/stand-para-una-organizacion-de-productores-pesqueros-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-organizacion-de-productores-pesqueros-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-organizacion-de-productores-pesqueros-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-organizacion-de-productores-pesqueros-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-organizacion-de-productores-pesqueros-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-organizacion-de-productores-pesqueros-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-una-organizacion-de-productores-pesqueros-en-madrid_07.avif"
     ],
     "sector": {
       "es": "una organización de productores pesqueros",
@@ -5188,12 +5188,12 @@ export const projects = [
     "id": "stand_para_empresa_fintech_en_bilbao",
     "name": "Stand para una empresa fintech en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/paynau_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-fintech-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/paynau_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/paynau_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/paynau_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/paynau_stand_fabricado_por_standarte_en_bilbao_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-fintech-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-fintech-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-fintech-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-fintech-en-bilbao_04.avif"
     ],
     "sector": {
       "es": "una empresa fintech",
@@ -5252,11 +5252,11 @@ export const projects = [
     "id": "stand_para_empresa_de_marketing_minorista_en_bilbao",
     "name": "Stand para una organización de investigación clínica por contrato en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/pivotal_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-organizacion-de-investigacion-clinica-por-contrato-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/pivotal_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/pivotal_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/pivotal_stand_fabricado_por_standarte_en_bilbao_002.avif"
+      "/img/proyectos-3d/stand-para-una-organizacion-de-investigacion-clinica-por-contrato-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-organizacion-de-investigacion-clinica-por-contrato-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-organizacion-de-investigacion-clinica-por-contrato-en-bilbao_03.avif"
     ],
     "sector": {
       "es": "una organización de investigación clínica por contrato",
@@ -5315,17 +5315,17 @@ export const projects = [
     "id": "stand_para_empresa_de_soluciones_termoplasticas_en_barcelona",
     "name": "Stand para una empresa de soluciones termoplásticas para riego en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/politejo_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-termoplasticas-para-riego-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/politejo_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/politejo_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/politejo_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/politejo_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/politejo_stand_fabricado_por_standarte_en_barcelona_004.avif",
-      "/img/3D_prototype/politejo_stand_fabricado_por_standarte_en_barcelona_005.avif",
-      "/img/3D_prototype/politejo_stand_fabricado_por_standarte_en_barcelona_006.avif",
-      "/img/3D_prototype/politejo_stand_fabricado_por_standarte_en_barcelona_007.avif",
-      "/img/3D_prototype/politejo_stand_fabricado_por_standarte_en_barcelona_008.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-termoplasticas-para-riego-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-termoplasticas-para-riego-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-termoplasticas-para-riego-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-termoplasticas-para-riego-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-termoplasticas-para-riego-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-termoplasticas-para-riego-en-barcelona_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-termoplasticas-para-riego-en-barcelona_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-termoplasticas-para-riego-en-barcelona_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-soluciones-termoplasticas-para-riego-en-barcelona_09.avif"
     ],
     "sector": {
       "es": "una empresa de soluciones termoplásticas para riego",
@@ -5384,15 +5384,15 @@ export const projects = [
     "id": "stand_para_empresa_de_cesped_artificial_en_madrid",
     "name": "Stand para una empresa de césped artificial en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/realturf_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-cesped-artificial-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/realturf_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/realturf_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/realturf_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/realturf_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/realturf_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/realturf_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/realturf_stand_fabricado_por_standarte_en_madrid_006.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-cesped-artificial-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-cesped-artificial-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-cesped-artificial-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-cesped-artificial-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-cesped-artificial-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-cesped-artificial-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-cesped-artificial-en-madrid_07.avif"
     ],
     "sector": {
       "es": "una empresa de césped artificial",
@@ -5451,11 +5451,11 @@ export const projects = [
     "id": "stand_para_empresa_de_herramientas_de_refrigeracion_en_barcelona",
     "name": "Stand para una empresa de herramientas de refrigeración en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/refco_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-herramientas-de-refrigeracion-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/refco_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/refco_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/refco_stand_fabricado_por_standarte_en_barcelona_002.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-herramientas-de-refrigeracion-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-herramientas-de-refrigeracion-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-herramientas-de-refrigeracion-en-barcelona_03.avif"
     ],
     "sector": {
       "es": "una empresa de herramientas de refrigeración",
@@ -5514,13 +5514,13 @@ export const projects = [
     "id": "stand_para_fabricante_de_equipos_electronicos_en_barcelona",
     "name": "Stand para un fabricante de equipos electrónicos en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/rompal_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-electronicos-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/rompal_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/rompal_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/rompal_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/rompal_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/rompal_stand_fabricado_por_standarte_en_barcelona_004.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-electronicos-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-electronicos-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-electronicos-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-electronicos-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipos-electronicos-en-barcelona_05.avif"
     ],
     "sector": {
       "es": "un fabricante de equipos electrónicos",
@@ -5579,13 +5579,13 @@ export const projects = [
     "id": "stand_para_empresa_de_sampling_promocional_en_barcelona",
     "name": "Stand para una empresa de sampling promocional en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/sampling_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-sampling-promocional-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/sampling_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/sampling_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/sampling_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/sampling_stand_fabricado_por_standarte_en_barcelona_003.avif",
-      "/img/3D_prototype/sampling_stand_fabricado_por_standarte_en_barcelona_004.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-sampling-promocional-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-sampling-promocional-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-sampling-promocional-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-sampling-promocional-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-sampling-promocional-en-barcelona_05.avif"
     ],
     "sector": {
       "es": "una empresa de sampling promocional",
@@ -5644,15 +5644,15 @@ export const projects = [
     "id": "stand_para_empresa_de_alimentos_en_malaga",
     "name": "Stand para una empresa de alimentación en Badajoz",
     "location": "Badajoz",
-    "image": "/img/3D_prototype/sarafood_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-alimentacion-en-badajoz_01.avif",
     "images": [
-      "/img/3D_prototype/sarafood_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/sarafood_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/sarafood_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/sarafood_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/sarafood_stand_fabricado_por_standarte_en_malaga_004.avif",
-      "/img/3D_prototype/sarafood_stand_fabricado_por_standarte_en_malaga_005.avif",
-      "/img/3D_prototype/sarafood_stand_fabricado_por_standarte_en_malaga_006.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentacion-en-badajoz_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentacion-en-badajoz_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentacion-en-badajoz_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentacion-en-badajoz_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentacion-en-badajoz_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentacion-en-badajoz_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-alimentacion-en-badajoz_07.avif"
     ],
     "sector": {
       "es": "una empresa de alimentación",
@@ -5711,18 +5711,18 @@ export const projects = [
     "id": "stand_para_empresa_de_buceo_en_madrid",
     "name": "Stand para una empresa de buceo en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/scubaworld_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-buceo-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/scubaworld_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/scubaworld_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/scubaworld_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/scubaworld_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/scubaworld_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/scubaworld_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/scubaworld_stand_fabricado_por_standarte_en_madrid_006.avif",
-      "/img/3D_prototype/scubaworld_stand_fabricado_por_standarte_en_madrid_007.avif",
-      "/img/3D_prototype/scubaworld_stand_fabricado_por_standarte_en_madrid_008.avif",
-      "/img/3D_prototype/scubaworld_stand_fabricado_por_standarte_en_madrid_009.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-buceo-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-buceo-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-buceo-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-buceo-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-buceo-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-buceo-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-buceo-en-madrid_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-buceo-en-madrid_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-buceo-en-madrid_09.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-buceo-en-madrid_10.avif"
     ],
     "sector": {
       "es": "una empresa de buceo",
@@ -5781,14 +5781,14 @@ export const projects = [
     "id": "stand_para_empresa_de_materiales_sinteticos_en_madrid",
     "name": "Stand para una empresa de materiales sintéticos en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/sinavo_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-materiales-sinteticos-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/sinavo_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/sinavo_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/sinavo_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/sinavo_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/sinavo_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/sinavo_stand_fabricado_por_standarte_en_madrid_005.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-sinteticos-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-sinteticos-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-sinteticos-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-sinteticos-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-sinteticos-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-sinteticos-en-madrid_06.avif"
     ],
     "sector": {
       "es": "una empresa de materiales sintéticos",
@@ -5847,20 +5847,20 @@ export const projects = [
     "id": "stand_para_empresa_de_promocion_turistica_en_malaga",
     "name": "Stand para un organismo de promoción turística en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/slovakia_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/slovakia_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/slovakia_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/slovakia_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/slovakia_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/slovakia_stand_fabricado_por_standarte_en_malaga_004.avif",
-      "/img/3D_prototype/slovakia_stand_fabricado_por_standarte_en_malaga_005.avif",
-      "/img/3D_prototype/slovakia_stand_fabricado_por_standarte_en_malaga_006.avif",
-      "/img/3D_prototype/slovakia_stand_fabricado_por_standarte_en_malaga_007.avif",
-      "/img/3D_prototype/slovakia_stand_fabricado_por_standarte_en_malaga_008.avif",
-      "/img/3D_prototype/slovakia_stand_fabricado_por_standarte_en_malaga_009.avif",
-      "/img/3D_prototype/slovakia_stand_fabricado_por_standarte_en_malaga_010.avif",
-      "/img/3D_prototype/slovakia_stand_fabricado_por_standarte_en_malaga_011.avif"
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga_06.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga_07.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga_08.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga_09.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga_10.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga_11.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga_12.avif"
     ],
     "sector": {
       "es": "un organismo de promoción turística",
@@ -5919,17 +5919,17 @@ export const projects = [
     "id": "stand_para_fundacion_y_centro_tecnologico_en_malaga",
     "name": "Stand para una fundación y centro tecnológico en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/soemar_modificacion_cliente_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-fundacion-y-centro-tecnologico-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/soemar_modificacion_cliente_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/soemar_modificacion_cliente_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/soemar_modificacion_cliente_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/soemar_modificacion_cliente_stand_fabricado_por_standarte_en_malaga_003.avif",
-      "/img/3D_prototype/soemar_modificacion_cliente_stand_fabricado_por_standarte_en_malaga_004.avif",
-      "/img/3D_prototype/soemar_modificacion_cliente_stand_fabricado_por_standarte_en_malaga_005.avif",
-      "/img/3D_prototype/soemar_modificacion_cliente_stand_fabricado_por_standarte_en_malaga_006.avif",
-      "/img/3D_prototype/soemar_modificacion_cliente_stand_fabricado_por_standarte_en_malaga_007.avif",
-      "/img/3D_prototype/soemar_modificacion_cliente_stand_fabricado_por_standarte_en_malaga_008.avif"
+      "/img/proyectos-3d/stand-para-una-fundacion-y-centro-tecnologico-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-fundacion-y-centro-tecnologico-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-fundacion-y-centro-tecnologico-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-fundacion-y-centro-tecnologico-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-una-fundacion-y-centro-tecnologico-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-una-fundacion-y-centro-tecnologico-en-malaga_06.avif",
+      "/img/proyectos-3d/stand-para-una-fundacion-y-centro-tecnologico-en-malaga_07.avif",
+      "/img/proyectos-3d/stand-para-una-fundacion-y-centro-tecnologico-en-malaga_08.avif",
+      "/img/proyectos-3d/stand-para-una-fundacion-y-centro-tecnologico-en-malaga_09.avif"
     ],
     "sector": {
       "es": "una fundación y centro tecnológico",
@@ -5988,11 +5988,11 @@ export const projects = [
     "id": "stand_para_bodega_de_vinos_somontano_en_madrid",
     "name": "Stand para una bodega de vinos del Somontano en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/stand_mod_sommos_10_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-bodega-de-vinos-del-somontano-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/stand_mod_sommos_10_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/stand_mod_sommos_11_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/stand_mod_sommos_12_stand_fabricado_por_standarte_en_barcelona.avif"
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-del-somontano-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-del-somontano-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-del-somontano-en-madrid_03.avif"
     ],
     "sector": {
       "es": "una bodega de vinos del Somontano",
@@ -6051,19 +6051,19 @@ export const projects = [
     "id": "stand_para_empresa_de_dispositivos_medicos_en_barcelona",
     "name": "Stand para una empresa de dispositivos médicos en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/storz_1p_blanco_a_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-dispositivos-medicos-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/storz_1p_blanco_a_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/storz_1p_blanco_b_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/storz_1p_blanco_c_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/storz_2p_blanco_a_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/storz_2p_blanco_b_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/storz_2p_color_a_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/storz_2p_color_b_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/storz_2p_color_c_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/storz_3p_blanco_a_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/storz_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/storz_stand_fabricado_por_standarte_en_bilbao_001.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-dispositivos-medicos-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-dispositivos-medicos-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-dispositivos-medicos-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-dispositivos-medicos-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-dispositivos-medicos-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-dispositivos-medicos-en-barcelona_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-dispositivos-medicos-en-barcelona_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-dispositivos-medicos-en-barcelona_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-dispositivos-medicos-en-barcelona_09.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-dispositivos-medicos-en-barcelona_10.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-dispositivos-medicos-en-barcelona_11.avif"
     ],
     "sector": {
       "es": "una empresa de dispositivos médicos",
@@ -6122,12 +6122,12 @@ export const projects = [
     "id": "stand_para_empresa_de_maquinaria_de_personalizacion_en_bilbao",
     "name": "Stand para una empresa de maquinaria de personalización en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/sublimet_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-maquinaria-de-personalizacion-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/sublimet_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/sublimet_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/sublimet_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/sublimet_stand_fabricado_por_standarte_en_bilbao_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-maquinaria-de-personalizacion-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-maquinaria-de-personalizacion-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-maquinaria-de-personalizacion-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-maquinaria-de-personalizacion-en-bilbao_04.avif"
     ],
     "sector": {
       "es": "una empresa de maquinaria de personalización",
@@ -6186,12 +6186,12 @@ export const projects = [
     "id": "stand_para_empresa_de_movilidad_inteligente_en_madrid",
     "name": "Stand para una empresa de movilidad inteligente en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/swisstraffic_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-movilidad-inteligente-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/swisstraffic_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/swisstraffic_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/swisstraffic_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/swisstraffic_stand_fabricado_por_standarte_en_madrid_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-movilidad-inteligente-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-movilidad-inteligente-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-movilidad-inteligente-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-movilidad-inteligente-en-madrid_04.avif"
     ],
     "sector": {
       "es": "una empresa de movilidad inteligente",
@@ -6250,12 +6250,12 @@ export const projects = [
     "id": "stand_para_empresa_de_nanotecnologia_en_malaga",
     "name": "Stand para una empresa de nanotecnología en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/tillica_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-nanotecnologia-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/tillica_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/tillica_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/tillica_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/tillica_stand_fabricado_por_standarte_en_malaga_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-nanotecnologia-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-nanotecnologia-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-nanotecnologia-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-nanotecnologia-en-malaga_04.avif"
     ],
     "sector": {
       "es": "una empresa de nanotecnología",
@@ -6314,12 +6314,12 @@ export const projects = [
     "id": "stand_para_empresa_del_sector_electrico_en_barcelona",
     "name": "Stand para una empresa del sector eléctrico en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3D_prototype/tranluz_stand_fabricado_por_standarte_en_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-del-sector-electrico-en-barcelona_01.avif",
     "images": [
-      "/img/3D_prototype/tranluz_stand_fabricado_por_standarte_en_barcelona.avif",
-      "/img/3D_prototype/tranluz_stand_fabricado_por_standarte_en_barcelona_001.avif",
-      "/img/3D_prototype/tranluz_stand_fabricado_por_standarte_en_barcelona_002.avif",
-      "/img/3D_prototype/tranluz_stand_fabricado_por_standarte_en_barcelona_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-electrico-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-electrico-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-electrico-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-del-sector-electrico-en-barcelona_04.avif"
     ],
     "sector": {
       "es": "una empresa del sector eléctrico",
@@ -6378,16 +6378,16 @@ export const projects = [
     "id": "stand_para_empresa_de_cosmetica_en_madrid",
     "name": "Stand para una empresa de cosmética en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/twopoles_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-cosmetica-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/twopoles_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/twopoles_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/twopoles_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/twopoles_stand_fabricado_por_standarte_en_madrid_003.avif",
-      "/img/3D_prototype/twopoles_stand_fabricado_por_standarte_en_madrid_004.avif",
-      "/img/3D_prototype/twopoles_stand_fabricado_por_standarte_en_madrid_005.avif",
-      "/img/3D_prototype/twopoles_stand_fabricado_por_standarte_en_madrid_006.avif",
-      "/img/3D_prototype/twopoles_stand_fabricado_por_standarte_en_madrid_007.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-cosmetica-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-cosmetica-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-cosmetica-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-cosmetica-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-cosmetica-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-cosmetica-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-cosmetica-en-madrid_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-cosmetica-en-madrid_08.avif"
     ],
     "sector": {
       "es": "una empresa de cosmética",
@@ -6446,12 +6446,12 @@ export const projects = [
     "id": "stand_para_empresa_de_componentes_para_ascensores_en_madrid",
     "name": "Stand para una empresa de componentes para ascensores en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/unique_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-componentes-para-ascensores-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/unique_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/unique_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/unique_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/unique_stand_fabricado_por_standarte_en_madrid_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-componentes-para-ascensores-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-componentes-para-ascensores-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-componentes-para-ascensores-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-componentes-para-ascensores-en-madrid_04.avif"
     ],
     "sector": {
       "es": "una empresa de componentes para ascensores",
@@ -6510,12 +6510,12 @@ export const projects = [
     "id": "stand_para_organizacion_de_turismo_en_malaga",
     "name": "Stand para un organismo de promoción turística en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/uruguay_natural_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga-2_01.avif",
     "images": [
-      "/img/3D_prototype/uruguay_natural_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/uruguay_natural_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/uruguay_natural_stand_fabricado_por_standarte_en_malaga_002.avif",
-      "/img/3D_prototype/uruguay_natural_stand_fabricado_por_standarte_en_malaga_003.avif"
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga-2_01.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga-2_02.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga-2_03.avif",
+      "/img/proyectos-3d/stand-para-un-organismo-de-promocion-turistica-en-malaga-2_04.avif"
     ],
     "sector": {
       "es": "un organismo de promoción turística",
@@ -6574,11 +6574,11 @@ export const projects = [
     "id": "stand_para_empresa_de_ingredientes_deshidratados_en_malaga",
     "name": "Stand para una empresa de ingredientes deshidratados y nutrición en Málaga",
     "location": "Málaga",
-    "image": "/img/3D_prototype/vegenat_stand_fabricado_por_standarte_en_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-ingredientes-deshidratados-y-nutricion-en-malaga_01.avif",
     "images": [
-      "/img/3D_prototype/vegenat_stand_fabricado_por_standarte_en_malaga.avif",
-      "/img/3D_prototype/vegenat_stand_fabricado_por_standarte_en_malaga_001.avif",
-      "/img/3D_prototype/vegenat_stand_fabricado_por_standarte_en_malaga_002.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-ingredientes-deshidratados-y-nutricion-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-ingredientes-deshidratados-y-nutricion-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-ingredientes-deshidratados-y-nutricion-en-malaga_03.avif"
     ],
     "sector": {
       "es": "una empresa de ingredientes deshidratados y nutrición",
@@ -6637,15 +6637,15 @@ export const projects = [
     "id": "stand_para_empresa_de_agricultura_en_bilbao",
     "name": "Stand para una empresa agrícola en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3D_prototype/vegevital_stand_fabricado_por_standarte_en_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-agricola-en-bilbao_01.avif",
     "images": [
-      "/img/3D_prototype/vegevital_stand_fabricado_por_standarte_en_bilbao.avif",
-      "/img/3D_prototype/vegevital_stand_fabricado_por_standarte_en_bilbao_001.avif",
-      "/img/3D_prototype/vegevital_stand_fabricado_por_standarte_en_bilbao_002.avif",
-      "/img/3D_prototype/vegevital_stand_fabricado_por_standarte_en_bilbao_003.avif",
-      "/img/3D_prototype/vegevital_stand_fabricado_por_standarte_en_bilbao_004.avif",
-      "/img/3D_prototype/vegevital_stand_fabricado_por_standarte_en_bilbao_005.avif",
-      "/img/3D_prototype/vegevital_stand_fabricado_por_standarte_en_bilbao_006.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-agricola-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-agricola-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-agricola-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-agricola-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-agricola-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-agricola-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-agricola-en-bilbao_07.avif"
     ],
     "sector": {
       "es": "una empresa agrícola",
@@ -6704,12 +6704,12 @@ export const projects = [
     "id": "stand_para_empresa_de_maquinas_herramienta_en_madrid",
     "name": "Stand para un fabricante de cepillos y abrasivos industriales en Madrid",
     "location": "Madrid",
-    "image": "/img/3D_prototype/weiler_stand_fabricado_por_standarte_en_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-cepillos-y-abrasivos-industriales-en-madrid_01.avif",
     "images": [
-      "/img/3D_prototype/weiler_stand_fabricado_por_standarte_en_madrid.avif",
-      "/img/3D_prototype/weiler_stand_fabricado_por_standarte_en_madrid_001.avif",
-      "/img/3D_prototype/weiler_stand_fabricado_por_standarte_en_madrid_002.avif",
-      "/img/3D_prototype/weiler_stand_fabricado_por_standarte_en_madrid_003.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-cepillos-y-abrasivos-industriales-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-cepillos-y-abrasivos-industriales-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-cepillos-y-abrasivos-industriales-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-cepillos-y-abrasivos-industriales-en-madrid_04.avif"
     ],
     "sector": {
       "es": "un fabricante de cepillos y abrasivos industriales",
@@ -6768,15 +6768,15 @@ export const projects = [
     "id": "stand_para_refrigeracion_electronica_potencia_madrid",
     "name": "Stand para una empresa de refrigeración para electrónica de potencia en Madrid",
     "location": "Madrid",
-    "image": "/img/3d_prototype_2/stand_para_refrigeracion_electronica_potencia_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-refrigeracion-para-electronica-de-potencia-en-madrid_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_refrigeracion_electronica_potencia_madrid.avif",
-      "/img/3d_prototype_2/stand_para_refrigeracion_electronica_potencia_madrid_001.avif",
-      "/img/3d_prototype_2/stand_para_refrigeracion_electronica_potencia_madrid_002.avif",
-      "/img/3d_prototype_2/stand_para_refrigeracion_electronica_potencia_madrid_003.avif",
-      "/img/3d_prototype_2/stand_para_refrigeracion_electronica_potencia_madrid_004.avif",
-      "/img/3d_prototype_2/stand_para_refrigeracion_electronica_potencia_madrid_005.avif",
-      "/img/3d_prototype_2/stand_para_refrigeracion_electronica_potencia_madrid_006.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-refrigeracion-para-electronica-de-potencia-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-refrigeracion-para-electronica-de-potencia-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-refrigeracion-para-electronica-de-potencia-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-refrigeracion-para-electronica-de-potencia-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-refrigeracion-para-electronica-de-potencia-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-refrigeracion-para-electronica-de-potencia-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-refrigeracion-para-electronica-de-potencia-en-madrid_07.avif"
     ],
     "sector": {
       "es": "una empresa de refrigeración para electrónica de potencia",
@@ -6835,19 +6835,19 @@ export const projects = [
     "id": "stand_para_administracion_publica_madrid",
     "name": "Stand para una administración pública en Badajoz",
     "location": "Badajoz",
-    "image": "/img/3d_prototype_2/stand_para_administracion_publica_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-administracion-publica-en-badajoz_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_administracion_publica_madrid.avif",
-      "/img/3d_prototype_2/stand_para_administracion_publica_madrid_001.avif",
-      "/img/3d_prototype_2/stand_para_administracion_publica_madrid_002.avif",
-      "/img/3d_prototype_2/stand_para_administracion_publica_madrid_003.avif",
-      "/img/3d_prototype_2/stand_para_administracion_publica_madrid_004.avif",
-      "/img/3d_prototype_2/stand_para_administracion_publica_madrid_005.avif",
-      "/img/3d_prototype_2/stand_para_administracion_publica_madrid_006.avif",
-      "/img/3d_prototype_2/stand_para_administracion_publica_madrid_007.avif",
-      "/img/3d_prototype_2/stand_para_administracion_publica_madrid_008.avif",
-      "/img/3d_prototype_2/stand_para_administracion_publica_madrid_009.avif",
-      "/img/3d_prototype_2/stand_para_administracion_publica_madrid_010.avif"
+      "/img/proyectos-3d/stand-para-una-administracion-publica-en-badajoz_01.avif",
+      "/img/proyectos-3d/stand-para-una-administracion-publica-en-badajoz_02.avif",
+      "/img/proyectos-3d/stand-para-una-administracion-publica-en-badajoz_03.avif",
+      "/img/proyectos-3d/stand-para-una-administracion-publica-en-badajoz_04.avif",
+      "/img/proyectos-3d/stand-para-una-administracion-publica-en-badajoz_05.avif",
+      "/img/proyectos-3d/stand-para-una-administracion-publica-en-badajoz_06.avif",
+      "/img/proyectos-3d/stand-para-una-administracion-publica-en-badajoz_07.avif",
+      "/img/proyectos-3d/stand-para-una-administracion-publica-en-badajoz_08.avif",
+      "/img/proyectos-3d/stand-para-una-administracion-publica-en-badajoz_09.avif",
+      "/img/proyectos-3d/stand-para-una-administracion-publica-en-badajoz_10.avif",
+      "/img/proyectos-3d/stand-para-una-administracion-publica-en-badajoz_11.avif"
     ],
     "sector": {
       "es": "una administración pública",
@@ -6906,9 +6906,9 @@ export const projects = [
     "id": "stand_para_distribucion_alimentos_gourmet_malaga",
     "name": "Stand para una distribuidora de alimentos gourmet en Málaga",
     "location": "Málaga",
-    "image": "/img/3d_prototype_2/stand_para_distribucion_alimentos_gourmet_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-distribuidora-de-alimentos-gourmet-en-malaga_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_distribucion_alimentos_gourmet_malaga.avif"
+      "/img/proyectos-3d/stand-para-una-distribuidora-de-alimentos-gourmet-en-malaga_01.avif"
     ],
     "sector": {
       "es": "una distribuidora de alimentos gourmet",
@@ -6967,13 +6967,13 @@ export const projects = [
     "id": "stand_para_investigacion_espacial_bilbao",
     "name": "Stand para un programa de investigación espacial en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3d_prototype_2/stand_para_investigacion_espacial_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-un-programa-de-investigacion-espacial-en-bilbao_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_investigacion_espacial_bilbao.avif",
-      "/img/3d_prototype_2/stand_para_investigacion_espacial_bilbao_001.avif",
-      "/img/3d_prototype_2/stand_para_investigacion_espacial_bilbao_002.avif",
-      "/img/3d_prototype_2/stand_para_investigacion_espacial_bilbao_003.avif",
-      "/img/3d_prototype_2/stand_para_investigacion_espacial_bilbao_004.avif"
+      "/img/proyectos-3d/stand-para-un-programa-de-investigacion-espacial-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-un-programa-de-investigacion-espacial-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-un-programa-de-investigacion-espacial-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-un-programa-de-investigacion-espacial-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-un-programa-de-investigacion-espacial-en-bilbao_05.avif"
     ],
     "sector": {
       "es": "un programa de investigación espacial",
@@ -7032,20 +7032,20 @@ export const projects = [
     "id": "stand_para_gestion_agua_sostenible_bilbao",
     "name": "Stand para un clúster de gestión sostenible del agua en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3d_prototype_2/stand_para_gestion_agua_sostenible_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-un-cluster-de-gestion-sostenible-del-agua-en-bilbao_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_gestion_agua_sostenible_bilbao.avif",
-      "/img/3d_prototype_2/stand_para_gestion_agua_sostenible_bilbao_001.avif",
-      "/img/3d_prototype_2/stand_para_gestion_agua_sostenible_bilbao_002.avif",
-      "/img/3d_prototype_2/stand_para_gestion_agua_sostenible_bilbao_003.avif",
-      "/img/3d_prototype_2/stand_para_gestion_agua_sostenible_bilbao_004.avif",
-      "/img/3d_prototype_2/stand_para_gestion_agua_sostenible_bilbao_005.avif",
-      "/img/3d_prototype_2/stand_para_gestion_agua_sostenible_bilbao_006.avif",
-      "/img/3d_prototype_2/stand_para_gestion_agua_sostenible_bilbao_007.avif",
-      "/img/3d_prototype_2/stand_para_gestion_agua_sostenible_bilbao_008.avif",
-      "/img/3d_prototype_2/stand_para_gestion_agua_sostenible_bilbao_009.avif",
-      "/img/3d_prototype_2/stand_para_gestion_agua_sostenible_bilbao_010.avif",
-      "/img/3d_prototype_2/stand_para_gestion_agua_sostenible_bilbao_011.avif"
+      "/img/proyectos-3d/stand-para-un-cluster-de-gestion-sostenible-del-agua-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-gestion-sostenible-del-agua-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-gestion-sostenible-del-agua-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-gestion-sostenible-del-agua-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-gestion-sostenible-del-agua-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-gestion-sostenible-del-agua-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-gestion-sostenible-del-agua-en-bilbao_07.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-gestion-sostenible-del-agua-en-bilbao_08.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-gestion-sostenible-del-agua-en-bilbao_09.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-gestion-sostenible-del-agua-en-bilbao_10.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-gestion-sostenible-del-agua-en-bilbao_11.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-gestion-sostenible-del-agua-en-bilbao_12.avif"
     ],
     "sector": {
       "es": "un clúster de gestión sostenible del agua",
@@ -7104,12 +7104,12 @@ export const projects = [
     "id": "stand_para_fragancias_sabores_bilbao",
     "name": "Stand para una empresa de fragancias y sabores en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3d_prototype_2/stand_para_fragancias_sabores_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-fragancias-y-sabores-en-bilbao_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_fragancias_sabores_bilbao.avif",
-      "/img/3d_prototype_2/stand_para_fragancias_sabores_bilbao_001.avif",
-      "/img/3d_prototype_2/stand_para_fragancias_sabores_bilbao_002.avif",
-      "/img/3d_prototype_2/stand_para_fragancias_sabores_bilbao_003.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-fragancias-y-sabores-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-fragancias-y-sabores-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-fragancias-y-sabores-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-fragancias-y-sabores-en-bilbao_04.avif"
     ],
     "sector": {
       "es": "una empresa de fragancias y sabores",
@@ -7168,18 +7168,18 @@ export const projects = [
     "id": "stand_para_sistemas_drenaje_madrid",
     "name": "Stand para una empresa de sistemas de drenaje en Madrid",
     "location": "Madrid",
-    "image": "/img/3d_prototype_2/stand_para_sistemas_drenaje_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-sistemas-de-drenaje-en-madrid_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_sistemas_drenaje_madrid.avif",
-      "/img/3d_prototype_2/stand_para_sistemas_drenaje_madrid_001.avif",
-      "/img/3d_prototype_2/stand_para_sistemas_drenaje_madrid_002.avif",
-      "/img/3d_prototype_2/stand_para_sistemas_drenaje_madrid_003.avif",
-      "/img/3d_prototype_2/stand_para_sistemas_drenaje_madrid_004.avif",
-      "/img/3d_prototype_2/stand_para_sistemas_drenaje_madrid_005.avif",
-      "/img/3d_prototype_2/stand_para_sistemas_drenaje_madrid_006.avif",
-      "/img/3d_prototype_2/stand_para_sistemas_drenaje_madrid_007.avif",
-      "/img/3d_prototype_2/stand_para_sistemas_drenaje_madrid_008.avif",
-      "/img/3d_prototype_2/stand_para_sistemas_drenaje_madrid_009.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-sistemas-de-drenaje-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-sistemas-de-drenaje-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-sistemas-de-drenaje-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-sistemas-de-drenaje-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-sistemas-de-drenaje-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-sistemas-de-drenaje-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-sistemas-de-drenaje-en-madrid_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-sistemas-de-drenaje-en-madrid_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-sistemas-de-drenaje-en-madrid_09.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-sistemas-de-drenaje-en-madrid_10.avif"
     ],
     "sector": {
       "es": "una empresa de sistemas de drenaje",
@@ -7238,14 +7238,14 @@ export const projects = [
     "id": "stand_para_implantes_dentales_madrid",
     "name": "Stand para una empresa de implantes dentales en Madrid",
     "location": "Madrid",
-    "image": "/img/3d_prototype_2/stand_para_implantes_dentales_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-implantes-dentales-en-madrid_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_implantes_dentales_madrid.avif",
-      "/img/3d_prototype_2/stand_para_implantes_dentales_madrid_001.avif",
-      "/img/3d_prototype_2/stand_para_implantes_dentales_madrid_002.avif",
-      "/img/3d_prototype_2/stand_para_implantes_dentales_madrid_003.avif",
-      "/img/3d_prototype_2/stand_para_implantes_dentales_madrid_004.avif",
-      "/img/3d_prototype_2/stand_para_implantes_dentales_madrid_005.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-implantes-dentales-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-implantes-dentales-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-implantes-dentales-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-implantes-dentales-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-implantes-dentales-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-implantes-dentales-en-madrid_06.avif"
     ],
     "sector": {
       "es": "una empresa de implantes dentales",
@@ -7304,17 +7304,17 @@ export const projects = [
     "id": "stand_para_embalaje_industrial_lisboa",
     "name": "Stand para una empresa de embalaje industrial en Lisboa",
     "location": "Lisboa",
-    "image": "/img/3d_prototype_2/stand_para_embalaje_industrial_lisboa.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-embalaje-industrial-en-lisboa_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_embalaje_industrial_lisboa.avif",
-      "/img/3d_prototype_2/stand_para_embalaje_industrial_lisboa_001.avif",
-      "/img/3d_prototype_2/stand_para_embalaje_industrial_lisboa_002.avif",
-      "/img/3d_prototype_2/stand_para_embalaje_industrial_lisboa_003.avif",
-      "/img/3d_prototype_2/stand_para_embalaje_industrial_lisboa_004.avif",
-      "/img/3d_prototype_2/stand_para_embalaje_industrial_lisboa_005.avif",
-      "/img/3d_prototype_2/stand_para_embalaje_industrial_lisboa_006.avif",
-      "/img/3d_prototype_2/stand_para_embalaje_industrial_lisboa_007.avif",
-      "/img/3d_prototype_2/stand_para_embalaje_industrial_lisboa_008.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-embalaje-industrial-en-lisboa_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-embalaje-industrial-en-lisboa_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-embalaje-industrial-en-lisboa_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-embalaje-industrial-en-lisboa_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-embalaje-industrial-en-lisboa_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-embalaje-industrial-en-lisboa_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-embalaje-industrial-en-lisboa_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-embalaje-industrial-en-lisboa_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-embalaje-industrial-en-lisboa_09.avif"
     ],
     "sector": {
       "es": "una empresa de embalaje industrial",
@@ -7373,14 +7373,14 @@ export const projects = [
     "id": "stand_para_produccion_vino_barcelona",
     "name": "Stand para una bodega de vinos en Almendralejo",
     "location": "Almendralejo",
-    "image": "/img/3d_prototype_2/stand_para_produccion_vino_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-almendralejo-2_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_produccion_vino_barcelona.avif",
-      "/img/3d_prototype_2/stand_para_produccion_vino_barcelona_001.avif",
-      "/img/3d_prototype_2/stand_para_produccion_vino_barcelona_002.avif",
-      "/img/3d_prototype_2/stand_para_produccion_vino_barcelona_003.avif",
-      "/img/3d_prototype_2/stand_para_produccion_vino_barcelona_004.avif",
-      "/img/3d_prototype_2/stand_para_produccion_vino_barcelona_005.avif"
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-almendralejo-2_01.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-almendralejo-2_02.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-almendralejo-2_03.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-almendralejo-2_04.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-almendralejo-2_05.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vinos-en-almendralejo-2_06.avif"
     ],
     "canonicalOf": "stand_para_bodega_familia_bujanda_ciudad_real",
     "sector": {
@@ -7440,22 +7440,22 @@ export const projects = [
     "id": "stand_para_exportacion_vinos_madrid",
     "name": "Stand para una exportadora de vinos en Madrid",
     "location": "Madrid",
-    "image": "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid.avif",
-      "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid_001.avif",
-      "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid_002.avif",
-      "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid_003.avif",
-      "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid_004.avif",
-      "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid_005.avif",
-      "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid_006.avif",
-      "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid_007.avif",
-      "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid_008.avif",
-      "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid_009.avif",
-      "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid_010.avif",
-      "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid_011.avif",
-      "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid_012.avif",
-      "/img/3d_prototype_2/stand_para_exportacion_vinos_madrid_013.avif"
+      "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_07.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_08.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_09.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_10.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_11.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_12.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_13.avif",
+      "/img/proyectos-3d/stand-para-una-exportadora-de-vinos-en-madrid_14.avif"
     ],
     "canonicalOf": "stand_para_distribucion_vinos_ciudad_real",
     "sector": {
@@ -7515,15 +7515,15 @@ export const projects = [
     "id": "stand_para_fabricacion_fertilizantes_madrid",
     "name": "Stand para un fabricante de fertilizantes en Don Benito",
     "location": "Don Benito",
-    "image": "/img/3d_prototype_2/stand_para_fabricacion_fertilizantes_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-fertilizantes-en-don-benito_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_fabricacion_fertilizantes_madrid.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_fertilizantes_madrid_001.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_fertilizantes_madrid_002.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_fertilizantes_madrid_003.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_fertilizantes_madrid_004.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_fertilizantes_madrid_005.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_fertilizantes_madrid_006.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-fertilizantes-en-don-benito_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-fertilizantes-en-don-benito_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-fertilizantes-en-don-benito_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-fertilizantes-en-don-benito_04.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-fertilizantes-en-don-benito_05.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-fertilizantes-en-don-benito_06.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-fertilizantes-en-don-benito_07.avif"
     ],
     "sector": {
       "es": "un fabricante de fertilizantes",
@@ -7582,18 +7582,18 @@ export const projects = [
     "id": "stand_para_fabricacion_embalaje_carton_madrid",
     "name": "Stand para un fabricante de embalaje de cartón en Madrid",
     "location": "Madrid",
-    "image": "/img/3d_prototype_2/stand_para_fabricacion_embalaje_carton_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-embalaje-de-carton-en-madrid_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_fabricacion_embalaje_carton_madrid.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_embalaje_carton_madrid_001.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_embalaje_carton_madrid_002.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_embalaje_carton_madrid_003.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_embalaje_carton_madrid_004.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_embalaje_carton_madrid_005.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_embalaje_carton_madrid_006.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_embalaje_carton_madrid_007.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_embalaje_carton_madrid_008.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_embalaje_carton_madrid_009.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-embalaje-de-carton-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-embalaje-de-carton-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-embalaje-de-carton-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-embalaje-de-carton-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-embalaje-de-carton-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-embalaje-de-carton-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-embalaje-de-carton-en-madrid_07.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-embalaje-de-carton-en-madrid_08.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-embalaje-de-carton-en-madrid_09.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-embalaje-de-carton-en-madrid_10.avif"
     ],
     "sector": {
       "es": "un fabricante de embalaje de cartón",
@@ -7652,14 +7652,14 @@ export const projects = [
     "id": "stand_para_automatizacion_redes_electricas_bilbao",
     "name": "Stand para una empresa de automatización de redes eléctricas en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3d_prototype_2/stand_para_automatizacion_redes_electricas_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-de-redes-electricas-en-bilbao_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_automatizacion_redes_electricas_bilbao.avif",
-      "/img/3d_prototype_2/stand_para_automatizacion_redes_electricas_bilbao_001.avif",
-      "/img/3d_prototype_2/stand_para_automatizacion_redes_electricas_bilbao_002.avif",
-      "/img/3d_prototype_2/stand_para_automatizacion_redes_electricas_bilbao_003.avif",
-      "/img/3d_prototype_2/stand_para_automatizacion_redes_electricas_bilbao_004.avif",
-      "/img/3d_prototype_2/stand_para_automatizacion_redes_electricas_bilbao_005.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-de-redes-electricas-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-de-redes-electricas-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-de-redes-electricas-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-de-redes-electricas-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-de-redes-electricas-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-automatizacion-de-redes-electricas-en-bilbao_06.avif"
     ],
     "sector": {
       "es": "una empresa de automatización de redes eléctricas",
@@ -7718,14 +7718,14 @@ export const projects = [
     "id": "stand_para_materiales_etiquetado_lisboa",
     "name": "Stand para una empresa de materiales de etiquetado en Lisboa",
     "location": "Lisboa",
-    "image": "/img/3d_prototype_2/stand_para_materiales_etiquetado_lisboa.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-materiales-de-etiquetado-en-lisboa_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_materiales_etiquetado_lisboa.avif",
-      "/img/3d_prototype_2/stand_para_materiales_etiquetado_lisboa_001.avif",
-      "/img/3d_prototype_2/stand_para_materiales_etiquetado_lisboa_002.avif",
-      "/img/3d_prototype_2/stand_para_materiales_etiquetado_lisboa_003.avif",
-      "/img/3d_prototype_2/stand_para_materiales_etiquetado_lisboa_004.avif",
-      "/img/3d_prototype_2/stand_para_materiales_etiquetado_lisboa_005.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-de-etiquetado-en-lisboa_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-de-etiquetado-en-lisboa_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-de-etiquetado-en-lisboa_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-de-etiquetado-en-lisboa_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-de-etiquetado-en-lisboa_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-materiales-de-etiquetado-en-lisboa_06.avif"
     ],
     "sector": {
       "es": "una empresa de materiales de etiquetado",
@@ -7784,20 +7784,20 @@ export const projects = [
     "id": "stand_para_movilidad_logistica_madrid",
     "name": "Stand para un clúster de movilidad y logística en Madrid",
     "location": "Madrid",
-    "image": "/img/3d_prototype_2/stand_para_movilidad_logistica_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-un-cluster-de-movilidad-y-logistica-en-madrid_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_movilidad_logistica_madrid.avif",
-      "/img/3d_prototype_2/stand_para_movilidad_logistica_madrid_001.avif",
-      "/img/3d_prototype_2/stand_para_movilidad_logistica_madrid_002.avif",
-      "/img/3d_prototype_2/stand_para_movilidad_logistica_madrid_003.avif",
-      "/img/3d_prototype_2/stand_para_movilidad_logistica_madrid_004.avif",
-      "/img/3d_prototype_2/stand_para_movilidad_logistica_madrid_005.avif",
-      "/img/3d_prototype_2/stand_para_movilidad_logistica_madrid_006.avif",
-      "/img/3d_prototype_2/stand_para_movilidad_logistica_madrid_007.avif",
-      "/img/3d_prototype_2/stand_para_movilidad_logistica_madrid_008.avif",
-      "/img/3d_prototype_2/stand_para_movilidad_logistica_madrid_009.avif",
-      "/img/3d_prototype_2/stand_para_movilidad_logistica_madrid_010.avif",
-      "/img/3d_prototype_2/stand_para_movilidad_logistica_madrid_011.avif"
+      "/img/proyectos-3d/stand-para-un-cluster-de-movilidad-y-logistica-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-movilidad-y-logistica-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-movilidad-y-logistica-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-movilidad-y-logistica-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-movilidad-y-logistica-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-movilidad-y-logistica-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-movilidad-y-logistica-en-madrid_07.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-movilidad-y-logistica-en-madrid_08.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-movilidad-y-logistica-en-madrid_09.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-movilidad-y-logistica-en-madrid_10.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-movilidad-y-logistica-en-madrid_11.avif",
+      "/img/proyectos-3d/stand-para-un-cluster-de-movilidad-y-logistica-en-madrid_12.avif"
     ],
     "sector": {
       "es": "un clúster de movilidad y logística",
@@ -7856,17 +7856,17 @@ export const projects = [
     "id": "stand_para_tratamiento_agua_barcelona",
     "name": "Stand para una empresa de tratamiento de agua en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3d_prototype_2/stand_para_tratamiento_agua_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-tratamiento-de-agua-en-barcelona_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_tratamiento_agua_barcelona.avif",
-      "/img/3d_prototype_2/stand_para_tratamiento_agua_barcelona_001.avif",
-      "/img/3d_prototype_2/stand_para_tratamiento_agua_barcelona_002.avif",
-      "/img/3d_prototype_2/stand_para_tratamiento_agua_barcelona_003.avif",
-      "/img/3d_prototype_2/stand_para_tratamiento_agua_barcelona_004.avif",
-      "/img/3d_prototype_2/stand_para_tratamiento_agua_barcelona_005.avif",
-      "/img/3d_prototype_2/stand_para_tratamiento_agua_barcelona_006.avif",
-      "/img/3d_prototype_2/stand_para_tratamiento_agua_barcelona_007.avif",
-      "/img/3d_prototype_2/stand_para_tratamiento_agua_barcelona_008.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-tratamiento-de-agua-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tratamiento-de-agua-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tratamiento-de-agua-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tratamiento-de-agua-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tratamiento-de-agua-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tratamiento-de-agua-en-barcelona_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tratamiento-de-agua-en-barcelona_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tratamiento-de-agua-en-barcelona_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-tratamiento-de-agua-en-barcelona_09.avif"
     ],
     "sector": {
       "es": "una empresa de tratamiento de agua",
@@ -7925,21 +7925,21 @@ export const projects = [
     "id": "stand_para_diagnostico_molecular_bilbao",
     "name": "Stand para una empresa de diagnóstico molecular en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3d_prototype_2/stand_para_diagnostico_molecular_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-diagnostico-molecular-en-bilbao_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_diagnostico_molecular_bilbao.avif",
-      "/img/3d_prototype_2/stand_para_diagnostico_molecular_bilbao_001.avif",
-      "/img/3d_prototype_2/stand_para_diagnostico_molecular_bilbao_002.avif",
-      "/img/3d_prototype_2/stand_para_diagnostico_molecular_bilbao_003.avif",
-      "/img/3d_prototype_2/stand_para_diagnostico_molecular_bilbao_004.avif",
-      "/img/3d_prototype_2/stand_para_diagnostico_molecular_bilbao_005.avif",
-      "/img/3d_prototype_2/stand_para_diagnostico_molecular_bilbao_006.avif",
-      "/img/3d_prototype_2/stand_para_diagnostico_molecular_bilbao_007.avif",
-      "/img/3d_prototype_2/stand_para_diagnostico_molecular_bilbao_008.avif",
-      "/img/3d_prototype_2/stand_para_diagnostico_molecular_bilbao_009.avif",
-      "/img/3d_prototype_2/stand_para_diagnostico_molecular_bilbao_010.avif",
-      "/img/3d_prototype_2/stand_para_diagnostico_molecular_bilbao_011.avif",
-      "/img/3d_prototype_2/stand_para_diagnostico_molecular_bilbao_012.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-diagnostico-molecular-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diagnostico-molecular-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diagnostico-molecular-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diagnostico-molecular-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diagnostico-molecular-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diagnostico-molecular-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diagnostico-molecular-en-bilbao_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diagnostico-molecular-en-bilbao_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diagnostico-molecular-en-bilbao_09.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diagnostico-molecular-en-bilbao_10.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diagnostico-molecular-en-bilbao_11.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diagnostico-molecular-en-bilbao_12.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-diagnostico-molecular-en-bilbao_13.avif"
     ],
     "sector": {
       "es": "una empresa de diagnóstico molecular",
@@ -7998,18 +7998,18 @@ export const projects = [
     "id": "stand_para_lubricantes_grasas_barcelona",
     "name": "Stand para una empresa de lubricantes y grasas en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3d_prototype_2/stand_para_lubricantes_grasas_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-lubricantes-y-grasas-en-barcelona_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_lubricantes_grasas_barcelona.avif",
-      "/img/3d_prototype_2/stand_para_lubricantes_grasas_barcelona_001.avif",
-      "/img/3d_prototype_2/stand_para_lubricantes_grasas_barcelona_002.avif",
-      "/img/3d_prototype_2/stand_para_lubricantes_grasas_barcelona_003.avif",
-      "/img/3d_prototype_2/stand_para_lubricantes_grasas_barcelona_004.avif",
-      "/img/3d_prototype_2/stand_para_lubricantes_grasas_barcelona_005.avif",
-      "/img/3d_prototype_2/stand_para_lubricantes_grasas_barcelona_006.avif",
-      "/img/3d_prototype_2/stand_para_lubricantes_grasas_barcelona_007.avif",
-      "/img/3d_prototype_2/stand_para_lubricantes_grasas_barcelona_008.avif",
-      "/img/3d_prototype_2/stand_para_lubricantes_grasas_barcelona_009.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-lubricantes-y-grasas-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-lubricantes-y-grasas-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-lubricantes-y-grasas-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-lubricantes-y-grasas-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-lubricantes-y-grasas-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-lubricantes-y-grasas-en-barcelona_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-lubricantes-y-grasas-en-barcelona_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-lubricantes-y-grasas-en-barcelona_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-lubricantes-y-grasas-en-barcelona_09.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-lubricantes-y-grasas-en-barcelona_10.avif"
     ],
     "sector": {
       "es": "una empresa de lubricantes y grasas",
@@ -8068,15 +8068,15 @@ export const projects = [
     "id": "stand_para_equipamiento_industrial_lisboa",
     "name": "Stand para un fabricante de equipamiento industrial en Lisboa",
     "location": "Lisboa",
-    "image": "/img/3d_prototype_2/stand_para_equipamiento_industrial_lisboa.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-equipamiento-industrial-en-lisboa_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_equipamiento_industrial_lisboa.avif",
-      "/img/3d_prototype_2/stand_para_equipamiento_industrial_lisboa_001.avif",
-      "/img/3d_prototype_2/stand_para_equipamiento_industrial_lisboa_002.avif",
-      "/img/3d_prototype_2/stand_para_equipamiento_industrial_lisboa_003.avif",
-      "/img/3d_prototype_2/stand_para_equipamiento_industrial_lisboa_004.avif",
-      "/img/3d_prototype_2/stand_para_equipamiento_industrial_lisboa_005.avif",
-      "/img/3d_prototype_2/stand_para_equipamiento_industrial_lisboa_006.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipamiento-industrial-en-lisboa_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipamiento-industrial-en-lisboa_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipamiento-industrial-en-lisboa_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipamiento-industrial-en-lisboa_04.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipamiento-industrial-en-lisboa_05.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipamiento-industrial-en-lisboa_06.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-equipamiento-industrial-en-lisboa_07.avif"
     ],
     "sector": {
       "es": "un fabricante de equipamiento industrial",
@@ -8135,16 +8135,16 @@ export const projects = [
     "id": "stand_para_seguros_salud_malaga",
     "name": "Stand para una aseguradora de salud en Málaga",
     "location": "Málaga",
-    "image": "/img/3d_prototype_2/stand_para_seguros_salud_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-aseguradora-de-salud-en-malaga_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_seguros_salud_malaga.avif",
-      "/img/3d_prototype_2/stand_para_seguros_salud_malaga_001.avif",
-      "/img/3d_prototype_2/stand_para_seguros_salud_malaga_002.avif",
-      "/img/3d_prototype_2/stand_para_seguros_salud_malaga_003.avif",
-      "/img/3d_prototype_2/stand_para_seguros_salud_malaga_004.avif",
-      "/img/3d_prototype_2/stand_para_seguros_salud_malaga_005.avif",
-      "/img/3d_prototype_2/stand_para_seguros_salud_malaga_006.avif",
-      "/img/3d_prototype_2/stand_para_seguros_salud_malaga_007.avif"
+      "/img/proyectos-3d/stand-para-una-aseguradora-de-salud-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-aseguradora-de-salud-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-aseguradora-de-salud-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-aseguradora-de-salud-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-una-aseguradora-de-salud-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-una-aseguradora-de-salud-en-malaga_06.avif",
+      "/img/proyectos-3d/stand-para-una-aseguradora-de-salud-en-malaga_07.avif",
+      "/img/proyectos-3d/stand-para-una-aseguradora-de-salud-en-malaga_08.avif"
     ],
     "sector": {
       "es": "una aseguradora de salud",
@@ -8203,20 +8203,20 @@ export const projects = [
     "id": "stand_para_agencia_viajes_madrid",
     "name": "Stand para una agencia inmobiliaria en Madrid",
     "location": "Madrid",
-    "image": "/img/3d_prototype_2/stand_para_agencia_viajes_madrid.avif",
+    "image": "/img/proyectos-3d/stand-para-una-agencia-inmobiliaria-en-madrid_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_agencia_viajes_madrid.avif",
-      "/img/3d_prototype_2/stand_para_agencia_viajes_madrid_001.avif",
-      "/img/3d_prototype_2/stand_para_agencia_viajes_madrid_002.avif",
-      "/img/3d_prototype_2/stand_para_agencia_viajes_madrid_003.avif",
-      "/img/3d_prototype_2/stand_para_agencia_viajes_madrid_004.avif",
-      "/img/3d_prototype_2/stand_para_agencia_viajes_madrid_005.avif",
-      "/img/3d_prototype_2/stand_para_agencia_viajes_madrid_006.avif",
-      "/img/3d_prototype_2/stand_para_agencia_viajes_madrid_007.avif",
-      "/img/3d_prototype_2/stand_para_agencia_viajes_madrid_008.avif",
-      "/img/3d_prototype_2/stand_para_agencia_viajes_madrid_009.avif",
-      "/img/3d_prototype_2/stand_para_agencia_viajes_madrid_010.avif",
-      "/img/3d_prototype_2/stand_para_agencia_viajes_madrid_011.avif"
+      "/img/proyectos-3d/stand-para-una-agencia-inmobiliaria-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-inmobiliaria-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-inmobiliaria-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-inmobiliaria-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-inmobiliaria-en-madrid_05.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-inmobiliaria-en-madrid_06.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-inmobiliaria-en-madrid_07.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-inmobiliaria-en-madrid_08.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-inmobiliaria-en-madrid_09.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-inmobiliaria-en-madrid_10.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-inmobiliaria-en-madrid_11.avif",
+      "/img/proyectos-3d/stand-para-una-agencia-inmobiliaria-en-madrid_12.avif"
     ],
     "sector": {
       "es": "una agencia inmobiliaria",
@@ -8275,13 +8275,13 @@ export const projects = [
     "id": "stand_para_ortodoncia_invisible_bilbao",
     "name": "Stand para una empresa de ortodoncia invisible en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3d_prototype_2/stand_para_ortodoncia_invisible_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-ortodoncia-invisible-en-bilbao_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_ortodoncia_invisible_bilbao.avif",
-      "/img/3d_prototype_2/stand_para_ortodoncia_invisible_bilbao_001.avif",
-      "/img/3d_prototype_2/stand_para_ortodoncia_invisible_bilbao_002.avif",
-      "/img/3d_prototype_2/stand_para_ortodoncia_invisible_bilbao_003.avif",
-      "/img/3d_prototype_2/stand_para_ortodoncia_invisible_bilbao_004.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-ortodoncia-invisible-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-ortodoncia-invisible-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-ortodoncia-invisible-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-ortodoncia-invisible-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-ortodoncia-invisible-en-bilbao_05.avif"
     ],
     "sector": {
       "es": "una empresa de ortodoncia invisible",
@@ -8340,38 +8340,38 @@ export const projects = [
     "id": "stand_para_moda_sostenible_barcelona",
     "name": "Stand para una plataforma de moda sostenible en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona.avif",
+    "image": "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_001.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_002.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_003.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_004.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_005.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_006.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_007.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_008.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_009.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_010.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_011.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_012.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_013.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_014.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_015.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_016.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_017.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_018.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_019.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_020.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_021.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_022.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_023.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_024.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_025.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_026.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_027.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_028.avif",
-      "/img/3d_prototype_2/stand_para_moda_sostenible_barcelona_029.avif"
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_06.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_07.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_08.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_09.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_10.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_11.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_12.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_13.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_14.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_15.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_16.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_17.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_18.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_19.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_20.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_21.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_22.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_23.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_24.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_25.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_26.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_27.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_28.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_29.avif",
+      "/img/proyectos-3d/stand-para-una-plataforma-de-moda-sostenible-en-barcelona_30.avif"
     ],
     "sector": {
       "es": "una plataforma de moda sostenible",
@@ -8430,17 +8430,17 @@ export const projects = [
     "id": "stand_para_fabricacion_etiquetas_malaga",
     "name": "Stand para un fabricante de etiquetas en Málaga",
     "location": "Málaga",
-    "image": "/img/3d_prototype_2/stand_para_fabricacion_etiquetas_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-en-malaga_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_fabricacion_etiquetas_malaga.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_etiquetas_malaga_001.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_etiquetas_malaga_002.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_etiquetas_malaga_003.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_etiquetas_malaga_004.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_etiquetas_malaga_005.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_etiquetas_malaga_006.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_etiquetas_malaga_007.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_etiquetas_malaga_008.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-en-malaga_06.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-en-malaga_07.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-en-malaga_08.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-en-malaga_09.avif"
     ],
     "sector": {
       "es": "un fabricante de etiquetas",
@@ -8499,15 +8499,15 @@ export const projects = [
     "id": "stand_para_produccion_etiquetas_adhesivas_bilbao",
     "name": "Stand para un fabricante de etiquetas adhesivas en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3d_prototype_2/stand_para_produccion_etiquetas_adhesivas_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-adhesivas-en-bilbao_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_produccion_etiquetas_adhesivas_bilbao.avif",
-      "/img/3d_prototype_2/stand_para_produccion_etiquetas_adhesivas_bilbao_001.avif",
-      "/img/3d_prototype_2/stand_para_produccion_etiquetas_adhesivas_bilbao_002.avif",
-      "/img/3d_prototype_2/stand_para_produccion_etiquetas_adhesivas_bilbao_003.avif",
-      "/img/3d_prototype_2/stand_para_produccion_etiquetas_adhesivas_bilbao_004.avif",
-      "/img/3d_prototype_2/stand_para_produccion_etiquetas_adhesivas_bilbao_005.avif",
-      "/img/3d_prototype_2/stand_para_produccion_etiquetas_adhesivas_bilbao_006.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-adhesivas-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-adhesivas-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-adhesivas-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-adhesivas-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-adhesivas-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-adhesivas-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-etiquetas-adhesivas-en-bilbao_07.avif"
     ],
     "sector": {
       "es": "un fabricante de etiquetas adhesivas",
@@ -8566,15 +8566,15 @@ export const projects = [
     "id": "stand_para_asesoria_empresarial_bilbao",
     "name": "Stand para una asesoría empresarial en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3d_prototype_2/stand_para_asesoria_empresarial_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-asesoria-empresarial-en-bilbao_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_asesoria_empresarial_bilbao.avif",
-      "/img/3d_prototype_2/stand_para_asesoria_empresarial_bilbao_001.avif",
-      "/img/3d_prototype_2/stand_para_asesoria_empresarial_bilbao_002.avif",
-      "/img/3d_prototype_2/stand_para_asesoria_empresarial_bilbao_003.avif",
-      "/img/3d_prototype_2/stand_para_asesoria_empresarial_bilbao_004.avif",
-      "/img/3d_prototype_2/stand_para_asesoria_empresarial_bilbao_005.avif",
-      "/img/3d_prototype_2/stand_para_asesoria_empresarial_bilbao_006.avif"
+      "/img/proyectos-3d/stand-para-una-asesoria-empresarial-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-asesoria-empresarial-en-bilbao_02.avif",
+      "/img/proyectos-3d/stand-para-una-asesoria-empresarial-en-bilbao_03.avif",
+      "/img/proyectos-3d/stand-para-una-asesoria-empresarial-en-bilbao_04.avif",
+      "/img/proyectos-3d/stand-para-una-asesoria-empresarial-en-bilbao_05.avif",
+      "/img/proyectos-3d/stand-para-una-asesoria-empresarial-en-bilbao_06.avif",
+      "/img/proyectos-3d/stand-para-una-asesoria-empresarial-en-bilbao_07.avif"
     ],
     "sector": {
       "es": "una asesoría empresarial",
@@ -8633,25 +8633,25 @@ export const projects = [
     "id": "stand_para_conservas_pescado_malaga",
     "name": "Stand para una conservera de pescado en Málaga",
     "location": "Málaga",
-    "image": "/img/3d_prototype_2/stand_para_conservas_pescado_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_001.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_002.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_003.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_004.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_005.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_006.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_007.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_008.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_009.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_010.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_011.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_012.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_013.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_014.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_015.avif",
-      "/img/3d_prototype_2/stand_para_conservas_pescado_malaga_016.avif"
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_01.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_02.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_03.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_04.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_05.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_06.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_07.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_08.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_09.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_10.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_11.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_12.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_13.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_14.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_15.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_16.avif",
+      "/img/proyectos-3d/stand-para-una-conservera-de-pescado-en-malaga_17.avif"
     ],
     "sector": {
       "es": "una conservera de pescado",
@@ -8710,20 +8710,20 @@ export const projects = [
     "id": "stand_para_observacion_tierra_barcelona",
     "name": "Stand para una asociación del sector de observación de la Tierra en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3d_prototype_2/stand_para_observacion_tierra_lisboa.avif",
+    "image": "/img/proyectos-3d/stand-para-una-asociacion-del-sector-de-observacion-de-la-tierra-en-barcelona_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_observacion_tierra_lisboa.avif",
-      "/img/3d_prototype_2/stand_para_observacion_tierra_lisboa_001.avif",
-      "/img/3d_prototype_2/stand_para_observacion_tierra_lisboa_002.avif",
-      "/img/3d_prototype_2/stand_para_observacion_tierra_lisboa_003.avif",
-      "/img/3d_prototype_2/stand_para_observacion_tierra_lisboa_004.avif",
-      "/img/3d_prototype_2/stand_para_observacion_tierra_lisboa_005.avif",
-      "/img/3d_prototype_2/stand_para_observacion_tierra_lisboa_006.avif",
-      "/img/3d_prototype_2/stand_para_observacion_tierra_lisboa_007.avif",
-      "/img/3d_prototype_2/stand_para_observacion_tierra_lisboa_008.avif",
-      "/img/3d_prototype_2/stand_para_observacion_tierra_lisboa_009.avif",
-      "/img/3d_prototype_2/stand_para_observacion_tierra_lisboa_010.avif",
-      "/img/3d_prototype_2/stand_para_observacion_tierra_lisboa_011.avif"
+      "/img/proyectos-3d/stand-para-una-asociacion-del-sector-de-observacion-de-la-tierra-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-asociacion-del-sector-de-observacion-de-la-tierra-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-asociacion-del-sector-de-observacion-de-la-tierra-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-asociacion-del-sector-de-observacion-de-la-tierra-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-asociacion-del-sector-de-observacion-de-la-tierra-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-una-asociacion-del-sector-de-observacion-de-la-tierra-en-barcelona_06.avif",
+      "/img/proyectos-3d/stand-para-una-asociacion-del-sector-de-observacion-de-la-tierra-en-barcelona_07.avif",
+      "/img/proyectos-3d/stand-para-una-asociacion-del-sector-de-observacion-de-la-tierra-en-barcelona_08.avif",
+      "/img/proyectos-3d/stand-para-una-asociacion-del-sector-de-observacion-de-la-tierra-en-barcelona_09.avif",
+      "/img/proyectos-3d/stand-para-una-asociacion-del-sector-de-observacion-de-la-tierra-en-barcelona_10.avif",
+      "/img/proyectos-3d/stand-para-una-asociacion-del-sector-de-observacion-de-la-tierra-en-barcelona_11.avif",
+      "/img/proyectos-3d/stand-para-una-asociacion-del-sector-de-observacion-de-la-tierra-en-barcelona_12.avif"
     ],
     "sector": {
       "es": "una asociación del sector de observación de la Tierra",
@@ -8782,11 +8782,11 @@ export const projects = [
     "id": "stand_para_fabricacion_fragancias_barcelona",
     "name": "Stand para una empresa de fabricación de fragancias en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3d_prototype_2/stand_para_fabricacion_fragancias_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-fabricacion-de-fragancias-en-barcelona_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_fabricacion_fragancias_bilbao.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-fabricacion-de-fragancias-en-barcelona_01.avif"
     ],
-    "video": "/img/stand_para_fabricacion_fragancias_barcelona_video.mp4",
+    "video": "/img/proyectos-3d/stand-para-una-empresa-de-fabricacion-de-fragancias-en-barcelona_video.mp4",
     "sector": {
       "es": "una empresa de fabricación de fragancias",
       "en": "a fragrance manufacturer",
@@ -8844,13 +8844,13 @@ export const projects = [
     "id": "stand_para_servicios_ambientales_madrid",
     "name": "Stand para una empresa de servicios ambientales en Madrid",
     "location": "Madrid",
-    "image": "/img/3d_prototype_2/stand_para_servicios_ambientales_lisboa.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-servicios-ambientales-en-madrid_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_servicios_ambientales_lisboa.avif",
-      "/img/3d_prototype_2/stand_para_servicios_ambientales_lisboa_001.avif",
-      "/img/3d_prototype_2/stand_para_servicios_ambientales_lisboa_002.avif",
-      "/img/3d_prototype_2/stand_para_servicios_ambientales_lisboa_003.avif",
-      "/img/3d_prototype_2/stand_para_servicios_ambientales_lisboa_004.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-servicios-ambientales-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-servicios-ambientales-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-servicios-ambientales-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-servicios-ambientales-en-madrid_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-servicios-ambientales-en-madrid_05.avif"
     ],
     "sector": {
       "es": "una empresa de servicios ambientales",
@@ -8909,10 +8909,10 @@ export const projects = [
     "id": "stand_para_produccion_vino_cava_bilbao",
     "name": "Stand para una bodega de vino y cava en Bilbao",
     "location": "Bilbao",
-    "image": "/img/3d_prototype_2/stand_para_produccion_vino_cava_lisboa.avif",
+    "image": "/img/proyectos-3d/stand-para-una-bodega-de-vino-y-cava-en-bilbao_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_produccion_vino_cava_lisboa.avif",
-      "/img/3d_prototype_2/stand_para_produccion_vino_cava_lisboa_001.avif"
+      "/img/proyectos-3d/stand-para-una-bodega-de-vino-y-cava-en-bilbao_01.avif",
+      "/img/proyectos-3d/stand-para-una-bodega-de-vino-y-cava-en-bilbao_02.avif"
     ],
     "sector": {
       "es": "una bodega de vino y cava",
@@ -8971,19 +8971,19 @@ export const projects = [
     "id": "stand_para_gestion_aparcamiento_barcelona",
     "name": "Stand para una empresa de gestión de aparcamientos en Barcelona",
     "location": "Barcelona",
-    "image": "/img/3d_prototype_2/stand_para_gestion_aparcamiento_bilbao.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-gestion-de-aparcamientos-en-barcelona_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_gestion_aparcamiento_bilbao.avif",
-      "/img/3d_prototype_2/stand_para_gestion_aparcamiento_bilbao_001.avif",
-      "/img/3d_prototype_2/stand_para_gestion_aparcamiento_bilbao_002.avif",
-      "/img/3d_prototype_2/stand_para_gestion_aparcamiento_bilbao_003.avif",
-      "/img/3d_prototype_2/stand_para_gestion_aparcamiento_bilbao_004.avif",
-      "/img/3d_prototype_2/stand_para_gestion_aparcamiento_bilbao_005.avif",
-      "/img/3d_prototype_2/stand_para_gestion_aparcamiento_bilbao_006.avif",
-      "/img/3d_prototype_2/stand_para_gestion_aparcamiento_bilbao_007.avif",
-      "/img/3d_prototype_2/stand_para_gestion_aparcamiento_bilbao_008.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-gestion-de-aparcamientos-en-barcelona_01.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-gestion-de-aparcamientos-en-barcelona_02.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-gestion-de-aparcamientos-en-barcelona_03.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-gestion-de-aparcamientos-en-barcelona_04.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-gestion-de-aparcamientos-en-barcelona_05.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-gestion-de-aparcamientos-en-barcelona_06.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-gestion-de-aparcamientos-en-barcelona_07.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-gestion-de-aparcamientos-en-barcelona_08.avif",
+      "/img/proyectos-3d/stand-para-una-empresa-de-gestion-de-aparcamientos-en-barcelona_09.avif"
     ],
-    "video": "/img/stand_para_gestion_aparcamiento_barcelona_video.mp4",
+    "video": "/img/proyectos-3d/stand-para-una-empresa-de-gestion-de-aparcamientos-en-barcelona_video.mp4",
     "sector": {
       "es": "una empresa de gestión de aparcamientos",
       "en": "a parking management company",
@@ -9041,12 +9041,12 @@ export const projects = [
     "id": "stand_para_fabricacion_pavimentos_madrid",
     "name": "Stand para un fabricante de pavimentos en Madrid",
     "location": "Madrid",
-    "image": "/img/3d_prototype_2/stand_para_fabricacion_pavimentos_lisboa.avif",
+    "image": "/img/proyectos-3d/stand-para-un-fabricante-de-pavimentos-en-madrid_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_fabricacion_pavimentos_lisboa.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_pavimentos_lisboa_001.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_pavimentos_lisboa_002.avif",
-      "/img/3d_prototype_2/stand_para_fabricacion_pavimentos_lisboa_003.avif"
+      "/img/proyectos-3d/stand-para-un-fabricante-de-pavimentos-en-madrid_01.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-pavimentos-en-madrid_02.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-pavimentos-en-madrid_03.avif",
+      "/img/proyectos-3d/stand-para-un-fabricante-de-pavimentos-en-madrid_04.avif"
     ],
     "sector": {
       "es": "un fabricante de pavimentos",
@@ -9105,9 +9105,9 @@ export const projects = [
     "id": "stand_para_gestion_trafico_inteligente_lisboa",
     "name": "Stand para una empresa de gestión inteligente del tráfico en Lisboa",
     "location": "Lisboa",
-    "image": "/img/3d_prototype_2/stand_para_gestion_trafico_inteligente_malaga.avif",
+    "image": "/img/proyectos-3d/stand-para-una-empresa-de-gestion-inteligente-del-trafico-en-lisboa_01.avif",
     "images": [
-      "/img/3d_prototype_2/stand_para_gestion_trafico_inteligente_malaga.avif"
+      "/img/proyectos-3d/stand-para-una-empresa-de-gestion-inteligente-del-trafico-en-lisboa_01.avif"
     ],
     "sector": {
       "es": "una empresa de gestión inteligente del tráfico",

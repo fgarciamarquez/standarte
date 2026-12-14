@@ -21,6 +21,11 @@ DirectorySlash Off
   # Lista de prospección de los prototipos 3D (empresas y correos): estuvo publicada en
   # /img/3D_prototype/ hasta el 14/12/2026. Ya no está en el repo ni en el build: 410.
   RewriteRule ^img/3D_prototype/empresas_contactos\.txt$ - [G,L]
+  # Renders de los prototipos 3D: el 14/12/2026 salieron de carpetas y ficheros con el nombre de la
+  # empresa a /img/proyectos-3d/<título sin empresa>_NN.avif. Las rutas antiguas pasan a renders-301.php,
+  # que tiene la tabla fichero a fichero: 301 a la nueva, o 410 si no estaba. [B] escapa la ruta
+  # (hay un nombre con tilde) para que llegue entera como parámetro.
+  RewriteRule ^img/((?:3D_prototype|3d_prototype_2|familia_bujanda|foodespain|idh_veteco_madrid)/[^/]+|stand_para_[^/]+_video(?:_poster)?\.(?:mp4|jpg))$ renders-301.php?f=$1 [B,L]
 
   # --- Legado del sitio PHP anterior (Google aún sondea estas URLs y daban 404) ---
   # No existe página de privacidad propia (el texto legal es un modal del pie) ni index.php: a la home.
