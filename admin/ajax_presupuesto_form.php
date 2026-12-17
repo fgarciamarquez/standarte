@@ -88,14 +88,6 @@ include("config.php");
 	$form_localizacion          = post_value('form_localizacion');
 	$form_feria_slug          = post_value('form_feria_slug');
 	$form_metros          = post_value('form_metros');
-	$form_suelo          = post_value('form_suelo');
-	$zona_recepcion          = post_value('zona_recepcion');
-	$zona_bar          = post_value('zona_bar');
-	$zona_almacen          = post_value('zona_almacen');
-	$zona_exposicion          = post_value('zona_exposicion');
-	$zona_reuniones_abierta          = post_value('zona_reuniones_abierta');
-	$zona_reuniones_cerrada          = post_value('zona_reuniones_cerrada');
-	$audiovisual          = post_value('audiovisual');
 	$form_presupuesto          = post_value('form_presupuesto');
 	$form_descripcion          = post_value('form_descripcion');
 	$form_sinergia          = post_value('form_sinergia');
@@ -301,22 +293,8 @@ include("config.php");
 	);
 	// Fallback a inglés para idiomas del sitio sin traducción propia (fr, it, ko)
 	$mail_text = $email_texts[$form_lang] ?? $email_texts['en'];
-	$floor_labels = array(
-		'tarima_madera' => $mail_text['floor_tarima_madera'],
-		'tarima_moqueta' => $mail_text['floor_tarima_moqueta'],
-		'moqueta' => $mail_text['floor_moqueta'],
-	);
-	$av_labels = array(
-		'video_wall' => $mail_text['av_video_wall'],
-		'pantalla_led' => $mail_text['av_pantalla_led'],
-		'proyector' => $mail_text['av_proyector'],
-	);
-	$form_suelo_label = isset($floor_labels[$form_suelo]) ? $floor_labels[$form_suelo] : $mail_text['not_selected'];
-	$audiovisual_label = isset($av_labels[$audiovisual]) ? $av_labels[$audiovisual] : $mail_text['not_selected'];
-	$yes_no = function ($value) use ($mail_text) {
-		return $value === 'Y' ? $mail_text['yes'] : $mail_text['no'];
-	};
-	$form_opciones = '<br> '.$mail_text['floor_type'].': '. $form_suelo_label .',<br>'.$mail_text['reception'].': '. $yes_no($zona_recepcion) .',<br>'.$mail_text['bar'].': '. $yes_no($zona_bar) .',<br>'.$mail_text['storage'].': '. $yes_no($zona_almacen) .',<br>'.$mail_text['exhibition'].': '. $yes_no($zona_exposicion) .',<br>'.$mail_text['open_meeting'].': '. $yes_no($zona_reuniones_abierta) .',<br>'.$mail_text['closed_meeting'].': '. $yes_no($zona_reuniones_cerrada) .',<br>'.$mail_text['av'].': '. $audiovisual_label;
+	// «Opciones» (suelo, zonas, audiovisual) era de un formulario antiguo que ya no las
+	// envía: salía siempre «No seleccionado / No». Retirada el 17/12/2026 (decisión del usuario).
 ?> 
 
 <?php
@@ -450,7 +428,6 @@ $data_insert = json_encode(array(
 	'metros' => $form_metros,
 	'presupuesto' => $form_presupuesto,
 	'descripcion' => $descripcion_store,
-	'opciones' => $form_opciones,
 	'respuesta_enviada' => $form_respuesta
 ), JSON_UNESCAPED_UNICODE);
 
@@ -806,7 +783,6 @@ curl_close($ch);
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Metros:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . htmlspecialchars($form_metros) . " m&sup2;</td></tr>"
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Descripci&oacute;n:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . nl2br(htmlspecialchars($form_descripcion)) . "</td></tr>"
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Otras ferias (sinergia):</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . ($form_sinergia !== '' ? htmlspecialchars($form_sinergia) : '&mdash;') . "</td></tr>"
-		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Opciones:</td><td style='padding:8px;border-bottom:1px solid #eee;font-size:13px;'>" . $form_opciones . "</td></tr>"
 		. $attach_row
 		. "</table>"
 		. "<p style='margin-top:18px;font-size:13px;color:#777;'>Aviso autom&aacute;tico al recibir el formulario. El lead tambi&eacute;n queda guardado en Supabase (id " . (int)$inserted_id . ").</p>"

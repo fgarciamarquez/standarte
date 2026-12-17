@@ -292,10 +292,6 @@ if (true) {
                     <td style='padding: 8px; border-bottom: 1px solid #eee; font-weight: bold;'>Descripción:</td>
                     <td style='padding: 8px; border-bottom: 1px solid #eee;'>" . nl2br(htmlspecialchars($lead['descripcion'])) . "</td>
                 </tr>
-                <tr>
-                    <td style='padding: 8px; border-bottom: 1px solid #eee; font-weight: bold;'>Opciones:</td>
-                    <td style='padding: 8px; border-bottom: 1px solid #eee; font-size: 13px;'>" . $lead['opciones'] . "</td>
-                </tr>
             </table>
             <p style='margin-top: 20px; font-size: 13px; color: #777;'>* El lead ha sido marcado como '" . ($is_qualified ? 'Y_SUPERIOR' : 'N_INFERIOR') . "' en la base de datos.</p>
         </div>

@@ -1252,6 +1252,10 @@ DirectorySlash Off
   # ruta. Hay además un .htaccess propio en email_campaing/data/; esta regla es la red
   # de seguridad para lo que pueda aparecer más adelante en otras carpetas de /admin/.
   # Los PHP los siguen leyendo del sistema de ficheros, así que no se rompe nada.
+  # Excepción (17/12/2026): admin/data/fairs.json es el catálogo PÚBLICO de ferias (nombres,
+  # ciudades y fechas, lo mismo que publican las fichas) que genera el build; el buscador de
+  # feria del alta de proyectos (proyectos.php) lo pide por HTTP y recibía 403.
+  RewriteCond %{REQUEST_URI} !^/admin/data/fairs\.json$
   RewriteRule ^admin/.*\.(txt|json|log|ini|bak|sql)$ - [F,L]
 
   # --- Protección anti-hotlink de imágenes: evita que otros dominios embeban directamente
