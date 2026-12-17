@@ -262,27 +262,6 @@
   $: ahorroPct = savingsScale[Math.min(selectedFairs.length, MAX_EXTRA)];
   $: feriasExtraLabel = selectedFairs.map((s) => fairBySlug.get(s)?.name).filter(Boolean).join(', ');
 
-  // Estadística de hover sobre los botones de rango (1..4), independiente de la
-  // elección final: nº de pasadas (cada mouseenter suma 1) y tiempo sumatorio que
-  // el ratón permanece sobre cada botón (mouseenter → mouseleave).
-  let hoverCounts = { modular: 0, medida: 0, premium: 0, singular: 0 };
-  let hoverMs = { modular: 0, medida: 0, premium: 0, singular: 0 };
-  let hoverActive = null, hoverActiveStart = 0;
-  function trackHoverEnter(key) {
-    hoverCounts[key] += 1; hoverCounts = hoverCounts;
-    hoverActive = key; hoverActiveStart = Date.now();
-  }
-  function flushHover() {
-    if (hoverActive !== null) {
-      hoverMs[hoverActive] += Date.now() - hoverActiveStart;
-      hoverMs = hoverMs; hoverActive = null;
-    }
-  }
-  function trackHoverLeave(key) { if (hoverActive === key) flushHover(); }
-  const fmtSec = (ms) => (ms / 1000).toFixed(1).replace('.', ',');
-  $: hoverStats = budgetBands.map((b) => `${tierIndex[b.key]}=${hoverCounts[b.key]}`).join(', ');
-  $: hoverTimeStats = budgetBands.map((b) => `${tierIndex[b.key]}=${fmtSec(hoverMs[b.key])} seg`).join(', ');
-  $: hoverTotal = budgetBands.reduce((s, b) => s + hoverCounts[b.key], 0);
 
   // Validación por paso.
   $: metrosNum = parseInt(metros, 10);
@@ -301,7 +280,6 @@
     : (rango === 'unsure' ? wz.unsure : '');
   $: descripcionFinal = [
     rangoLabel ? `${labels.form.budget}: ${rangoLabel}` : null,
-    hoverTotal > 0 ? `Hover rangos (1-4) — pasadas: ${hoverStats} · tiempo: ${hoverTimeStats}` : null,
     descripcion
   ].filter(Boolean).join('\n\n');
   // Sinergia (paso 2) en su PROPIO campo: ferias extra elegidas + ahorro estimado.
@@ -322,7 +300,7 @@
   let mountedAt = 0;
   onMount(() => { mountedAt = Date.now(); });
 
-  function goNext() { flushHover(); if (stepValid && step < TOTAL) step += 1; }
+  function goNext() { if (stepValid && step < TOTAL) step += 1; }
   function goBack() { if (step > 1) step -= 1; }
   function goTo(n) { if (n >= 1 && n <= TOTAL) step = n; }
   function pickBand(key) { rango = key; }
@@ -422,8 +400,8 @@
           <input type="hidden" name="form_feria" value={fair} />
           <input type="hidden" name="form_metros" value={metrosNum > 0 ? metrosNum : ''} />
           <input type="hidden" name="form_presupuesto" value={rangoLabel} />
-          <input type="hidden" name="form_hovers" value={hoverStats} />
-          <input type="hidden" name="form_hover_times" value={hoverTimeStats} />
+          <!-- Slug de la feria reconocida en el catálogo: el aviso al equipo pinta sus fechas. -->
+          <input type="hidden" name="form_feria_slug" value={typedFair?.slug || ''} />
           <input type="hidden" name="form_descripcion" value={descripcionFinal} />
           <input type="hidden" name="form_sinergia" value={sinergiaValue} />
           <input type="hidden" name="form_privacidad" value={privacy ? '1' : ''} />
@@ -523,7 +501,7 @@
                     <p class="wiz-sub">{wz.bgHelp}</p>
                     <div class="band-grid">
                       {#each budgetBands as b (b.key)}
-                        <button type="button" class="band-card" class:selected={rango === b.key} aria-pressed={rango === b.key} on:click={() => pickBand(b.key)} on:mouseenter={() => trackHoverEnter(b.key)} on:mouseleave={() => trackHoverLeave(b.key)}>
+                        <button type="button" class="band-card" class:selected={rango === b.key} aria-pressed={rango === b.key} on:click={() => pickBand(b.key)}>
                           <span class="band-scale" aria-hidden="true">
                             {#each Array(4) as _, i}<span class="band-dot" class:on={i < tierIndex[b.key]}></span>{/each}
                           </span>

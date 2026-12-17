@@ -86,6 +86,7 @@ include("config.php");
 	$form_email        	   = post_value('form_email');
 	$form_feria          = post_value('form_feria');
 	$form_localizacion          = post_value('form_localizacion');
+	$form_feria_slug          = post_value('form_feria_slug');
 	$form_metros          = post_value('form_metros');
 	$form_suelo          = post_value('form_suelo');
 	$zona_recepcion          = post_value('zona_recepcion');
@@ -760,6 +761,36 @@ curl_close($ch);
 		$attach_row = "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Archivos:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . $txt . "</td></tr>";
 	}
 
+	// Fechas del evento elegido (17/12/2026, petición del usuario: sustituyen a la fila
+	// «Localización», que el formulario no envía y llegaba siempre vacía). Salen del
+	// catálogo que genera el build (data/fairs.json, la misma fuente que las fichas): por
+	// el slug que reconoce el formulario o, si no llega, por el nombre exacto. Si el
+	// nombre del catálogo no es lo que escribió el cliente, se dice cuál se ha tomado.
+	$fechas_html = '&mdash; <span style="color:#888;">(feria no reconocida en el cat&aacute;logo)</span>';
+	$fairs_catalog = array();
+	$fairs_file = __DIR__ . '/data/fairs.json';
+	if (is_readable($fairs_file)) {
+		$fairs_raw = json_decode((string)file_get_contents($fairs_file), true);
+		if (is_array($fairs_raw)) { $fairs_catalog = $fairs_raw; }
+	}
+	$fair_hit = null;
+	if (preg_match('/^[a-z0-9-]{3,80}$/', $form_feria_slug)) {
+		foreach ($fairs_catalog as $fc) { if (isset($fc['slug']) && $fc['slug'] === $form_feria_slug) { $fair_hit = $fc; break; } }
+	}
+	if ($fair_hit === null && $form_feria !== '') {
+		$typed = mb_strtolower(trim($form_feria), 'UTF-8');
+		foreach ($fairs_catalog as $fc) { if (isset($fc['name']) && mb_strtolower($fc['name'], 'UTF-8') === $typed) { $fair_hit = $fc; break; } }
+	}
+	if ($fair_hit !== null) {
+		$fechas_html = !empty($fair_hit['dates'])
+			? '<strong>' . htmlspecialchars($fair_hit['dates'], ENT_QUOTES, 'UTF-8') . '</strong>'
+			: '&mdash; <span style="color:#888;">(sin fechas publicadas de la pr&oacute;xima edici&oacute;n)</span>';
+		$hit_label = $fair_hit['name'] . (!empty($fair_hit['city']) ? ' (' . $fair_hit['city'] . ')' : '');
+		if (mb_strtolower(trim($form_feria), 'UTF-8') !== mb_strtolower($fair_hit['name'], 'UTF-8')) {
+			$fechas_html .= "<div style='color:#888;font-size:13px;'>Seg&uacute;n el cat&aacute;logo: " . htmlspecialchars($hit_label, ENT_QUOTES, 'UTF-8') . '</div>';
+		}
+	}
+
 	$admin_notify_subject = 'NUEVA SOLICITUD WEB - ' . $form_feria . ' - ' . $form_empresa;
 	$admin_notify_html = "<!DOCTYPE html><html><head><meta charset='utf-8'></head>"
 		. "<body style='font-family:Arial,sans-serif;font-size:15px;color:#333;line-height:1.6;max-width:600px;margin:0 auto;padding:20px;'>"
@@ -771,9 +802,8 @@ curl_close($ch);
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Email:</td><td style='padding:8px;border-bottom:1px solid #eee;'><a href='mailto:" . htmlspecialchars($form_email) . "'>" . htmlspecialchars($form_email) . "</a></td></tr>"
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Tel&eacute;fono:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . htmlspecialchars($form_tlf) . "</td></tr>"
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Feria:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . htmlspecialchars($form_feria) . "</td></tr>"
-		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Localizaci&oacute;n:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . htmlspecialchars($form_localizacion) . "</td></tr>"
+		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Fechas del evento:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . $fechas_html . "</td></tr>"
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Metros:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . htmlspecialchars($form_metros) . " m&sup2;</td></tr>"
-		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Presupuesto m&iacute;n. estimado:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . htmlspecialchars($form_presupuesto) . "</td></tr>"
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Descripci&oacute;n:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . nl2br(htmlspecialchars($form_descripcion)) . "</td></tr>"
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Otras ferias (sinergia):</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . ($form_sinergia !== '' ? htmlspecialchars($form_sinergia) : '&mdash;') . "</td></tr>"
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Opciones:</td><td style='padding:8px;border-bottom:1px solid #eee;font-size:13px;'>" . $form_opciones . "</td></tr>"
