@@ -3179,21 +3179,14 @@ export function projectUrl(id, lang) {
   return `/proyectos/${id}${lang && lang !== 'es' ? `?lang=${lang}` : ''}`;
 }
 
-// Botón CTA del menú ("Presupuesto en 24h"): dividido en la palabra principal y el
-// sufijo "en 24h", para poder ocultar el sufijo en pantallas medianas (evita que el
-// botón salte a dos líneas y deforme el menú). El sufijo se envuelve en .cta-24h.
+// Botón CTA del menú y del hero de ciudad: una sola palabra, «Presupuesto» (22/12/2026,
+// decisión del usuario; antes «Presupuesto en 24h», que el formulario ya no promete).
 const ctaMain = {
   es: 'Presupuesto', en: 'Quote', de: 'Angebot', pt: 'Orçamento', fr: 'Devis', it: 'Preventivo',
-  nl: 'Offerte', zh: '24小时内报价', hi: '24 घंटे में कोटेशन', ko: '24시간 내 견적', ja: '24時間で見積もり'
-};
-const cta24h = {
-  es: 'en 24h', en: 'in 24h', de: 'in 24h', pt: 'em 24h', fr: 'en 24h', it: 'in 24h',
-  nl: 'binnen 24u', zh: '', hi: '', ko: '', ja: ''
+  nl: 'Offerte', zh: '报价', hi: 'कोटेशन', ko: '견적', ja: 'お見積り'
 };
 export function ctaBudget(lang) {
-  const main = ctaMain[lang] || ctaMain.es;
-  const s = (lang in cta24h ? cta24h[lang] : cta24h.es);
-  return { main, h24: s ? ' ' + s : '' };
+  return ctaMain[lang] || ctaMain.es;
 }
 
 // Etiqueta corta "Precios" para el botón del sidebar (antes "Precios de stands").

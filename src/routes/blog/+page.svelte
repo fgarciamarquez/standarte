@@ -34,19 +34,6 @@
   // Obtenemos los textos traducidos
   $: currentCopy = data?.copy || copy[lang] || copy.es;
 
-  const ctaLabels = {
-    es: 'Presupuesto en 24h',
-    en: 'Quote in 24h',
-    de: 'Angebot in 24h',
-    pt: 'Orçamento em 24h',
-    zh: '24小时内报价',
-    hi: '24 घंटे में कोटेशन',
-    fr: 'Devis en 24h',
-    it: 'Preventivo in 24h',
-    ko: '24시간 내 견적',
-    ja: '24時間で見積もり',
-    nl: 'Offerte binnen 24u'
-  };
   // Etiqueta del item "Precios" en el menú (consistente con el resto de plantillas).
   const preciosNavLabel = {
     es: 'Precios', en: 'Prices', de: 'Preise', pt: 'Preços', fr: 'Tarifs', it: 'Prezzi',
@@ -363,7 +350,7 @@
           {/each}
         </div>
       </div>
-      <a href={pathFor(lang, 'contact')} class="nav-cta-btn">{ctaBudget(lang).main}<span class="cta-24h">{ctaBudget(lang).h24}</span></a>
+      <a href={pathFor(lang, 'contact')} class="nav-cta-btn">{ctaBudget(lang)}</a>
     </div>
   </nav>
 

@@ -53,10 +53,6 @@
   // Sufijo de moneda: "X €" salvo en idiomas que anteponen (ja usa "から" tras la cifra).
   $: priceStr = (n) => lang === 'ja' ? `${fmt(n)} €から` : `${t.from} ${fmt(n)} €`.trim();
 
-  const ctaLabels = {
-    es: 'Presupuesto en 24h', en: 'Quote in 24h', de: 'Angebot in 24 Std.', pt: 'Orçamento em 24h', fr: 'Devis en 24h',
-    it: 'Preventivo in 24h', nl: 'Offerte in 24u', zh: '24小时报价', hi: '24 घंटे में कोटेशन', ko: '24시간 내 견적', ja: '24時間で見積もり'
-  };
 
   // Datos estructurados: rango de precios (Product + AggregateOffer, derivado de los
   // propios tramos para mantenerse sincronizado) + FAQ (FAQPage). Se inyecta en <head>.
@@ -140,7 +136,7 @@
           {/each}
         </div>
       </div>
-      {#if !BRAND.leadGen}<a href={pathFor(lang, 'contact')} class="nav-cta-btn">{ctaBudget(lang).main}<span class="cta-24h">{ctaBudget(lang).h24}</span></a>{/if}
+      {#if !BRAND.leadGen}<a href={pathFor(lang, 'contact')} class="nav-cta-btn">{ctaBudget(lang)}</a>{/if}
     </div>
   </nav>
   <div class="hero-subpage">

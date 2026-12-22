@@ -2860,13 +2860,6 @@ footer {
   white-space: nowrap; /* el botón nunca salta a dos líneas */
 }
 
-/* En pantallas medianas (nav horizontal pero apretado) ocultamos el sufijo "en 24h"
-   del botón CTA para que no deforme el menú. En escritorio grande y en el menú
-   hamburguesa (<=768px, vertical) se muestra completo. */
-@media (min-width: 769px) and (max-width: 1180px) {
-  .nav-cta-btn .cta-24h { display: none; }
-}
-
 .nav-links .nav-cta-btn:hover,
 .nav-links .nav-cta-btn:focus {
   background: #fff !important;

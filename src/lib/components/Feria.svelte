@@ -121,7 +121,6 @@
     updateScrollState();
   });
 
-  const ctaLabels = { es: 'Presupuesto en 24h', en: 'Quote in 24h', de: 'Angebot in 24h', zh: '24小时内报价', hi: '24 घंटे में कोटेशन', pt: 'Orçamento em 24h', fr: 'Devis en 24h', it: 'Preventivo in 24h', ko: '24시간 내 견적', ja: '24時間で見積もり', nl: 'Offerte binnen 24u' };
   $: ({ lang, copy, canonical, fairSlug } = data);
 
   $: fair = fairsData.find(f => f.slug === fairSlug) || fairsData[0];
@@ -1085,7 +1084,7 @@
           href="#contact"
           class="nav-cta-btn"
           on:click={(e) => { e.preventDefault(); document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}
-        >{ctaBudget(lang).main}<span class="cta-24h">{ctaBudget(lang).h24}</span></a>
+        >{ctaBudget(lang)}</a>
       {/if}
     </div>
   </nav>

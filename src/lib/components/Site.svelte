@@ -64,19 +64,6 @@
     initialFair = `${fairName} (${cityName})`;
   }
 
-  const ctaLabels = {
-    es: 'Presupuesto en 24h',
-    en: 'Quote in 24h',
-    de: 'Angebot in 24h',
-    pt: 'Orçamento em 24h',
-    zh: '24小时内报价',
-    hi: '24 घंटे में कोटेशन',
-    fr: 'Devis en 24h',
-    it: 'Preventivo in 24h',
-    ko: '24시간 내 견적',
-    ja: '24時間で見積もり',
-    nl: 'Offerte binnen 24u'
-  };
 
   const teamMemberName = {
     es: 'Equipo de Victoria',
@@ -2261,7 +2248,7 @@
         </div>
       </div>
       {#if BRAND.leadGen}<a class="sq-login" href="/login">{sqLoginLabel(lang)}</a>{/if}
-      {#if !BRAND.leadGen}<a href={pathFor(lang, 'contact')} class="nav-cta-btn" on:click={(e) => handleNavClick(e, 'contact')}>{ctaBudget(lang).main}<span class="cta-24h">{ctaBudget(lang).h24}</span></a>{/if}
+      {#if !BRAND.leadGen}<a href={pathFor(lang, 'contact')} class="nav-cta-btn" on:click={(e) => handleNavClick(e, 'contact')}>{ctaBudget(lang)}</a>{/if}
     </div>
   </nav>
   
@@ -2300,7 +2287,7 @@
               <p class="bh-parent">{builderParentLink.lead} <a href={builderParentLink.url}>{builderParentLink.anchor}</a>.</p>
             {/if}
             <div class="bh-actions">
-              <a class="bh-cta" href="#contact" on:click={(e) => { e.preventDefault(); document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}>{ctaBudget(lang).main} <span class="bh-cta-24h">{ctaBudget(lang).h24}</span></a>
+              <a class="bh-cta" href="#contact" on:click={(e) => { e.preventDefault(); document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}>{ctaBudget(lang)}</a>
             </div>
           </div>
           {#if facts && facts.rows.length}
@@ -3080,7 +3067,6 @@
     transition: transform .25s cubic-bezier(0.16, 1, 0.3, 1), background .25s, box-shadow .25s;
   }
   .bh-cta:hover, .bh-cta:focus { background: #111; color: #fff; transform: translateY(-2px); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18); }
-  .bh-cta-24h { font-weight: 400; opacity: .85; }
   .bh-card {
     background: #fff; border-radius: 14px; padding: 22px 24px 14px;
     box-shadow: 0 10px 30px rgba(41, 47, 53, 0.08), 0 1px 0 rgba(0, 0, 0, 0.04);
