@@ -105,7 +105,7 @@ export const fairDates = {
   'stand-mapic-cannes': { start: '2026-11-03', end: '2026-11-04', cadence: 'annual', source: 'https://www.mapic.com/' },
   'stand-maroc-in-mode-mim-casablanca': { start: '2026-11-03', end: '2026-11-05', cadence: 'annual', source: 'https://mim.org.ma/' },
   'stand-sett-montpellier': { start: '2026-11-03', end: '2026-11-05', cadence: 'annual', source: 'https://www.salonsett.com/fr/infos-pratiques/dates-et-acces' },
-  'stand-smart-city-expo-world-congress-barcelona': { start: '2026-11-03', end: '2026-11-05', cadence: 'annual', source: 'https://www.smartcityexpo.com/the-event/' },
+  'stand-smart-city-expo-world-congress-barcelona': { start: '2027-11-02', end: '2027-11-04', cadence: 'annual', source: 'https://www.smartcityexpo.com/the-event/' },
   'stand-decor-hotel-oporto': { start: '2026-11-04', end: '2026-11-06', cadence: 'biennial', source: 'https://exposalao.pt/feira/decor_hotel' },
   'stand-expocarne-oporto': { start: '2026-11-04', end: '2026-11-06', cadence: 'biennial', source: 'https://exposalao.pt/feira/expocarne' },
   'stand-madrid-tech-show': { start: '2026-11-04', end: '2026-11-05', cadence: 'annual', source: 'https://www.ifema.es/stand-madrid-tech-show' },

@@ -322,7 +322,7 @@ export const fairFreshness = {
   // Barcelona (Plaza Prioritaria) — clúster de 17 ferias satélite refrescado 2026-07-18.
   'stand-mwc-barcelona': '2026-09-26',   // enlace a la ciudad con construcción en la rotación (26/09/2026)
   'stand-ise-barcelona': '2026-09-26',   // enlace a la ciudad con construcción en la rotación (26/09/2026)
-  'stand-smart-city-expo-world-congress-barcelona': '2026-09-26',   // enlace a la ciudad con construcción en la rotación (26/09/2026)
+  'stand-smart-city-expo-world-congress-barcelona': '2026-12-22',   // fechas de 2027 (2-4 nov, web oficial, 22/12/2026); antes: enlace a la ciudad (26/09/2026)
   'stand-iot-solutions-world-congress-barcelona': '2026-09-26',   // enlace a la ciudad con construcción en la rotación (26/09/2026)
   'stand-alimentaria-barcelona': '2026-09-26',   // enlace a la ciudad con construcción en la rotación (26/09/2026)
   'stand-hostelco-barcelona': '2026-09-26',   // enlace a la ciudad con construcción en la rotación (26/09/2026)
