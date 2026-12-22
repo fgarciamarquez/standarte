@@ -3179,7 +3179,7 @@ export function projectUrl(id, lang) {
   return `/proyectos/${id}${lang && lang !== 'es' ? `?lang=${lang}` : ''}`;
 }
 
-// Botón CTA del menú y del hero de ciudad: una sola palabra, «Presupuesto» (22/12/2026,
+// Botón CTA del menú y del hero de las paralelas de constructor: una sola palabra, «Presupuesto» (22/12/2026,
 // decisión del usuario; antes «Presupuesto en 24h», que el formulario ya no promete).
 const ctaMain = {
   es: 'Presupuesto', en: 'Quote', de: 'Angebot', pt: 'Orçamento', fr: 'Devis', it: 'Preventivo',
