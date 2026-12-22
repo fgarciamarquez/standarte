@@ -91,6 +91,23 @@ include("config.php");
 	$form_presupuesto          = post_value('form_presupuesto');
 	$form_descripcion          = post_value('form_descripcion');
 	$form_sinergia          = post_value('form_sinergia');
+	// Fecha límite que pone el cliente para recibir el presupuesto (22/12/2026, opcional).
+	// Solo se acepta AAAA-MM-DD y real; cualquier otra cosa cuenta como no indicada.
+	$form_fecha_limite   = trim(post_value('form_fecha_limite'));
+	if (!preg_match('/^(20\d{2})-(\d{2})-(\d{2})$/D', $form_fecha_limite, $fl) || !checkdate((int)$fl[2], (int)$fl[3], (int)$fl[1])) {
+		$form_fecha_limite = '';
+	}
+	$fecha_limite_txt = '';   // «viernes 15 de enero de 2027»
+	$fecha_limite_dias = '';  // «dentro de 24 días», en fecha de Madrid
+	if ($form_fecha_limite !== '') {
+		$fl_tz  = new DateTimeZone('Europe/Madrid');
+		$fl_d   = new DateTime($form_fecha_limite . ' 00:00:00', $fl_tz);
+		$fl_dow = array('domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado');
+		$fl_mes = array(1 => 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre');
+		$fecha_limite_txt = $fl_dow[(int)$fl_d->format('w')] . ' ' . (int)$fl_d->format('j') . ' de ' . $fl_mes[(int)$fl_d->format('n')] . ' de ' . $fl_d->format('Y');
+		$fl_n = (int)(new DateTime('today', $fl_tz))->diff($fl_d)->format('%r%a');
+		$fecha_limite_dias = $fl_n < 0 ? 'ya pasada' : ($fl_n === 0 ? 'hoy' : ($fl_n === 1 ? 'mañana' : 'dentro de ' . $fl_n . ' días'));
+	}
 	$form_lang          = post_value('form_lang', 'es');
 	$allowed_form_langs = array('es', 'en', 'de', 'zh', 'hi', 'pt');
 	if (!in_array($form_lang, $allowed_form_langs)) {
@@ -417,6 +434,10 @@ if (!filter_var($form_email, FILTER_VALIDATE_EMAIL)) {
 	$descripcion_store = $form_sinergia !== ''
 		? $form_descripcion . "\n\nFerias de interés (sinergia): " . $form_sinergia
 		: $form_descripcion;
+	// La fecha límite, igual: línea propia dentro de la descripción guardada.
+	if ($fecha_limite_txt !== '') {
+		$descripcion_store .= "\n\nFecha límite para recibir el presupuesto: " . $fecha_limite_txt;
+	}
 
 $data_insert = json_encode(array(
 	'nombre' => $form_nombre,
@@ -780,6 +801,7 @@ curl_close($ch);
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Tel&eacute;fono:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . htmlspecialchars($form_tlf) . "</td></tr>"
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Feria:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . htmlspecialchars($form_feria) . "</td></tr>"
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Fechas del evento:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . $fechas_html . "</td></tr>"
+		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Fecha l&iacute;mite para el presupuesto:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . ($fecha_limite_txt !== '' ? "<strong style='color:#b3261e;'>" . htmlspecialchars($fecha_limite_txt, ENT_QUOTES, 'UTF-8') . '</strong> (' . htmlspecialchars($fecha_limite_dias, ENT_QUOTES, 'UTF-8') . ')' : "&mdash; <span style='color:#888;'>(no indicada)</span>") . "</td></tr>"
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Metros:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . htmlspecialchars($form_metros) . " m&sup2;</td></tr>"
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Descripci&oacute;n:</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . nl2br(htmlspecialchars($form_descripcion)) . "</td></tr>"
 		. "<tr><td style='padding:8px;border-bottom:1px solid #eee;font-weight:bold;'>Otras ferias (sinergia):</td><td style='padding:8px;border-bottom:1px solid #eee;'>" . ($form_sinergia !== '' ? htmlspecialchars($form_sinergia) : '&mdash;') . "</td></tr>"

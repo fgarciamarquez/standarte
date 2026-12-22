@@ -152,6 +152,26 @@
   let email = '';
   let privacy = false;
 
+  // ── Fecha límite para recibir el presupuesto (paso 5, opcional) ─────────────
+  // 22/12/2026, petición del usuario. La nota avisa de que a veces el equipo necesita
+  // algo más de tiempo por su agenda. La fecha viaja en form_fecha_limite (AAAA-MM-DD).
+  let fechaLimite = '';
+  let hoyISO = '';   // se calcula en el navegador: la página está prerenderizada
+  const deadlineCopy = {
+    es: { label: 'Fecha límite para recibir el presupuesto', opt: 'opcional', note: 'A veces nuestro equipo necesita un poco más de tiempo para responder, según su agenda de trabajo. Si tienes una fecha límite, indícanosla y la tendremos en cuenta.' },
+    en: { label: 'Deadline to receive the quote', opt: 'optional', note: 'Our team sometimes needs a little more time to reply, depending on its work schedule. If you have a deadline, let us know and we will take it into account.' },
+    de: { label: 'Angebot benötigt bis', opt: 'optional', note: 'Je nach Auslastung braucht unser Team manchmal etwas mehr Zeit für die Antwort. Wenn Sie eine Frist haben, nennen Sie sie uns, und wir berücksichtigen sie.' },
+    pt: { label: 'Data-limite para receber o orçamento', opt: 'opcional', note: 'Por vezes, a nossa equipa precisa de um pouco mais de tempo para responder, consoante a sua agenda de trabalho. Se tem uma data-limite, indique-a e tê-la-emos em conta.' },
+    fr: { label: 'Date limite pour recevoir le devis', opt: 'facultatif', note: 'Notre équipe a parfois besoin d’un peu plus de temps pour répondre, selon son planning. Si vous avez une date limite, indiquez-la et nous en tiendrons compte.' },
+    it: { label: 'Data limite per ricevere il preventivo', opt: 'facoltativo', note: 'A volte il nostro team ha bisogno di un po’ più di tempo per rispondere, in base all’agenda di lavoro. Se hai una data limite, indicala e ne terremo conto.' },
+    nl: { label: 'Uiterste datum om de offerte te ontvangen', opt: 'optioneel', note: 'Soms heeft ons team iets meer tijd nodig om te antwoorden, afhankelijk van de werkplanning. Hebt u een uiterste datum? Laat het ons weten, dan houden we er rekening mee.' },
+    zh: { label: '希望收到报价的截止日期', opt: '选填', note: '视工作安排而定，我们的团队有时需要稍多一点时间回复。如果您有截止日期，请告诉我们，我们会予以考虑。' },
+    hi: { label: 'कोटेशन प्राप्त करने की अंतिम तिथि', opt: 'वैकल्पिक', note: 'कार्य-सूची के अनुसार, कभी-कभी हमारी टीम को उत्तर देने में थोड़ा अधिक समय लगता है। यदि आपकी कोई अंतिम तिथि है, तो हमें बताएं, हम उसका ध्यान रखेंगे।' },
+    ko: { label: '견적 수령 희망 기한', opt: '선택 사항', note: '업무 일정에 따라 저희 팀의 답변에 시간이 조금 더 걸릴 수 있습니다. 기한이 있으시면 알려 주세요. 일정에 반영하겠습니다.' },
+    ja: { label: 'お見積りの希望期限', opt: '任意', note: '業務の状況により、ご返信までに少しお時間をいただくことがあります。ご希望の期限がありましたらお知らせください。考慮いたします。' }
+  };
+  $: dl = deadlineCopy[lang] || deadlineCopy.en;
+
   // Si un CTA externo fija la feria (Site hace bind:initialFair), la reflejamos.
   let lastInitial = initialFair;
   $: if (initialFair !== lastInitial) { lastInitial = initialFair; if (initialFair) fair = initialFair; }
@@ -298,7 +318,11 @@
   let statusMessage = '';
   let sending = false;
   let mountedAt = 0;
-  onMount(() => { mountedAt = Date.now(); });
+  onMount(() => {
+    mountedAt = Date.now();
+    const d = new Date();
+    hoyISO = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  });
 
   function goNext() { if (stepValid && step < TOTAL) step += 1; }
   function goBack() { if (step > 1) step -= 1; }
@@ -404,6 +428,7 @@
           <input type="hidden" name="form_feria_slug" value={typedFair?.slug || ''} />
           <input type="hidden" name="form_descripcion" value={descripcionFinal} />
           <input type="hidden" name="form_sinergia" value={sinergiaValue} />
+          <input type="hidden" name="form_fecha_limite" value={fechaLimite || ''} />
           <input type="hidden" name="form_privacidad" value={privacy ? '1' : ''} />
 
           {#if status === 'success'}
@@ -581,6 +606,11 @@
                     <div class="wiz-field">
                       <label for="wz_email" class="form-label">{labels.form.email}</label>
                       <input id="wz_email" class="form-control" type="email" bind:value={email} autocomplete="email" />
+                    </div>
+                    <div class="wiz-field">
+                      <label for="wz_fecha_limite" class="form-label">{dl.label} <span class="label-opt">({dl.opt})</span></label>
+                      <input id="wz_fecha_limite" class="form-control form-date" type="date" min={hoyISO || undefined} max="2099-12-31" bind:value={fechaLimite} aria-describedby="wz_fecha_nota" />
+                      <p id="wz_fecha_nota" class="field-note">{dl.note}</p>
                     </div>
                     <div class="privacy-container">
                       <div class="privacy-check">
@@ -820,6 +850,12 @@
   .contact-light .syn-grid::-webkit-scrollbar-thumb { background: rgba(0, 0, 0, 0.22); }
 
   /* Privacidad */
+  .label-opt { font-weight: 400; text-transform: none; letter-spacing: 0; opacity: 0.8; }
+  .form-date { min-width: 0; color-scheme: dark; }
+  .field-note { margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: rgba(255, 255, 255, 0.65); }
+  .contact-light .form-date { color-scheme: light; }
+  .contact-light .field-note { color: #555; }
+
   .privacy-container { margin-top: 6px; }
   .privacy-check { display: flex; align-items: flex-start; gap: 10px; color: rgba(255, 255, 255, 0.85); font-size: 15px; line-height: 1.4; }
   .privacy-check input[type="checkbox"] { margin-top: 3px; accent-color: #ffc800; cursor: pointer; width: 16px; height: 16px; flex-shrink: 0; }
