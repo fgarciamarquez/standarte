@@ -1,7 +1,7 @@
 ---
 tipo: ciudad
 en_mapa: true
-n_ferias: 40
+n_ferias: 41
 lat: 40.42
 lon: -3.7
 ---
@@ -18,6 +18,7 @@ Ciudad dibujada en el mapa de Pat.
 - [[Expofranquicia Madrid]]
 - [[Expomedes]]
 - [[ExpoÓptica]]
+- [[FEINDEF]]
 - [[FIAA Madrid]]
 - [[Farmaforum]]
 - [[Fitur Madrid]]
