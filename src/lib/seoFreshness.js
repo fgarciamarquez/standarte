@@ -179,7 +179,7 @@ export const seoFreshness = {
   // 2026-08-28: el buscador acepta también actividades y sirve sus hubs.
   home: '2026-09-18',   // portada sin galería ni equipo (18/09/2026)
   galeria: '2026-10-17',   // 3 renders y el vídeo del stand de andamios (17/10/2026); vídeo propio en lugar de dos embebidos de Drive (14/10/2026); página propia con los vídeos 3D (23/09/2026)
-  badajoz: '2026-09-26',   // H1/título con diseño, construcción, montaje y «para ferias» (26/09/2026)
+  badajoz: '2026-12-23',   // FIO y VINAC en «Próximas ferias» con fecha (23/12/2026); antes: H1/título con diseño, construcción, montaje y «para ferias» (26/09/2026)
   montaje_badajoz: '2026-09-26',   // H1/título con diseño, construcción, montaje y «para ferias» (26/09/2026)
   zaragoza: '2026-11-10',   // apartado técnico de la Feria de Zaragoza, imitando a Don Benito, e introducción (10/11/2026)
   lisboa: '2026-10-22',   // la sigla OMD en el párrafo de ferias (22/10/2026)
@@ -748,7 +748,8 @@ export const fairFreshness = {
   'stand-unire-irun': '2026-09-26',   // enlace a la ciudad con construcción en la rotación (26/09/2026)
   'stand-veteco-madrid': '2026-09-26',   // enlace a la ciudad con construcción en la rotación (26/09/2026)
   'stand-vidrotec-batalha': '2026-09-26',   // enlace a la ciudad con construcción en la rotación (26/09/2026)
-  'stand-vinac-almendralejo': '2026-09-26',   // enlace a la ciudad con construcción en la rotación (26/09/2026)
+  'stand-fio-monfrague': '2026-12-23',   // fechas de 2027 (26-28 feb), ciudad Cáceres y sector turismo (23/12/2026)
+  'stand-vinac-almendralejo': '2026-12-23',   // fechas de 2027 (17-19 mar, 23/12/2026); antes: enlace a la ciudad con construcción en la rotación (26/09/2026)
   'stand-vinhos-de-portugal-lisboa': '2026-09-26',   // enlace a la ciudad con construcción en la rotación (26/09/2026)
   'stand-vinipax-beja': '2026-09-26',   // enlace a la ciudad con construcción en la rotación (26/09/2026)
   'stand-web-summit-lisboa': '2026-09-26',   // enlace a la ciudad con construcción en la rotación (26/09/2026)

@@ -1388,7 +1388,7 @@
     'Madrid': 'madrid', 'Barcelona': 'barcelona', 'Bilbao': 'bilbao', 'Lisboa': 'lisboa', 'Oporto': 'oporto', 'Valencia': 'valencia', 'Mallorca': 'mallorca', 'Vigo': 'vigo', 'Santiago de Compostela': 'santiago', 'A Coruña': 'coruna', 'Valladolid': 'valladolid', 'Salamanca': 'salamanca', 'Batalha': 'batalha',
     'Málaga': 'malaga', 'Badajoz': 'badajoz', 'Sevilla': 'sevilla', 'Ciudad Real': 'ciudad_real', 'Zaragoza': 'zaragoza',
     'Don Benito': 'montaje_don_benito', 'Zafra': 'montaje_zafra',
-    'Almendralejo': 'badajoz', 'Plasencia': 'badajoz', 'Mérida': 'badajoz', 'Portugal Sur': 'portugal_sur',
+    'Almendralejo': 'badajoz', 'Plasencia': 'badajoz', 'Cáceres': 'badajoz', 'Mérida': 'badajoz', 'Portugal Sur': 'portugal_sur',
     'Aguadulce': 'almeria', 'El Ejido': 'almeria', 'Almería': 'almeria', 'Jaén': 'jaen',
     'Huelva': 'huelva', 'Aracena': 'huelva', 'Punta Umbría': 'huelva',
     'Vilagarcía de Arousa': 'santiago', 'Sobral de Monte Agraço': 'lisboa', 'Murcia': 'murcia', 'Torre Pacheco': 'murcia',

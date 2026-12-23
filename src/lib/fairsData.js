@@ -521,7 +521,7 @@ export const fairsData = [
     "name": "FIO Monfragüe",
     "country": "es",
     "slug": "stand-fio-monfrague",
-    "city": "Europa",
+    "city": "Cáceres",
     "sector": "Agroalimentario y Naturaleza"
   },
   {

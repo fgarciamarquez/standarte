@@ -147,7 +147,7 @@ export const fairActivities = {
   "stands-agroexpo-feval-don-benito": ["agricultura-maquinaria"],
   "stand-feria-de-fp-badajoz": ["multisectorial"],
   "stand-feria-de-los-mayores-de-extremadura-badajoz": ["multisectorial"],
-  "stand-fio-monfrague": ["alimentacion"],
+  "stand-fio-monfrague": ["turismo", "ecologico"],
   "stand-feria-de-belleza-moda-y-cosmetica-badajoz": ["belleza-peluqueria","estetica","moda-textil"],
   "stand-vinac-almendralejo": ["vino","equipamiento-vino"],
   "stand-artexania-plasencia": ["cultura-arte"],

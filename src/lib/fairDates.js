@@ -34,6 +34,8 @@ export const fairDates = {
   // Agroexpo tiene dos fichas (la propia y la de FEVAL): actualizar siempre las dos.
   'stands-agroexpo': { start: '2027-01-27', end: '2027-01-30', cadence: 'annual', source: 'https://www.feval.com/' },
   'stands-agroexpo-feval-don-benito': { start: '2027-01-27', end: '2027-01-30', cadence: 'annual', source: 'https://www.feval.com/' },
+  'stand-fio-monfrague': { start: '2027-02-26', end: '2027-02-28', cadence: 'annual', source: 'https://fioextremadura.es/' },
+  'stand-vinac-almendralejo': { start: '2027-03-17', end: '2027-03-19', cadence: 'annual', source: 'https://vinac.es/' },
   'stands-anecorm-valencia': { start: '2026-10-14', end: '2026-10-16', cadence: 'annual', source: 'https://anecorm.org/congreso2026/' },
   'stand-fidma-gijon': { start: '2026-08-01', end: '2026-08-16', cadence: 'annual', source: 'https://recintoferialasturias.camaragijon.es/es/cargarAplicacionAgenda.do' },
   'stand-mercat-de-la-vall-andorra': { start: '2026-08-01', end: '2026-08-02', cadence: 'annual', source: 'https://www.agenda.ad/activitat/andorra-la-vella/fires-i-mercats/mercat-de-la-vall-21714' },
