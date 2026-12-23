@@ -43,6 +43,8 @@ export const fairAliases = {
   // Alta 30/11/2026. «SOCE» está en el nombre; lo que el sector teclea además, no.
   'stands-congreso-soce-valencia': ['SOCE 2027', 'SOCE Digital', 'odontología digital', 'Roig Arena'],
   // Alta 11/12/2026. La sigla y los nombres de su congreso y su organizador, que no están en el nombre.
+  // Alta 23/12/2026. El nombre desarrollado y cómo se busca: en el catálogo solo está la sigla.
+  'stands-feindef-madrid': ['FEINDEF 2027', 'FEINDEF 27', 'Feria Internacional de Defensa y Seguridad', 'feria de defensa', 'defence exhibition Madrid'],
   'stands-padel-world-summit-barcelona': ['PWS', 'Global Padel Conference', 'International Padel Cluster'],
   'stands-gastronomic-forum-barcelona': ['Fòrum Gastronòmic', 'Forum Gastronomic', 'Fórum Gastronómico', 'Foro Gastronómico Barcelona'],
   'stands-advanced-factories-barcelona': ['Advanced Machine Tools', 'AMT Barcelona', 'Industry 4.0 Congress', 'máquina-herramienta'],

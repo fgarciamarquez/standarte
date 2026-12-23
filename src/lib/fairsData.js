@@ -2485,6 +2485,13 @@ export const fairsData = [
     "sector": "Aeronáutica y Transporte"
   },
   {
+    "name": "FEINDEF",
+    "country": "es",
+    "slug": "stands-feindef-madrid",
+    "city": "Madrid",
+    "sector": "Aeronáutica y Transporte"
+  },
+  {
     "name": "Rail Live",
     "country": "es",
     "slug": "stands-rail-live-madrid",

@@ -60,6 +60,7 @@ export const fairDates = {
   'stands-padel-world-summit-barcelona': { start: '2027-05-04', end: '2027-05-06', cadence: 'annual', source: 'https://www.firabarcelona.com/en/press-release/padel-world-summit/padel-world-summit-confirms-its-status-as-the-leading-global-platform-for-the-padel-business/' },
   'stands-gastronomic-forum-barcelona': { start: '2027-10-25', end: '2027-10-27', cadence: 'annual', source: 'https://www.firabarcelona.com/en/press-release/gastronomic-forum-barcelona/gastronomic-forum-barcelona-closes-an-edition-celebrating-talent-and-tradition/' },
   'stands-advanced-factories-barcelona': { start: '2027-03-31', end: '2027-04-02', cadence: 'annual', source: 'https://www.advancedfactories.com/' },
+  'stands-feindef-madrid': { start: '2027-05-18', end: '2027-05-20', cadence: 'biennial', source: 'https://www.ifema.es/feindef' },
   'stands-rail-live-madrid': { start: '2027-11-24', end: '2027-11-26', cadence: 'biennial', source: 'https://www.ifema.es/rail-live' },
   'stand-morocco-food-expo-casablanca': { start: '2026-09-22', end: '2026-09-24', cadence: 'annual', source: 'https://www.moroccofoodexpo.com/' },
   'stand-sepem-industries-toulouse': { start: '2026-09-22', end: '2026-09-24', cadence: 'biennial', source: 'https://toulouse.sepem-industries.com/' },
