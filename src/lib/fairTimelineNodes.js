@@ -6,7 +6,7 @@
 // $lib/server/fairSeoData.js, que no puede llegar al cliente).
 import { fairsData } from '$lib/fairsData.js';
 import { activitiesForFair } from '$lib/fairTags.js';
-import { fairDates, fairDatesFor, formatFairDatesShort } from '$lib/fairDates.js';
+import { fairDates, fairDatesFor, formatFairDatesShort, sameEventAs } from '$lib/fairDates.js';
 import { anchorWeight } from '$lib/fairAnchors.js';
 
 // 14 hitos: con 7, el ranking por relevancia (afinidad + ancla de sector) llenaba la
@@ -35,6 +35,7 @@ export function timelineNodes({ slug, lang = 'es', name = '', tags = null }) {
   for (const f of fairsData) {
     if (f.slug === slug) continue;
     if (!fairDates[f.slug]) continue;
+    if (sameEventAs[f.slug] || sameEventAs[slug] === f.slug) continue; // misma cita con otra ficha
     const shared = activitiesForFair(f.slug).filter((t) => tagSet.has(t)).length;
     if (!shared) continue;
     const short = formatFairDatesShort(f.slug, lang);

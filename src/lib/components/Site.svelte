@@ -13,7 +13,7 @@
   import { pricingTiers } from '$lib/pricingTiers.js';
   import { freshnessFor } from '$lib/seoFreshness.js';
   import { activitiesForFair, colorForTag, labelForTag } from '$lib/fairTags.js';
-  import { fairDatesFor, formatFairDatesShort } from '$lib/fairDates.js';
+  import { fairDatesFor, formatFairDatesShort, sameEventAs } from '$lib/fairDates.js';
   import { synergyOfferCatalog, cityFairsItemList } from '$lib/meshSeo.js';
   import { projectIndex as projects } from '$lib/projectIndex.js';
   import { galleryVideos } from '$lib/videosData.js';
@@ -1260,6 +1260,7 @@
   // cronológico. La frescura real es lo que una página clonada no puede imitar;
   // si ninguna feria de la región tiene fecha futura, el módulo no se muestra.
   $: upcomingRegionFairs = regionFairs
+    .filter((f) => !sameEventAs[f.slug])
     .map((f) => {
       const date = formatFairDatesShort(f.slug, lang);
       if (!date) return null;

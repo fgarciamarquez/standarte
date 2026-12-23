@@ -24,9 +24,16 @@
 //   start/end : fecha ISO YYYY-MM-DD (misma fecha en ambas si dura un día)
 //   cadence   : 'annual' | 'biennial' | 'triennial' | 'unknown'
 //   source    : URL donde se verificó (para poder auditar y refrescar el dato)
+// Ferias con DOS fichas: la secundaria no sale en los listados por fecha (página de la
+// ciudad y calendario), donde la misma cita aparecería repetida (23/12/2026).
+export const sameEventAs = { 'stands-agroexpo-feval-don-benito': 'stands-agroexpo' };
+
 export const fairDates = {
   // Congreso anual de la SOCE (odontología digital); la sede cambia en cada edición (Zaragoza 2023, Málaga 2024).
   'stands-congreso-soce-valencia': { start: '2027-01-29', end: '2027-01-30', cadence: 'annual', source: 'https://www.congresosoce.com/bienvenida' },
+  // Agroexpo tiene dos fichas (la propia y la de FEVAL): actualizar siempre las dos.
+  'stands-agroexpo': { start: '2027-01-27', end: '2027-01-30', cadence: 'annual', source: 'https://www.feval.com/' },
+  'stands-agroexpo-feval-don-benito': { start: '2027-01-27', end: '2027-01-30', cadence: 'annual', source: 'https://www.feval.com/' },
   'stands-anecorm-valencia': { start: '2026-10-14', end: '2026-10-16', cadence: 'annual', source: 'https://anecorm.org/congreso2026/' },
   'stand-fidma-gijon': { start: '2026-08-01', end: '2026-08-16', cadence: 'annual', source: 'https://recintoferialasturias.camaragijon.es/es/cargarAplicacionAgenda.do' },
   'stand-mercat-de-la-vall-andorra': { start: '2026-08-01', end: '2026-08-02', cadence: 'annual', source: 'https://www.agenda.ad/activitat/andorra-la-vella/fires-i-mercats/mercat-de-la-vall-21714' },
