@@ -2,7 +2,7 @@
 tipo: actividad
 clave: turismo
 sector: "Turismo y Hostelería"
-n_ferias: 31
+n_ferias: 32
 ---
 # Turismo
 
@@ -18,6 +18,7 @@ Actividad del sector [[Turismo y Hostelería]].
 - [[Expovacaciones Bilbao]]
 - [[FETUREX Feria de Turismo de Extremadura]]
 - [[FINE Valladolid]]
+- [[FIO Monfragüe]]
 - [[Fairway Santiago de Compostela]]
 - [[Feria Internacional de Turismo Reyno de Navarra]]
 - [[Feria de los Pueblos]]

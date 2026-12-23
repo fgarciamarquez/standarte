@@ -2,17 +2,18 @@
 tipo: feria
 slug: stand-fio-monfrague
 pais: es
-ciudad: "Europa"
-en_mapa: false
+ciudad: "Cáceres"
+en_mapa: true
 con_texto: true
 ---
 # FIO Monfragüe
 
-- Ciudad: [[Europa]]
-- Sector(es): [[Agroalimentario y Naturaleza]]
+- Ciudad: [[Cáceres]]
+- Sector(es): [[Agroalimentario y Naturaleza]], [[Turismo y Hostelería]]
 
 ## Actividades
-- [[Alimentación]]
+- [[Ecológico y sostenible]]
+- [[Turismo]]
 
 ## Descripción
 FIO, la Feria Internacional de Turismo Ornitológico, se celebra en el Parque Nacional de Monfragüe (Cáceres) y es el gran referente europeo de la observación de aves. Reúne destinos de naturaleza, ecoturismo y fabricantes de óptica en un entorno natural privilegiado.

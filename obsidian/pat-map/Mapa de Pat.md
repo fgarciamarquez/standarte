@@ -10,7 +10,7 @@ Estructura: **Sector → Actividad → Feria → Ciudad**.
 - Sectores: 12
 - Actividades: 46
 - Ferias: 496
-- Ciudades: 118
+- Ciudades: 119
 
 ## Carpetas
 - Sectores/

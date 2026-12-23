@@ -2,7 +2,7 @@
 tipo: actividad
 clave: alimentacion
 sector: "Agroalimentario y Naturaleza"
-n_ferias: 54
+n_ferias: 53
 ---
 # Alimentación
 
@@ -21,7 +21,6 @@ Actividad del sector [[Agroalimentario y Naturaleza]].
 - [[Expoliva]]
 - [[F4F – Expo FoodTech]]
 - [[FERMA Barbastro]]
-- [[FIO Monfragüe]]
 - [[FROMAGO Cheese Experience]]
 - [[Feira Nacional de Agricultura]]
 - [[Feria Agroalimentaria de Vegadeo]]
