@@ -1326,7 +1326,7 @@
   }
 
   $: baseDescription = seoContent
-    ? (seoContent.supermodelo?.metaDescription || metaDescriptionFrom(seoContent.introText))
+    ? (seoContent.supermodelo?.metaDescription || seoContent.metaDescription || metaDescriptionFrom(seoContent.introText))
     : (section in cityData
       ? `${cityTitle(section)}. ${BRAND.leadGen ? sqCitiesIntro(lang) : copy.citiesIntro}`
       : copy.seoDescription);

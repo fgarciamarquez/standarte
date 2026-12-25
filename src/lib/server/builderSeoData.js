@@ -323,6 +323,7 @@ export const builderSeoData = {
       breadcrumb: 'Constructor de stands en Bilbao',
       title: 'Constructor de stands en Bilbao | Taller propio | Standarte',
       h1: 'Constructor de stands en Bilbao',
+      metaDescription: 'Constructor de stands en Bilbao con taller propio. Fabricamos y montamos tu stand en el BEC: prototipo 3D en 72 h, permisos y precios desde 4.900 €.',
       introText: 'Construimos stands a medida para el Bilbao Exhibition Centre (BEC) desde nuestro taller: estructuras preparadas para máquina-herramienta y producto pesado, dobles alturas que aprovechan los 12-15 m libres del recinto y acabados de carpintería premium.',
       body: `
         <h2>Constructor de stands en Bilbao: construir para el BEC y su industria</h2>
@@ -345,6 +346,16 @@ export const builderSeoData = {
         <p>Para quien repite en el calendario del BEC —BIEMH es bienal y alterna con Subcontratación—, una estructura que se guarda, se reconfigura y vuelve con la gráfica actualizada.</p>
         <p><strong>¿Tienes una feria próxima en el BEC?</strong> Cuanto antes conozcamos el espacio contratado y el equipo que vas a exponer, mejor encajan cargas, instalaciones y plazos.</p>
         <p><a class="oro-cta-espacio" href="#contact">Pide presupuesto de construcción para tu stand en Bilbao</a></p>
+        <h2>Constructor de stands en Bilbao: por qué en el BEC manda el taller</h2>
+        <p>La normativa del BEC prohíbe las obras dentro de los pabellones: allí no se cortan tableros, no se suelda y no se pinta a pistola. Lo que no viene hecho ya no se puede hacer. Por eso un <strong>constructor de stand en Bilbao</strong> necesita taller, y por eso el nuestro entrega el stand cortado, acabado y probado. Estas son otras reglas del recinto que tenemos en cuenta al fabricar:</p>
+        <ul>
+          <li><strong>La parte de atrás también se ve.</strong> Las fachadas traseras deben tener un acabado de calidad parecida a la del interior.</li>
+          <li><strong>Paredes que se sostienen solas.</strong> Está prohibido usar las del expositor contiguo.</li>
+          <li><strong>Techos permeables y decorados.</strong> No pueden cerrarse por completo, y se cuida su cara superior porque se ve desde arriba.</li>
+          <li><strong>Pavimento intacto.</strong> Sin tacos, clavos ni pintura en suelos y columnas; la moqueta va con cinta que no deje restos.</li>
+          <li><strong>Peso bien repartido.</strong> Las tapas de las canaletas no admiten cargas puntuales, un dato decisivo al colocar una máquina.</li>
+          <li><strong>Electricidad segura.</strong> Cuadro propio cerrado con llave, protección diferencial y estructuras metálicas con toma de tierra.</li>
+        </ul>
         <h2>Constructor de stands en Bilbao: por qué construir con Standarte</h2>
         <ul>
           <li><strong>Construimos, no intermediamos.</strong> El stand se fabrica en nuestro taller, con nuestro equipo: el presupuesto no lleva la comisión de un tercero.</li>
@@ -359,6 +370,34 @@ export const builderSeoData = {
           <li><strong>Fabricación y premontaje en taller.</strong> Carpintería, estructura, gráfica e instalaciones probadas antes de cargar.</li>
           <li><strong>Montaje, feria y desmontaje.</strong> Nuestro equipo monta, está localizable durante la feria y retira el stand al cierre.</li>
         </ol>
+        <h2>Constructor de stands en Bilbao: calendario de obra para el BEC</h2>
+        <p>Un stand se planifica hacia atrás desde el día de la inauguración. Con un diseño a medida, los pasos quedan así:</p>
+        <ol>
+          <li><strong>Entre 8 y 6 semanas antes.</strong> Nos pasas el plano de tu parcela y en 72&nbsp;h tienes el prototipo 3D para decidir.</li>
+          <li><strong>Un mes antes del montaje.</strong> Es la fecha límite para que el BEC reciba el proyecto, visado si hay dos plantas, y las peticiones de luz, agua, aire y colgados.</li>
+          <li><strong>Semanas de taller.</strong> Se fabrica, se arma completo y se corrige lo que haga falta.</li>
+          <li><strong>Primer día en el pabellón.</strong> Se elevan los elementos colgados y empieza el ensamblaje. Si la obra lo pide, el recinto puede ampliar el horario hasta las 22:00 o las 24:00 con autorización y pago.</li>
+          <li><strong>Víspera de la feria.</strong> Producto colocado, embalajes fuera y stand entregado.</li>
+          <li><strong>Cierre.</strong> Desmontamos y nos llevamos todo: el BEC factura a quien deja materiales o escombros.</li>
+        </ol>
+        <h2>Constructor de stands en Bilbao: cuánto cuesta construir un stand</h2>
+        <p>Estas son nuestras cifras de partida, sin IVA. El precio final depende de los metros, los materiales y las instalaciones que necesite tu producto.</p>
+        <ul>
+          <li><strong>Stand modular, desde 4.900&nbsp;€.</strong> Sistema reutilizable de montaje rápido, pensado para repetir.</li>
+          <li><strong>Stand a medida, desde 9.900&nbsp;€.</strong> Diseño propio en carpintería, sin partir de un catálogo.</li>
+          <li><strong>Stand premium, desde 24.000&nbsp;€.</strong> Gran formato, doble altura, materiales nobles e iluminación de autor.</li>
+          <li><strong>Proyectos singulares, desde 60.000&nbsp;€.</strong> Montajes excepcionales con gestión integral.</li>
+        </ul>
+        <p>Aparte están los importes que cobra el recinto, como el alquiler del suelo, el canon de montaje o los suministros. Haz tu cálculo por metros en <a href="/precios">precios de stands</a>.</p>
+        <h2>Constructor de stands en Bilbao: qué preguntar antes de contratar</h2>
+        <p>Algunas empresas que se anuncian como constructoras venden el proyecto y encargan la obra a otra. Cinco preguntas bastan para distinguirlas:</p>
+        <ul>
+          <li><strong>¿El taller es vuestro?</strong> El nuestro sí. De él salen la carpintería, el mobiliario y la gráfica.</li>
+          <li><strong>¿Quién monta en el BEC?</strong> Nuestros montadores y carpinteros, sin subcontratas.</li>
+          <li><strong>¿Quién presenta el proyecto al recinto?</strong> Nosotros, con los planos acotados y los certificados de los materiales.</li>
+          <li><strong>¿Qué entra en el precio y qué no?</strong> Nuestro presupuesto lleva dos listas separadas: lo que incluye y lo que no incluye.</li>
+          <li><strong>¿Dónde consta lo que he aprobado?</strong> En una página privada con el 3D, las partidas, el contrato y los hitos de la obra.</li>
+        </ul>
         <h2>Constructor de stands en Bilbao: proyectos que hemos construido</h2>
         <p>Una muestra de stands para empresas que exponen en Bilbao, con su ficha de proyecto:</p>
         <ul>
@@ -395,7 +434,11 @@ export const builderSeoData = {
         {
           "q": "¿Cuánto cuesta un stand en Bilbao?",
           "a": "Depende de los metros cuadrados, la estructura y los acabados. En la página de precios hay tramos orientativos y te preparamos un presupuesto cerrado en 24 h con el prototipo 3D."
-        }
+        },
+        {"q": "¿Se puede terminar de construir un stand dentro del BEC?", "a": "No. La normativa del recinto prohíbe cortar tableros, soldar o pintar a pistola en los pabellones. El stand tiene que llegar fabricado, y en el BEC solo se ensambla, se conecta y se remata."},
+        {"q": "¿Quién presenta el proyecto del stand al BEC?", "a": "Lo presentamos nosotros como empresa constructora: planta, alzados y perspectiva con medidas, un mes antes del montaje como mínimo. El BEC tiene que aprobarlo para que podamos empezar, y lo construido debe coincidir con el plano."},
+        {"q": "¿Qué incluye el presupuesto de construcción de un stand?", "a": "Diseño, fabricación en taller, transporte, montaje y desmontaje, desglosados por partidas. En una lista aparte figura lo que no está incluido, para que sepas qué pagas al constructor y qué al recinto."},
+        {"q": "¿Qué pasa si el BEC pide cambios en el proyecto?", "a": "Corregimos los planos y los volvemos a presentar. Para que no ocurra a última hora, comprobamos alturas, cerramientos y materiales con la normativa antes de enviarlos."}
       ]
     }
   },
@@ -2291,6 +2334,7 @@ const EN = {
     breadcrumb: 'Stand builder in Bilbao',
     title: 'Stand builder in Bilbao | Own workshop | Standarte',
     h1: 'Stand builder in Bilbao',
+    metaDescription: 'Stand builder in Bilbao with its own workshop. We make and install your stand at the BEC: 3D prototype in 72h, permits and prices from €4,900.',
     introText: 'We build custom stands for BEC (Bilbao Exhibition Centre) from our own workshop: structures sized for industrial machinery, technical floors and finishes that hold up through a heavy-traffic show.',
     body: `
         <h2>Stand builder in Bilbao: building for the BEC and its industry</h2>
@@ -2310,12 +2354,50 @@ const EN = {
         <p>For exhibitors who return to the BEC calendar, a structure that is stored, reconfigured and comes back with updated graphics.</p>
         <p><strong>Exhibiting at the BEC soon?</strong> The sooner we know your space and equipment, the better loads, services and timings fit.</p>
         <p><a class="oro-cta-espacio" href="#contact">Ask for a build quote for your stand in Bilbao</a></p>
+        <h2>Stand builder in Bilbao: why the workshop decides everything at the BEC</h2>
+        <p>BEC regulations forbid construction work inside the halls: no cutting boards, no welding and no spray painting. Whatever does not arrive finished cannot be made there. That is why a stand builder in Bilbao needs a workshop, and why ours sends the stand out cut, finished and tested. These are other venue rules we build around:</p>
+        <ul>
+          <li><strong>The back is on show too.</strong> Rear walls must be finished to a quality similar to the interior.</li>
+          <li><strong>Walls that stand on their own.</strong> Using the ones next door is not allowed.</li>
+          <li><strong>Open, decorated ceilings.</strong> They cannot be fully closed, and the top side matters because it is seen from above.</li>
+          <li><strong>An untouched floor.</strong> No plugs, nails or paint on floors and columns; carpet is fixed with tape that leaves no residue.</li>
+          <li><strong>Well-spread weight.</strong> Service duct covers cannot take point loads, which is decisive when placing a machine.</li>
+          <li><strong>Safe electrics.</strong> A lockable switchboard of your own, residual-current protection and earthed metal structures.</li>
+        </ul>
         <h2>Stand builder in Bilbao: why build with Standarte</h2>
         <ul>
           <li><strong>We build, we don't broker.</strong> Your stand is made in our workshop by our team, with no third-party margin.</li>
           <li><strong>We study the venue first.</strong> Hall plan, BEC rules, loads and heights shape the design from day one.</li>
           <li><strong>What you approve is what gets built.</strong> Every approval is recorded in our <a href="/en/audited-project">Audited Project System</a>.</li>
           <li><strong>Real work in Bilbao.</strong> Over 30 stands published in our project portfolio for companies exhibiting here.</li>
+        </ul>
+        <h2>Stand builder in Bilbao: build calendar for the BEC</h2>
+        <p>A stand is planned backwards from opening day. With a custom design, the steps look like this:</p>
+        <ol>
+          <li><strong>8 to 6 weeks before.</strong> You send us the plan of your plot and have the 3D prototype within 72&nbsp;h.</li>
+          <li><strong>One month before the build.</strong> Deadline for the BEC to receive the project, certified if there are two storeys, and the requests for power, water, air and hanging elements.</li>
+          <li><strong>Workshop weeks.</strong> We produce the stand, assemble it completely and correct whatever is needed.</li>
+          <li><strong>First day in the hall.</strong> Hanging elements go up and assembly begins. If the job requires it, the venue can extend the day until 22:00 or 24:00, subject to permission and payment.</li>
+          <li><strong>Eve of the fair.</strong> Products in place, packaging out and stand handed over.</li>
+          <li><strong>Closing.</strong> We dismantle and take everything away: the BEC bills anyone who leaves materials or rubble behind.</li>
+        </ol>
+        <h2>Stand builder in Bilbao: what it costs to build a stand</h2>
+        <p>These are our starting figures, excluding VAT. The final price depends on the area, the materials and the services your product needs.</p>
+        <ul>
+          <li><strong>Modular stand, from €4,900.</strong> A reusable, quick-to-build system meant to be used again.</li>
+          <li><strong>Custom stand, from €9,900.</strong> Your own design in carpentry, not taken from a catalogue.</li>
+          <li><strong>Premium stand, from €24,000.</strong> Large format, double height, fine materials and signature lighting.</li>
+          <li><strong>Signature projects, from €60,000.</strong> Exceptional builds with full project management.</li>
+        </ul>
+        <p>Venue charges come on top, such as floor rental, the assembly fee and utilities. Work out your own figure per square metre on our <a href="/en/prices">stand prices</a> page.</p>
+        <h2>Stand builder in Bilbao: what to ask before hiring</h2>
+        <p>Some companies that present themselves as builders sell the project and pass the work on to another. Five questions are enough to tell them apart:</p>
+        <ul>
+          <li><strong>Is the workshop yours?</strong> Ours is. The carpentry, furniture and graphics all come out of it.</li>
+          <li><strong>Who installs at the BEC?</strong> Our own fitters and carpenters, not subcontractors.</li>
+          <li><strong>Who submits the project to the venue?</strong> We do, with dimensioned drawings and material certificates.</li>
+          <li><strong>What is in the price and what is not?</strong> Our quote carries two separate lists: what it includes and what it leaves out.</li>
+          <li><strong>Where is what I approved recorded?</strong> On a private page with the 3D design, the cost items, the contract and the build milestones.</li>
         </ul>
         <h2>Stand builder in Bilbao: projects we have built</h2>
         <ul>
@@ -2342,7 +2424,11 @@ const EN = {
         {
           "q": "How much does a stand in Bilbao cost?",
           "a": "It depends on size, structure and finishes. Our prices page shows indicative ranges, and we send a fixed quote with a 3D prototype within 24 h."
-        }
+        },
+        {"q": "Can a stand be finished inside the BEC?", "a": "No. The venue’s regulations forbid cutting boards, welding or spray painting in the halls. The stand has to arrive already made, and at the BEC it is only assembled, connected and given the final touches."},
+        {"q": "Who submits the stand project to the BEC?", "a": "We do, as the construction company: floor plan, elevations and dimensioned perspective, at least one month before the build. The BEC has to approve it before we can start, and what is built must match the drawing."},
+        {"q": "What does a stand construction quote include?", "a": "Design, workshop production, transport, installation and dismantling, broken down by item. A separate list shows what is not included, so you know what you pay the builder and what you pay the venue."},
+        {"q": "How far ahead should I hire a stand builder in Bilbao?", "a": "We recommend 6-8 weeks before the fair, and somewhat more for double-deck stands or heavy machinery. Bear in mind that the BEC needs the project one month before the build."}
       ]
   },
   constructor_stand_badajoz: {

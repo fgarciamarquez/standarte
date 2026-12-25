@@ -832,6 +832,16 @@
   $: cityLinkKey = currentCityKey || CITY_TO_PILLAR[fair.city] || null;
   $: cityHref = cityLinkKey ? pathFor(lang, cityLinkKey) : null;
   $: cityLinkName = cityLinkKey ? cityLabel(cityLinkKey, lang) : '';
+  // Bilbao (25/12/2026): sus fichas enlazan también a la paralela con la búsqueda exacta que el
+  // usuario quiere ganar («constructor stand Bilbao»). Antes no la enlazaba ninguna.
+  const CITY_BUILDER_LINK = {
+    bilbao: {
+      es: { before: '¿Buscas un ', anchor: 'constructor de stands en Bilbao', after: ' con taller propio? Somos nosotros.' },
+      en: { before: 'Looking for a ', anchor: 'stand builder in Bilbao', after: ' with its own workshop? That is us.' }
+    }
+  };
+  $: cityBuilder = (!BRAND.leadGen && CITY_BUILDER_LINK[cityLinkKey]?.[lang])
+    ? { ...CITY_BUILDER_LINK[cityLinkKey][lang], href: pathFor(lang, `constructor_stand_${cityLinkKey}`) } : null;
 
   $: da = (directAnswer[lang] || directAnswer.es);
   $: pc = (patCta[lang] || patCta.es);
@@ -1141,7 +1151,7 @@
         <!-- Respuesta directa citable (GEO): instrumentos propios + cobertura ES/PT.
              Cierra con el reclamo de expansión: "…te ofrecemos N ferias…", donde
              "N ferias" enlaza a Pat (sembrado con el sector de esta feria). -->
-        <p class="feria-direct-answer">{#if !BRAND.leadGen}<strong class="feria-core-claim">{coreMsgText}</strong> {/if}{da(fair.name, cityWithDate, geoTailText)}{#if !BRAND.leadGen} {pc.before(fair.name)}<a class="feria-expansion-link" href={patHref} rel="nofollow">{pc.link(n2Fairs)}</a>{pc.after}{/if}{#if cityHref} {cl.before}<a class="feria-city-link" href={cityHref}>{cl.anchor(cityLinkName)}</a>{cl.after}{/if}</p>
+        <p class="feria-direct-answer">{#if !BRAND.leadGen}<strong class="feria-core-claim">{coreMsgText}</strong> {/if}{da(fair.name, cityWithDate, geoTailText)}{#if !BRAND.leadGen} {pc.before(fair.name)}<a class="feria-expansion-link" href={patHref} rel="nofollow">{pc.link(n2Fairs)}</a>{pc.after}{/if}{#if cityHref} {cl.before}<a class="feria-city-link" href={cityHref}>{cl.anchor(cityLinkName)}</a>{cl.after}{/if}{#if cityBuilder} {cityBuilder.before}<a class="feria-city-link" href={cityBuilder.href}>{cityBuilder.anchor}</a>{cityBuilder.after}{/if}</p>
         <!-- Página de destino: CTA prioritario tras el primer párrafo que baja al
              formulario del final para que el visitante pida presupuesto sin perderse. -->
         <a
