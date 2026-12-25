@@ -38,11 +38,19 @@ jobs:
           import sys, re, html
           s = open(sys.argv[1], encoding='utf-8', errors='ignore').read()
           links = sorted(set(re.findall(r'href=["\']([^"\'#]+)', s)))
+          # Estructura SEO (25/12/2026): título, descripción, tipos de datos estructurados y
+          # nivel de cada encabezado, para poder estudiar cómo está organizada una página.
+          tit = re.search(r'<title[^>]*>(.*?)</title>', s, re.S)
+          des = re.search(r'<meta[^>]*name=["\']description["\'][^>]*>', s)
+          tipos = sorted(set(re.findall(r'"@type"\s*:\s*"([^"]+)"', s)))
+          cab = 'TITLE: %s\nMETA: %s\nJSON-LD: %s\n\n' % (tit and tit[1].strip(), des and des[0], ', '.join(tipos))
           s = re.sub(r'<(script|style|noscript|svg)[^>]*>.*?</\1>', ' ', s, flags=re.S)
+          s = re.sub(r'<h([1-6])[^>]*>(.*?)</h\1>', lambda m: '\n[H%s] %s\n' % (m[1], re.sub(r'\s+', ' ', m[2])), s, flags=re.S)
+          s = re.sub(r'<li[^>]*>', '\n- ', s)
           s = re.sub(r'<(br|/p|/li|/h[1-6]|/tr|/div)[^>]*>', '\n', s)
           t = html.unescape(re.sub(r'<[^>]+>', ' ', s))
           t = '\n'.join(re.sub(r'[ \t]+', ' ', l).strip() for l in t.splitlines())
-          t = re.sub(r'\n{3,}', '\n\n', t) + '\n\n----- enlaces -----\n' + '\n'.join(links)
+          t = cab + re.sub(r'\n{3,}', '\n\n', t) + '\n\n----- enlaces -----\n' + '\n'.join(links)
           open(sys.argv[2], 'w', encoding='utf-8').write(t)
           PY
             [ -f "fuentes/$n.txt" ] || echo "(sin contenido legible)" > "fuentes/$n.txt"
