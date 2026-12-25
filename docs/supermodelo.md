@@ -2,7 +2,7 @@
 
 Creado el 25/12/2026 a petición del usuario: lo mejor de la estructura de la página de stands de PAC Publicidad más lo mejor de nuestras páginas de ciudad. Plazas: **Madrid, Barcelona y Bilbao** (esta, el mismo día, para competir con la propia página de PAC), en español e inglés.
 
-De PAC se toma **solo la estructura** (qué bloques hay y en qué orden). Ni una frase suya: hay un conflicto de propiedad intelectual abierto con esa empresa.
+De PAC se toma **solo la estructura** (qué bloques hay y en qué orden). Ni una frase suya: hubo un conflicto de propiedad intelectual con esa empresa, cerrado el 25/12/2026.
 
 ## Qué aporta cada modelo
 

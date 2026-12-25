@@ -149,7 +149,7 @@ export const builderSeoData = {
           <li><strong>Construimos, no intermediamos.</strong> El stand se fabrica en nuestro taller de San Fernando de Henares, con nuestro equipo.</li>
           <li><strong>Cercanía real a IFEMA.</strong> Si algo hay que rehacer durante el montaje, se fabrica y se lleva el mismo día.</li>
           <li><strong>Lo que apruebas es lo que se construye.</strong> Cada aprobación queda registrada en el <a href="/proyecto-auditado">Sistema de Proyecto Auditado</a>.</li>
-          <li><strong>Obra real en Madrid.</strong> Más de 30 stands publicados en nuestra cartera de proyectos para empresas que exponen en IFEMA.</li>
+          <li><strong>Diseños para Madrid.</strong> Más de 30 diseños 3D de stands publicados en nuestra cartera de proyectos, pensados para empresas que exponen en IFEMA.</li>
         </ul>
         <h2>Constructor de stands en Madrid: cómo trabajamos, del plano al desmontaje</h2>
         <ol>
@@ -158,8 +158,8 @@ export const builderSeoData = {
           <li><strong>Fabricación y premontaje en San Fernando de Henares.</strong> Todo se arma y se prueba antes de cargar.</li>
           <li><strong>Montaje, feria y desmontaje.</strong> Nuestro equipo monta, queda localizable a quince minutos y retira el stand al cierre.</li>
         </ol>
-        <h2>Constructor de stands en Madrid: proyectos que hemos construido</h2>
-        <p>Una muestra de stands para empresas que exponen en Madrid, con su ficha de proyecto:</p>
+        <h2>Constructor de stands en Madrid: proyectos que hemos diseñado</h2>
+        <p>Una muestra de diseños 3D de stands para empresas que exponen en Madrid, con su ficha de proyecto:</p>
         <ul>
           <li><a href="/proyectos/stand_para_herrajes_puertas_ventanas_madrid">Stand modular de herrajes</a></li>
           <li><a href="/proyectos/stand_para_distribuidor_de_uvas_de_mesa_en_madrid">Stand para distribuidor de uvas de mesa</a></li>
@@ -361,7 +361,7 @@ export const builderSeoData = {
           <li><strong>Construimos, no intermediamos.</strong> El stand se fabrica en nuestro taller, con nuestro equipo: el presupuesto no lleva la comisión de un tercero.</li>
           <li><strong>Estudiamos el recinto antes de diseñar.</strong> Plano del pabellón, normas del BEC, cargas y alturas: el stand nace para ese espacio, no se adapta después.</li>
           <li><strong>Lo que apruebas es lo que se construye.</strong> Cada aprobación queda registrada en el <a href="/proyecto-auditado">Sistema de Proyecto Auditado</a>.</li>
-          <li><strong>Obra real en Bilbao.</strong> Más de 30 stands publicados en nuestra cartera de proyectos para empresas que exponen en esta plaza.</li>
+          <li><strong>Diseños para Bilbao.</strong> Más de 30 diseños 3D de stands publicados en nuestra cartera de proyectos, pensados para empresas que exponen en esta plaza.</li>
         </ul>
         <h2>Constructor de stands en Bilbao: cómo trabajamos, del plano al desmontaje</h2>
         <ol>
@@ -398,8 +398,8 @@ export const builderSeoData = {
           <li><strong>¿Qué entra en el precio y qué no?</strong> Nuestro presupuesto lleva dos listas separadas: lo que incluye y lo que no incluye.</li>
           <li><strong>¿Dónde consta lo que he aprobado?</strong> En una página privada con el 3D, las partidas, el contrato y los hitos de la obra.</li>
         </ul>
-        <h2>Constructor de stands en Bilbao: proyectos que hemos construido</h2>
-        <p>Una muestra de stands para empresas que exponen en Bilbao, con su ficha de proyecto:</p>
+        <h2>Constructor de stands en Bilbao: proyectos que hemos diseñado</h2>
+        <p>Una muestra de diseños 3D de stands para empresas que exponen en Bilbao, con su ficha de proyecto:</p>
         <ul>
           <li><a href="/proyectos/stand_para_empresa_de_automatizacion_por_vacio_en_bilbao">Stand para empresa de automatización por vacío</a></li>
           <li><a href="/proyectos/stand_para_fabricante_de_elastomeros_en_bilbao">Stand para fabricante de elastómeros</a></li>
@@ -2197,9 +2197,9 @@ const EN = {
           <li><strong>We build, we don't broker.</strong> Your stand is made in our San Fernando de Henares workshop by our team.</li>
           <li><strong>Real proximity to IFEMA.</strong> Anything that needs redoing during installation is made and delivered the same day.</li>
           <li><strong>What you approve is what gets built.</strong> Every approval is recorded in our <a href="/en/audited-project">Audited Project System</a>.</li>
-          <li><strong>Real work in Madrid.</strong> Over 30 stands published in our project portfolio for companies exhibiting at IFEMA.</li>
+          <li><strong>Designs for Madrid.</strong> Over 30 3D stand designs published in our project portfolio, created with companies exhibiting at IFEMA in mind.</li>
         </ul>
-        <h2>Stand builder in Madrid: projects we have built</h2>
+        <h2>Stand builder in Madrid: projects we have designed</h2>
         <ul>
           <li><a href="/proyectos/stand_para_herrajes_puertas_ventanas_madrid?lang=en">Modular hardware stand</a></li>
           <li><a href="/proyectos/stand_para_distribuidor_de_uvas_de_mesa_en_madrid?lang=en">Stand for a table grape distributor</a></li>
@@ -2369,7 +2369,7 @@ const EN = {
           <li><strong>We build, we don't broker.</strong> Your stand is made in our workshop by our team, with no third-party margin.</li>
           <li><strong>We study the venue first.</strong> Hall plan, BEC rules, loads and heights shape the design from day one.</li>
           <li><strong>What you approve is what gets built.</strong> Every approval is recorded in our <a href="/en/audited-project">Audited Project System</a>.</li>
-          <li><strong>Real work in Bilbao.</strong> Over 30 stands published in our project portfolio for companies exhibiting here.</li>
+          <li><strong>Designs for Bilbao.</strong> Over 30 3D stand designs published in our project portfolio, created with companies exhibiting here in mind.</li>
         </ul>
         <h2>Stand builder in Bilbao: build calendar for the BEC</h2>
         <p>A stand is planned backwards from opening day. With a custom design, the steps look like this:</p>
@@ -2399,7 +2399,7 @@ const EN = {
           <li><strong>What is in the price and what is not?</strong> Our quote carries two separate lists: what it includes and what it leaves out.</li>
           <li><strong>Where is what I approved recorded?</strong> On a private page with the 3D design, the cost items, the contract and the build milestones.</li>
         </ul>
-        <h2>Stand builder in Bilbao: projects we have built</h2>
+        <h2>Stand builder in Bilbao: projects we have designed</h2>
         <ul>
           <li><a href="/proyectos/stand_para_empresa_de_automatizacion_por_vacio_en_bilbao?lang=en">Stand for a vacuum automation company</a></li>
           <li><a href="/proyectos/stand_para_fabricante_de_elastomeros_en_bilbao?lang=en">Stand for an elastomer manufacturer</a></li>
