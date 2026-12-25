@@ -582,7 +582,7 @@
   function stripPatLinks(html) {
     return BRAND.leadGen && html ? html.replace(SQ_STRIP_RE, '$1') : html;
   }
-  $: bodyHtml = seoContent ? stripPatLinks((section in cityData) ? transformOroBody(seoContent.body, lang, caseSeq, cityDisplayName, section) : seoContent.body) : '';
+  $: bodyHtml = seoContent ? stripPatLinks((section in cityData) ? transformOroBody(seoContent.body, lang, caseSeq, cityDisplayName, section, seoContent.supermodelo) : seoContent.body) : '';
   // Paralelas de constructor (23/09/2026) y páginas de ciudad (24/09/2026): carrusel de renders
   // de la Galería entre el primer y el segundo párrafo del cuerpo. Se parte el HTML tras el
   // primer </p> (en las de ciudad, antes de la frase de apertura CITY_KW_LEAD).
@@ -932,7 +932,7 @@
     if (!heading) return section;
     return `${lead}<details class="oro-collapse"><summary class="oro-collapse-sum"><h2 class="oro-collapse-h">${heading}</h2><span class="oro-collapse-chevron" aria-hidden="true"></span></summary><div class="oro-collapse-body">${rest}</div></details>`;
   }
-  function transformOroBody(html, lang, bodyCase, cityName, sectionKey) {
+  function transformOroBody(html, lang, bodyCase, cityName, sectionKey, superModelo = null) {
     if (!html || !html.includes('<h2>')) return html;
     // Primer apartado (h2): en las páginas de ciudad con expresión propia (seoKwCity) se
     // compone SIEMPRE con CITY_MAIN_H2 y el nombre de la ciudad del catálogo, aunque el
@@ -1113,7 +1113,11 @@
       return sections[i];
     };
     const out = [firstIsMain(sections[0]) ? render(0) : genericTail(sections[0])];
+    // Supermodelo (docs/supermodelo.md): sus bloques entran YA compuestos, después de clasificar
+    // los apartados, para que sus listas no se tomen por «tipos» ni por «cómo trabajamos».
+    if (superModelo?.servicios) out.push(superModelo.servicios);
     if (iFerias > 0 && !skip.has(iFerias)) out.push(render(iFerias)); // "Ferias y sectores" → 2.º
+    if (superModelo?.equipo) out.push(superModelo.equipo);
     for (let i = 1; i < n; i++) {
       if (i === iFerias || skip.has(i)) continue;
       out.push(render(i));
@@ -1322,7 +1326,7 @@
   }
 
   $: baseDescription = seoContent
-    ? metaDescriptionFrom(seoContent.introText)
+    ? (seoContent.supermodelo?.metaDescription || metaDescriptionFrom(seoContent.introText))
     : (section in cityData
       ? `${cityTitle(section)}. ${BRAND.leadGen ? sqCitiesIntro(lang) : copy.citiesIntro}`
       : copy.seoDescription);

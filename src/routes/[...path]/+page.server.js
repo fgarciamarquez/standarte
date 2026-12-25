@@ -2,6 +2,7 @@ import { prerenderEntries, resolveRoute, cityData, SQ_REMOVED_SECTIONS } from '$
 import { redirect } from '@sveltejs/kit';
 import { BRAND } from '$lib/brand.js';
 import { richSeoData } from '$lib/server/richSeoData.js';
+import { withSupermodelo } from '$lib/server/supermodelo.js';
 import { builderSeoData } from '$lib/server/builderSeoData.js';
 import { builderFacts } from '$lib/server/builderFacts.js';
 import { fairSeoData, fairFaqExtra } from '$lib/server/fairSeoData.js';
@@ -56,7 +57,8 @@ export function load({ params }) {
     throw redirect(308, route.lang && route.lang !== 'es' ? `/${route.lang}/` : '/');
   }
   // Las páginas paralelas de constructor tienen su propio origen de contenido.
-  const richSeo = richSeoData[route.section] || builderSeoData[route.section] || null;
+  // Supermodelo (docs/supermodelo.md): suma bloques, FAQ y descripción a las plazas que lo tienen.
+  const richSeo = (BRAND.leadGen ? richSeoData[route.section] : withSupermodelo(route.section, richSeoData[route.section])) || builderSeoData[route.section] || null;
   // Ficha de datos de las páginas paralelas: se compone en servidor (ver
   // server/builderFacts.js) y llega ya resuelta en el HTML, sin coste en el cliente.
   const facts = builderSeoData[route.section] ? builderFacts(route.section, route.lang || 'es') : null;
