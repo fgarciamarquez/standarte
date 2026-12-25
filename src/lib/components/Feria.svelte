@@ -18,6 +18,8 @@
   import { CITY_POINTS } from '$lib/iberiaMeshData.js';
   import ContactForm from './ContactForm.svelte';
   import SiteFooter from './SiteFooter.svelte';
+  import LuzPavilion from './LuzPavilion.svelte';
+  import { luzFeria } from '$lib/luzpavilion.js';
   import AiSourceButtons from './AiSourceButtons.svelte';
   import FairTimeline from './FairTimeline.svelte';
   import { advisorDismissed } from '$lib/stores/advisor.js';
@@ -1251,6 +1253,7 @@
         <FairTimeline {lang} slug={fair.slug} name={fair.name} tags={fairActivityTags}
           summaries={data.fairTimelineSummaries || {}}
           cityLabel={(c) => (cities[lang] && cities[lang][c]) ? cities[lang][c] : c} />
+        {#if !BRAND.leadGen}<LuzPavilion bloque={luzFeria(fair, fairActivityTags, currentCityKey, lang)} />{/if}
       </div>
       <aside class="feria-aside">
         <!-- Prueba de cobertura: miniatura del mapa de Pat + CTA que lo abre. -->

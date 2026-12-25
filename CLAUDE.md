@@ -59,6 +59,10 @@ Convención actual: **todo cambio de PHP se aplica en ambas copias**. Los ficher
 - Las normas de IFEMA (alturas 4/6/7 m, plazos, derechos de montaje 8,85 €/m² en 2026) y de Fira (5 m, estructuras complejas, 15 kg/m² colgados) salen de sus documentos oficiales. **Caducan**: revisarlas con las guías de 2027.
 - **Medir 2-3 semanas antes de extenderlo o retocarlo.**
 
+## Enlaces a luzpavilion.es (25/12/2026)
+
+- Decisión del usuario: cada posición de Standarte debe ayudar a LuzPavilion, presentada como «nuestra unidad especial para eventos de verano». Un enlace de marca en el pie de todas las páginas y un bloque en la portada, en las ciudades de España y Portugal (a su provincia) y en las fichas de vino y gastronomía. `/luzpavilion` responde 301 a luzpavilion.es. Reglas y mapa en **`docs/enlaces_luzpavilion.md`**; código en `src/lib/luzpavilion.js`. No repetir el texto exacto en miles de páginas ni decir que hay carpas ya montadas.
+
 ## Buscador de ferias (22/10/2026)
 
 - Motivo: un cliente buscó «OMD» en el buscador de la portada, no encontró nada y el sitio le respondió que su feria no estaba dada de alta —estaba, con el nombre de su feria comercial (Expodentária)—. Al medirlo, el fallo era mucho mayor: el matcher hacía UNA comprobación de subcadena contra el nombre o la ciudad, así que **ninguna de las 465 ferias con ciudad se encontraba escribiendo «nombre + ciudad»** (lo más natural que teclea cualquiera) y 24 de las 25 ferias con `+ & . /` en el nombre no aparecían sin el signo. Cada fallo dispara el aviso «FERIA NO ENCONTRADA» y echa al visitante.

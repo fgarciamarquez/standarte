@@ -6,6 +6,7 @@
   import { HIDE_IMAGE_SECTIONS } from '$lib/imagePolicy.js';
   import { BRAND } from '$lib/brand.js';
   import { uspNavLabel } from '$lib/uspSnippets.js';
+  import { luzFooter } from '$lib/luzpavilion.js';
   import FlagIcon from './FlagIcon.svelte';
   import LangFlagIntro from './LangFlagIntro.svelte';
   import CookieConsent from './CookieConsent.svelte';
@@ -51,6 +52,7 @@
         <li><button id="politicaCookies" class="_gold footer-link-button" type="button" on:click={() => openLegalModal('cookies')}>{copy.legal.cookies}</button></li>
         <li><button class="_gold footer-link-button" type="button" on:click={openCookieSettings}>{cookieSettingsLabels[lang] || cookieSettingsLabels.es}</button></li>
         {#if !BRAND.leadGen}<li><a href={pathFor(lang, 'noticias')} class="_gold footer-link-button">{copy.nav.noticias}</a></li>{/if}
+        {#if !BRAND.leadGen}<li><a href={luzFooter(lang).href} class="_gold footer-link-button" target="_blank" rel="noopener">{luzFooter(lang).label}</a></li>{/if}
       </ul>
       <nav class="footer-site-map" aria-label="Standarte" hidden aria-hidden="true">
         <ul>

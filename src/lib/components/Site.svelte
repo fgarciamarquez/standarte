@@ -28,6 +28,8 @@
   import FlagIcon from './FlagIcon.svelte';
   import LangFlagIntro from './LangFlagIntro.svelte';
   import SiteFooter from './SiteFooter.svelte';
+  import LuzPavilion from './LuzPavilion.svelte';
+  import { luzCiudad, luzPortada, LUZ_URL } from '$lib/luzpavilion.js';
   import FairSearch from './FairSearch.svelte';
   // WelcomeAdvisor NO se importa de forma estática: se carga con import dinámico
   // (chunk aparte) tras cargar la página, para no colgar del bundle principal.
@@ -1518,6 +1520,7 @@
       logo: `${baseUrl}/img/logo_standarte_rectanular.png`,
       image: `${baseUrl}/img/trabajos/TCANTICO/1.avif`,
       priceRange: '$$$',
+      ...(BRAND.leadGen ? {} : { subOrganization: { '@type': 'Organization', '@id': `${LUZ_URL}/#organization`, name: 'LuzPavilion', url: `${LUZ_URL}/` } }),
       /* Sin aggregateRating (23/10/2026). Iba escrito a mano —4,9 con 158 reseñas— y no
          hay ni una reseña guardada en ninguna parte: el 158 era, literalmente, el contador
          de ferias cubiertas de este mismo fichero. Publicar reseñas que no existen en datos
@@ -2731,6 +2734,9 @@
     </section>
     {/if}
 
+    <!-- LuzPavilion, la unidad de verano (25/12/2026): texto y enlaces, sin imágenes. -->
+    {#if !BRAND.leadGen}<section class="section"><LuzPavilion bloque={luzPortada(lang)} /></section>{/if}
+
     <!-- Los contadores no forman parte de StandQuote (2026-08-27). -->
     {#if !BRAND.leadGen}
     <section class="counters section">
@@ -2980,6 +2986,7 @@
               {/each}
             </div>
           </section>
+          {#if !BRAND.leadGen && section in cityData}<LuzPavilion bloque={luzCiudad(section, lang)} />{/if}
           <!-- Separador entre las FAQs y el formulario de contacto. -->
           <hr class="seo-form-divider" />
         {/if}
