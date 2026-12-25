@@ -50,9 +50,10 @@ Convención actual: **todo cambio de PHP se aplica en ambas copias**. Los ficher
 
 ## Supermodelo de página de ciudad (25/12/2026)
 
-- Petición del usuario: unir lo mejor de la estructura de la página de stands de pacpublicidad.com con lo mejor de la nuestra y aplicarlo a **Madrid y Barcelona**. Modelo, tabla comparativa, reglas, fuentes y pasos para otra plaza en **`docs/supermodelo.md`**.
+- Petición del usuario: unir lo mejor de la estructura de la página de stands de pacpublicidad.com con lo mejor de la nuestra y aplicarlo a **Madrid, Barcelona y Bilbao**. Modelo, tabla comparativa, reglas, fuentes y pasos para otra plaza en **`docs/supermodelo.md`**.
 - Los textos viven en `src/lib/server/supermodelo.js` y se SUMAN a `richSeoData` (`withSupermodelo` en `+page.server.js`): descripción completa para Google (`metaDescription`), bloque «qué incluye el servicio» con cinco H3 y botón (tras el primer apartado), bloque de cuatro argumentos (tras «Ferias y sectores») y 5-6 preguntas más en FAQPage. `transformOroBody` los inserta después de clasificar los apartados, para que sus listas no se tomen por «tipos» ni «cómo trabajamos». Solo es y en; los otros nueve idiomas siguen igual hasta medir. StandQuote no lo lleva.
 - De PAC, solo la estructura: ni una frase (conflicto de propiedad intelectual abierto). Se aplica a las páginas principales; las paralelas `constructor_stand_madrid` y `_barcelona` no se tocan.
+- **Bilbao (25/12/2026)**: el usuario quiere superar a PAC, que está primera. Se sumó a la principal el literal «diseño y construcción de stands en Bilbao», el servicio llave en mano y la normativa oficial del BEC (que PAC solo menciona). La paralela `constructor_stand_bilbao` NO se tocó (recorte del 23/10 revertido; posiciona).
 - Las normas de IFEMA (alturas 4/6/7 m, plazos, derechos de montaje 8,85 €/m² en 2026) y de Fira (5 m, estructuras complejas, 15 kg/m² colgados) salen de sus documentos oficiales. **Caducan**: revisarlas con las guías de 2027.
 - **Medir 2-3 semanas antes de extenderlo o retocarlo.**
 

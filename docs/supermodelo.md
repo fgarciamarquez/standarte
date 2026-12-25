@@ -1,6 +1,6 @@
 # Supermodelo de página de ciudad
 
-Creado el 25/12/2026 a petición del usuario: lo mejor de la estructura de la página de stands de PAC Publicidad más lo mejor de nuestras páginas de ciudad. Primeras plazas: **Madrid y Barcelona**, en español e inglés.
+Creado el 25/12/2026 a petición del usuario: lo mejor de la estructura de la página de stands de PAC Publicidad más lo mejor de nuestras páginas de ciudad. Plazas: **Madrid, Barcelona y Bilbao** (esta, el mismo día, para competir con la propia página de PAC), en español e inglés.
 
 De PAC se toma **solo la estructura** (qué bloques hay y en qué orden). Ni una frase suya: hay un conflicto de propiedad intelectual abierto con esa empresa.
 
@@ -55,5 +55,6 @@ No aplicarlo a Málaga mientras el usuario mantenga la decisión del 10/12/2026 
 
 - **IFEMA**: guías del expositor 2026 de SICUR (`sc26-v2`), Expodental (`ed26-v6`) y Fruit Attraction (`fa26-v7`). Las tres coinciden en alturas (4 / 6 / 7 m), retranqueos, cerramientos ciegos, segunda planta y derechos de montaje (8,85 €/m² + IVA el tipo C). Fechas límite del proyecto: SICUR 18/01 con montaje el 18/02; Expodental 11/02 con montaje el 04/03; Fruit Attraction 30/08 con montaje el 24/09.
 - **Fira de Barcelona**: normativas de Gran Via y de Montjuïc (PDF de febrero de 2025), apartados 1.4, 3.3, 3.4 y 3.7.
+- **BEC (Bilbao)**: normativa general de participación (PDF sin fecha), artículos 35, 36, 40, 41 y 44-51: 3 m en medianeras, 4 m a pasillo, 6 m retranqueando 1 m, proyecto un mes antes, servicios con 30 días (después, +30 %), horario 8-20 h y víspera hasta las 15 h. No publica un tope de altura para dos plantas: no inventarlo. La web del BEC responde 403 al runner, pero el PDF sí se lee.
 
 Estas cifras caducan: revisarlas cuando se publiquen las guías de 2027.

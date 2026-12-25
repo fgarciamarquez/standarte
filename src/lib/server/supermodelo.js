@@ -15,6 +15,7 @@
 //   IFEMA  · guías del expositor 2026 de SICUR, Expodental y Fruit Attraction (dicen lo mismo
 //            en alturas, retranqueos, cerramientos, segunda planta y derechos de montaje)
 //   Fira   · normativa de Gran Via y de Montjuïc (PDF de febrero de 2025)
+//   BEC    · normativa general de participación, arts. 35-37 y 39-51 (PDF sin fecha en su web)
 // Cada edición puede cambiarlas: revisar al renovar el texto.
 
 export const supermodelo = {
@@ -153,6 +154,150 @@ export const supermodelo = {
         { q: 'Is dismantling the stand included?', a: 'Yes. We take the stand down and remove it when the fair closes, within the timetable set by IFEMA. If it is modular, the structure can be put up again at your next show.' },
         { q: 'Can you take on a small stand, or just big projects?', a: 'We do both. At many IFEMA fairs the minimum space for a free-design stand is 16 m², and at that size a modular stand or a simple custom design works very well. Modular stands start at €4,900 excluding VAT and signature projects at €60,000.' },
         { q: 'Do you handle lighting, screens and audiovisual equipment?', a: 'Yes. LED lighting, screens and multimedia equipment are part of the design from the 3D prototype onwards, with their power supply planned, and are connected during installation.' }
+      ]
+    }
+  },
+  bilbao: {
+    es: {
+      metaDescription: 'Diseño y construcción de stands en Bilbao, llave en mano en el BEC. Taller propio, prototipo 3D en 72 h, permisos del recinto y precio por m² al instante.',
+      servicios: `
+        <h2>Stands para ferias en Bilbao: servicio llave en mano en el BEC, del diseño al desmontaje</h2>
+        <p>Nuestro servicio de <strong>diseño y construcción de stands en Bilbao</strong> es llave en mano: tú decides qué quieres enseñar y nosotros llevamos el resto, papeles del recinto incluidos. Consta de estas cinco partes.</p>
+        <h3>Diseño de stand y prototipo 3D</h3>
+        <p>Primero preguntamos qué va a ocurrir en tu espacio: una máquina en marcha, una mesa de reuniones, una muestra de piezas. El diseño ordena todo eso y en 72&nbsp;h lo ves en 3D.</p>
+        <ul>
+          <li>Recorrido del visitante desde el pasillo hasta tu equipo comercial.</li>
+          <li>Vistas fotorrealistas con tus colores, tu logotipo y tu producto.</li>
+          <li>Situación de las tomas de luz, agua y aire comprimido desde el primer plano.</li>
+          <li>Correcciones y aprobaciones guardadas en el <a href="/proyecto-auditado">Proyecto Auditado</a>.</li>
+        </ul>
+        <h3>Fabricación en taller y montaje en el pabellón</h3>
+        <p>El stand se construye y se prueba en nuestro taller, y viaja a Barakaldo listo para ensamblar. En el BEC se trabaja normalmente de 8:00 a 20:00 y la víspera de la inauguración todo debe quedar rematado a las 15:00, así que llegamos con lo difícil ya resuelto.</p>
+        <ul>
+          <li>Carpintería, mobiliario y gráfica de producción propia.</li>
+          <li>Descarga organizada: el recinto deja dos horas a los vehículos ligeros y tres a los pesados.</li>
+          <li>Montaje a cargo de nuestros carpinteros y montadores.</li>
+          <li>Desmontaje completo y espacio devuelto como se entregó.</li>
+        </ul>
+        <h3>Stands modulares y reutilizables</h3>
+        <p>Muchas ferias del BEC se celebran cada dos años. Un modular te permite aprovechar esa misma inversión en otras ciudades mientras tanto.</p>
+        <ul>
+          <li>Se reordena para pasar de una esquina a una isla.</li>
+          <li>Guardamos las piezas entre una feria y la siguiente.</li>
+          <li>Precio desde 4.900&nbsp;€ sin IVA. Consulta el resto en <a href="/precios">precios de stands</a>.</li>
+        </ul>
+        <h3>Stands a medida y de dos plantas</h3>
+        <p>Los pabellones del BEC no tienen columnas, y eso da mucha libertad a los stands grandes. La normativa general del recinto pone estos límites:</p>
+        <ul>
+          <li><strong>3&nbsp;m</strong> de altura en las paredes que te separan del stand vecino.</li>
+          <li><strong>4&nbsp;m</strong> en las fachadas que dan a pasillo.</li>
+          <li><strong>6&nbsp;m</strong> para elementos decorativos metidos un metro hacia dentro, si el pabellón lo permite.</li>
+          <li>Cada cara puede ir cerrada hasta la mitad de su longitud; para cerrar más hay que pedir autorización.</li>
+          <li>Nada puede sobresalir de tu perímetro, ni siquiera los focos de la fachada.</li>
+          <li>Con dos plantas hacen falta un proyecto y un certificado visados, con la carga de uso y el aforo.</li>
+        </ul>
+        <h3>Permisos y trámites con el BEC</h3>
+        <p>Los servicios técnicos del BEC tienen que aprobar el proyecto antes de que entre el primer montador. Si lo construido no coincide con el plano aprobado, paran el trabajo. De esto nos ocupamos nosotros:</p>
+        <ul>
+          <li><strong>Proyecto de decoración.</strong> Planta, alzados y perspectiva con medidas, presentados como tarde un mes antes del montaje.</li>
+          <li><strong>Luz, agua y aire comprimido.</strong> Se piden con 30 días de antelación; fuera de plazo, el recinto aplica un 30&nbsp;% de recargo.</li>
+          <li><strong>Elementos colgados.</strong> Solicitud 30 días antes, y todo elevado el primer día de montaje.</li>
+          <li><strong>Canon de montaje.</strong> Depende del tipo de stand, de los metros y del horario de trabajo.</li>
+          <li><strong>Pases de montador.</strong> Tú nos autorizas en tu zona privada de expositor y nosotros enviamos la lista de trabajadores.</li>
+          <li><strong>Materiales.</strong> Incombustibles o ignifugados, con sus certificados a mano por si los piden.</li>
+        </ul>
+        <p>Algunas ferias tienen normas específicas que cambian estas reglas generales, por lo que revisamos las de la tuya al empezar.</p>
+        <a class="oro-cta-espacio" href="#contact">¿Feria en el BEC? Pide tu diseño y presupuesto</a>
+`,
+      equipo: `
+        <h2>Diseño de stands en Bilbao: cuatro razones para encargarlo a Standarte</h2>
+        <h3>Sabemos exponer industria</h3>
+        <p>En Bilbao se exponen máquinas, piezas y procesos. Preparamos suelos reforzados y tomas de potencia, y estudiamos cómo fijar cada equipo sin perforar el pavimento, algo que el BEC prohíbe salvo permiso expreso.</p>
+        <h3>Presupuesto con cifras, sin esperar una llamada</h3>
+        <p>Publicamos lo que cuesta: modular desde 4.900&nbsp;€, a medida desde 9.900&nbsp;€, premium desde 24.000&nbsp;€ y proyectos singulares desde 60.000&nbsp;€, sin IVA. Pon tus metros en la página de <a href="/precios">precios</a> y tendrás una estimación.</p>
+        <h3>Lo aprobado y lo construido coinciden</h3>
+        <p>El prototipo, el presupuesto, el contrato y el calendario de hitos están en tu página privada. Sirve para ti y también para el recinto, que exige que el stand sea fiel al plano.</p>
+        <h3>Todo el calendario del BEC, feria por feria</h3>
+        <p>BIEMH, Subcontratación, Addit3D, Egurtek y las demás tienen página propia aquí, con las próximas fechas confirmadas. Si dudas entre dos, te ayudamos a elegir.</p>
+`,
+      faqs: [
+        { q: '¿Qué altura máxima se permite en los stands del BEC de Bilbao?', a: 'La normativa general del BEC permite 4 m en las fachadas a pasillo y 3 m en las paredes que separan stands contiguos. Los elementos decorativos pueden llegar a 6 m si se retranquean un metro en todo el perímetro y la altura del pabellón lo permite. Cada feria puede tener normas propias.' },
+        { q: '¿Cuándo hay que entregar el proyecto del stand al BEC?', a: 'Como máximo un mes antes de que empiece el montaje, y sin el proyecto aprobado no se puede empezar a montar. Se envían la planta, los alzados y una perspectiva con medidas. Los stands de dos plantas necesitan además un proyecto visado por un técnico, en el mismo plazo.' },
+        { q: '¿Qué es el canon de montaje del BEC?', a: 'Es la tarifa con la que el recinto cubre los servicios de esos días de obra: asistencia sanitaria, inspección eléctrica, limpieza de zonas comunes y electricidad de obra, entre otros. Se calcula según el tipo de stand, los metros cuadrados y el horario.' },
+        { q: '¿Tengo que hacer yo algún trámite con el BEC?', a: 'Muy poco. Como expositor contratas el espacio y nos autorizas como empresa montadora en tu zona privada de la web de la feria. Desde ahí preparamos nosotros los planos, las solicitudes de luz, agua, aire comprimido y anclajes, los certificados y los pases del equipo de montaje.' },
+        { q: '¿Os encargáis de desmontar el stand al terminar la feria?', a: 'Sí, está dentro del servicio llave en mano. Retiramos el stand en el plazo que marca el recinto y dejamos el espacio como se entregó. Las piezas de un stand reutilizable se guardan hasta tu siguiente feria.' },
+        { q: '¿Hacéis stands pequeños en Bilbao?', a: 'Sí. Trabajamos desde stands modulares de pocos metros, a partir de 4.900 € sin IVA, hasta islas grandes con maquinaria. En un espacio reducido cuidamos sobre todo la gráfica, la iluminación y un almacén oculto.' }
+      ]
+    },
+    en: {
+      metaDescription: 'Turnkey exhibition stand design and construction in Bilbao, at the BEC. Own workshop, 3D prototype in 72h, venue permits and instant price per m².',
+      servicios: `
+        <h2>Trade fair stands in Bilbao: turnkey service at the BEC, from design to dismantling</h2>
+        <p>Our <strong>stand design and construction service in Bilbao</strong> is turnkey: you decide what you want to show and we handle the rest, venue paperwork included. It has five parts.</p>
+        <h3>Stand design and 3D prototype</h3>
+        <p>We first ask what is going to happen in your space: a machine running, a meeting table, a display of parts. The design puts all of it in order, and within 72&nbsp;h you see it in 3D.</p>
+        <ul>
+          <li>The visitor's route from the aisle to your sales team.</li>
+          <li>Photorealistic views with your colours, logo and product.</li>
+          <li>Power, water and compressed air points placed from the first drawing.</li>
+          <li>Corrections and approvals stored in the <a href="/en/audited-project">Audited Project</a>.</li>
+        </ul>
+        <h3>Workshop production and installation in the hall</h3>
+        <p>The stand is built and tested in our workshop and travels to Barakaldo ready to be put together. Working hours at the BEC are normally 8:00 to 20:00, and on the eve of the opening everything must be finished by 15:00, so we arrive with the hard part already solved.</p>
+        <ul>
+          <li>Carpentry, furniture and graphics produced in-house.</li>
+          <li>Planned unloading: the venue allows light vehicles two hours and heavy ones three.</li>
+          <li>Installation by our own carpenters and fitters.</li>
+          <li>Full dismantling, with the space returned as it was handed over.</li>
+        </ul>
+        <h3>Modular and reusable stands</h3>
+        <p>Many BEC fairs take place every two years. A modular stand lets you put the same investment to work in other cities in between.</p>
+        <ul>
+          <li>It can be rearranged from a corner to an island.</li>
+          <li>We store the parts between one fair and the next.</li>
+          <li>Priced from €4,900 excluding VAT. See the rest on our <a href="/en/prices">stand prices</a> page.</li>
+        </ul>
+        <h3>Custom and two-storey stands</h3>
+        <p>BEC halls have no columns, which gives large stands a lot of freedom. The venue's general regulations set these limits:</p>
+        <ul>
+          <li><strong>3&nbsp;m</strong> high for the walls between you and the stand next door.</li>
+          <li><strong>4&nbsp;m</strong> for the sides facing an aisle.</li>
+          <li><strong>6&nbsp;m</strong> for decorative elements moved one metre inwards, if the hall allows it.</li>
+          <li>Each side may be closed along half its length; closing more requires authorisation.</li>
+          <li>Nothing may stick out beyond your perimeter, not even the lights on the front.</li>
+          <li>Two storeys call for a certified project and completion certificate, stating working load and capacity.</li>
+        </ul>
+        <h3>Permits and paperwork with the BEC</h3>
+        <p>The BEC's technical services must approve the project before the first fitter walks in. If what is built does not match the approved drawing, they stop the work. We take care of the following:</p>
+        <ul>
+          <li><strong>Decoration project.</strong> Dimensioned floor plan, elevations and perspective, submitted at least one month before the build.</li>
+          <li><strong>Power, water and compressed air.</strong> Ordered 30 days in advance; after that the venue adds a 30&nbsp;% surcharge.</li>
+          <li><strong>Hanging elements.</strong> Requested 30 days ahead, with everything raised on the first build day.</li>
+          <li><strong>Assembly fee.</strong> It depends on the type of stand, the square metres and the working hours.</li>
+          <li><strong>Fitter passes.</strong> You authorise us in your private exhibitor area and we send the list of workers.</li>
+          <li><strong>Materials.</strong> Non-combustible or fireproofed, with certificates at hand in case they are requested.</li>
+        </ul>
+        <p>Some fairs have specific rules that change these general ones, so we review yours at the outset.</p>
+        <a class="oro-cta-espacio" href="#contact">Fair at the BEC? Ask for your design and quote</a>
+`,
+      equipo: `
+        <h2>Stand design in Bilbao: four reasons to choose Standarte</h2>
+        <h3>We know how to exhibit industry</h3>
+        <p>Bilbao is about machines, parts and processes. We prepare reinforced floors and high-power connections, and we work out how to secure each piece of equipment without drilling the floor, which the BEC forbids unless expressly authorised.</p>
+        <h3>A quote with figures, without waiting for a call</h3>
+        <p>We publish what it costs: modular from €4,900, custom from €9,900, premium from €24,000 and signature projects from €60,000, excluding VAT. Use the calculator on the <a href="/en/prices">prices</a> page to get an estimate.</p>
+        <h3>What is approved and what is built match</h3>
+        <p>The prototype, quote, contract and milestone calendar are on your private page. It helps you, and it helps with the venue, which requires the stand to be faithful to the drawing.</p>
+        <h3>The whole BEC calendar, fair by fair</h3>
+        <p>BIEMH, Subcontratación, Addit3D, Egurtek and the others have their own page here, with the next confirmed dates. If you are torn between two, we help you choose.</p>
+`,
+      faqs: [
+        { q: 'What is the maximum stand height at the BEC in Bilbao?', a: 'The BEC’s general regulations allow 4 m on the sides facing an aisle and 3 m on the walls between adjoining stands. Decorative elements can reach 6 m if they are set back one metre around the whole perimeter and the hall is high enough. Each fair may have its own rules.' },
+        { q: 'When must the stand project be delivered to the BEC?', a: 'No later than one month before the build starts, and work cannot begin until the project is approved. You send the floor plan, elevations and a dimensioned perspective. Two-storey stands also need a project certified by a qualified technician, within the same deadline.' },
+        { q: 'What is the BEC assembly fee?', a: 'It is what the venue charges for the services it provides during build-up and dismantling: first aid, electrical inspection, cleaning of common areas and site electricity, among others. It is calculated from the type of stand, the square metres and the working hours.' },
+        { q: 'Do I have to deal with the BEC myself?', a: 'Very little. As the exhibitor you book the space and authorise us as your stand contractor in your private area on the fair’s website. From there we prepare the drawings, the requests for power, water, compressed air and anchor points, the certificates and the passes for the installation team.' },
+        { q: 'Do you dismantle the stand when the fair is over?', a: 'Yes, it is part of the turnkey service. We remove the stand within the venue’s deadline and leave the space as it was handed over. The parts of a reusable stand are stored until your next fair.' },
+        { q: 'Do you make small stands in Bilbao?', a: 'Yes. We work from modular stands of just a few square metres, starting at €4,900 excluding VAT, up to large islands with machinery. In a compact space we focus on graphics, lighting and hidden storage.' }
       ]
     }
   },

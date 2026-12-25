@@ -191,7 +191,7 @@ export const seoFreshness = {
   vigo: '2026-09-26',   // H1/título con diseño, construcción, montaje y «para ferias» (26/09/2026)
   portugal_sur: '2026-09-26',   // H1/título con diseño, construcción, montaje y «para ferias» (26/09/2026)
   madrid: '2026-12-25',   // supermodelo (25/12/2026)
-  bilbao: '2026-10-23',   // suma de términos (fabricación, stands feriales) y la paralela sale del piloto (23/10/2026)
+  bilbao: '2026-12-25',   // supermodelo (25/12/2026)
   malaga: '2026-09-26',   // H1/título con diseño, construcción, montaje y «para ferias» (26/09/2026)
   sevilla: '2026-09-26',   // H1/título con diseño, construcción, montaje y «para ferias» (26/09/2026)
   barcelona: '2026-12-25',   // supermodelo (25/12/2026)
