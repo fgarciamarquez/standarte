@@ -3,7 +3,8 @@
   // Lo pidió un cliente (31C): fechas previstas e hitos de cada etapa —producción en
   // taller, contenidos, trabajo in situ—, lo que ya está en curso y los días en que se
   // necesita su opinión o aprobación, «todo en un solo lugar» y en un archivo al que
-  // recurrir. Se activa con el proyecto aprobado (la RPC no devuelve hitos antes).
+  // recurrir. Con el proyecto aprobado es el cronograma vigente; sin aprobar (29/12/2026,
+  // prop `preview`) es una PREVISIÓN de cómo se desarrollaría, y así lo dicen los textos.
   //
   // - Línea de tiempo horizontal, un carril por etapa, con hitos puntuales (círculo) o de
   //   varios días (barra). Cada hito lleva título, fecha y una explicación en un tooltip
@@ -19,6 +20,7 @@
   export let milestones = [];      // tal y como los devuelve get_client_project
   export let lang = 'es';
   export let admin = false;
+  export let preview = false;      // proyecto aún sin aprobar: previsión, no compromiso
   export let token = '';
   export let reload = async () => {};
   export let projectTitle = '';
@@ -36,6 +38,10 @@
       title: 'Cronograma del proyecto',
       intro: 'Fechas previstas de cada etapa. Pase el cursor o pulse sobre un hito para ver el detalle.',
       estimated: 'Fechas estimadas: se irán ajustando y verá aquí siempre la versión vigente.',
+      titlePreview: 'Así se desarrollaría su proyecto',
+      introPreview: 'Cronograma previsto si aprueba esta propuesta. Pase el cursor o pulse sobre un hito para ver el detalle.',
+      estimatedPreview: 'Fechas estimadas: se confirman al aprobar el presupuesto y con la normativa del recinto.',
+      previewApprovals: (n) => n === 1 ? '1 momento en el que contaremos con usted' : `${n} momentos en los que contaremos con usted`,
       phase: { general: 'Hitos generales', diseno: 'Diseño y documentación', taller: 'Producción en taller', contenido: 'Gráfica y contenidos', in_situ: 'Trabajo in situ' },
       status: { pendiente: 'Pendiente', en_curso: 'En curso', hecho: 'Hecho' },
       clientAction: 'Necesitamos su revisión o aprobación',
@@ -63,6 +69,10 @@
       title: 'Project schedule',
       intro: 'Planned dates for each stage. Hover over or tap a milestone to see the details.',
       estimated: 'Estimated dates: they will be adjusted as we go, and this page always shows the current version.',
+      titlePreview: 'How your project would unfold',
+      introPreview: 'Planned schedule if you approve this proposal. Hover over or tap a milestone to see the details.',
+      estimatedPreview: 'Estimated dates: they are confirmed once the quote is approved and against the venue’s rules.',
+      previewApprovals: (n) => n === 1 ? '1 point where we will need your input' : `${n} points where we will need your input`,
       phase: { general: 'Key milestones', diseno: 'Design and documentation', taller: 'Workshop production', contenido: 'Graphics and content', in_situ: 'On-site work' },
       status: { pendiente: 'Upcoming', en_curso: 'In progress', hecho: 'Done' },
       clientAction: 'We need your review or approval',
@@ -86,7 +96,8 @@
       errs: { not_approved: 'the project is not approved', bad_date: 'invalid date in milestone', bad_end: 'end date before start date in milestone', no_title: 'missing title in milestone', bad_url: 'the link must start with http(s) in milestone', too_many: 'too many milestones' }
     }
   };
-  $: t = T[lang] || T.es;
+  $: base = T[lang] || T.es;
+  $: t = preview ? { ...base, title: base.titlePreview, intro: base.introPreview, estimated: base.estimatedPreview } : base;
 
   // ── Fechas: siempre 'YYYY-MM-DD' en UTC, para que la zona horaria no mueva un día ──
   const DAY = 86400000;
@@ -259,12 +270,12 @@
     if (!evStart) { msg = t.needDate; return; }
     if (rows.length && !confirm(t.replaceConfirm)) return;
     const F = evStart, E = (evEnd && evEnd >= evStart) ? evEnd : evStart;
-    const A = approvedAt ? String(approvedAt).slice(0, 10) : today;
+    const A = approvedAt ? String(approvedAt).slice(0, 10) : preview ? addDays(today, 14) : today;   // sin aprobar: dos semanas para decidir
     const later = (a, b) => (a > b ? a : b);
     const r = (phase, start, end, es, en, des, den, opts = {}) => ({ phase, start, end: end || '', title_es: es, title_en: en, desc_es: des, desc_en: den,
       status: opts.status || 'pendiente', client_action: !!opts.client, media_url: '', id: '' });
     rows = [
-      r('general', A, '', 'Aprobación del presupuesto', 'Quote approved', 'Punto de partida del proyecto.', 'Starting point of the project.', { status: 'hecho' }),
+      r('general', A, '', 'Aprobación del presupuesto', 'Quote approved', 'Punto de partida del proyecto.', 'Starting point of the project.', preview ? { client: true } : { status: 'hecho' }),
       r('general', later(addDays(A, 7), today), '', 'Contrato y anticipo', 'Contract and advance payment', 'Firma del contrato y pago del anticipo según la forma de pago acordada.', 'Contract signature and advance payment as agreed.', { client: true }),
       r('diseno', later(addDays(A, 10), today), '', 'Planos técnicos definitivos', 'Final technical drawings', 'Planta, alzados y detalles constructivos para su validación.', 'Floor plan, elevations and construction details for your sign-off.', { client: true }),
       r('diseno', addDays(F, -45), '', 'Documentación al recinto', 'Documents to the venue', 'Envío de planos y documentación técnica al organizador o al recinto para su aprobación. Fecha estimada: el plazo real lo fija la normativa de cada feria.', 'Drawings and technical documents sent to the organiser or venue for approval. Estimated date: the actual deadline is set by each show’s rules.'),
@@ -314,9 +325,10 @@
 
     <div class="tl-summary">
       {#if nextItem}
-        <div class="tl-chip"><span class="tl-chip-k">{t.next}</span><strong>{nextItem.title}</strong> · {fmtRange(nextItem, lang)}{#if nextItem.start >= today} · {t.inDays(Math.round((toMs(nextItem.start) - toMs(today)) / DAY))}{/if}</div>
+        <div class="tl-chip"><span class="tl-chip-k">{t.next}</span><strong>{nextItem.title}</strong> · {fmtRange(nextItem, lang)}{#if nextItem.start >= today}{' · '}{t.inDays(Math.round((toMs(nextItem.start) - toMs(today)) / DAY))}{/if}</div>
       {/if}
-      <div class="tl-chip" class:tl-chip-warn={pendingClient > 0}>{pendingClient ? '★ ' + t.pendingApprovals(pendingClient) : '✓ ' + t.noApprovals}</div>
+      {#if !preview}<div class="tl-chip" class:tl-chip-warn={pendingClient > 0}>{pendingClient ? '★ ' + t.pendingApprovals(pendingClient) : '✓ ' + t.noApprovals}</div>
+      {:else if pendingClient}<div class="tl-chip">★ {t.previewApprovals(pendingClient)}</div>{/if}
       {#if daysToFair !== null && fairName}<div class="tl-chip">{t.toFair(daysToFair, fairName)}</div>{/if}
     </div>
 

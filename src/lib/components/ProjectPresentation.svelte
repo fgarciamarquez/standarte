@@ -1076,16 +1076,15 @@
     </section>
   {/if}
 
-  <!-- Cronograma de hitos (30/11/2026): se activa al aprobar el proyecto. El cliente lo
-       ve en cuanto hay hitos; el equipo lo prepara aquí mismo en modo edición. -->
-  {#if approved && (admin || (data.milestones && data.milestones.length))}
+  <!-- Cronograma de hitos (30/11/2026). El cliente lo ve en cuanto hay hitos; el equipo lo
+       prepara aquí mismo en modo edición. Desde el 29/12/2026 también sin aprobar, rotulado
+       como previsión: enseña en la propuesta cómo se desarrollaría el proyecto. -->
+  {#if admin || (data.milestones && data.milestones.length)}
     <section class="pz-block pz-timeline-block">
-      <ProjectTimeline milestones={data.milestones || []} {lang} {admin} {token} {reload}
+      <ProjectTimeline milestones={data.milestones || []} {lang} {admin} {token} {reload} preview={!approved}
         projectTitle={tx(data.title)} projectRef={data.ref || ''} approvedAt={data.approved_at || ''}
         fairName={fairInfo ? fairInfo.name : ''} fairStart={fairInfo ? fairInfo.start : ''} fairEnd={fairInfo ? fairInfo.end : ''} />
     </section>
-  {:else if admin}
-    <p class="pz-drive-hint pz-timeline-off">{lang === 'en' ? 'The project schedule becomes available once the client approves the quote.' : 'El cronograma del proyecto se activa cuando el cliente aprueba el presupuesto.'}</p>
   {/if}
 
   <section class="pz-block pz-media-block">

@@ -363,13 +363,11 @@ if ($action === 'del_budget') {
 /* ---------- Cronograma de hitos (30/11/2026) ----------
  * Lo pidió un cliente (31C): fechas previstas e hitos de cada etapa, lo que ya está en
  * curso y los días en que se necesita su opinión o aprobación, todo en un solo sitio.
- * Solo existe con el proyecto aprobado (get_client_project tampoco lo devuelve antes).
+ * Desde el 29/12/2026 también sin aprobar: la página lo enseña como previsión.
  * Se guarda la lista ENTERA de una vez: primero se insertan las filas nuevas y solo si
  * eso sale bien se borran las anteriores, así un fallo a medias no deja el cronograma
  * vacío. No avisa a nadie: los avisos por cambios están apagados (CPX_CHANGE_NOTICES). */
 if ($action === 'save_milestones') {
-	$p = cpx_rows('client_projects?id=eq.' . urlencode($projectId) . '&select=approved');
-	if (empty($p) || empty($p[0]['approved'])) pa_out(array('ok' => false, 'error' => 'not_approved'));
 	$in = json_decode(isset($_POST['milestones']) && is_string($_POST['milestones']) ? $_POST['milestones'] : '', true);
 	if (!is_array($in)) pa_out(array('ok' => false, 'error' => 'bad_json'));
 	if (count($in) > 80) pa_out(array('ok' => false, 'error' => 'too_many'));

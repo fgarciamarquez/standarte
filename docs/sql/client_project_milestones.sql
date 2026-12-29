@@ -4,6 +4,8 @@
 -- Una fila por hito. Solo se muestra con el proyecto aprobado: get_client_project añade
 -- 'milestones' al final (v_result || jsonb_build_object(...)) y devuelve [] si no lo está.
 -- Escribe únicamente ajax_proyecto_admin.php (acción save_milestones) con la service key:
+-- Desde el 29/12/2026 (migración «milestones_visible_before_approval») se devuelve también
+-- sin aprobar; la página lo rotula como previsión.
 -- RLS activada, sin políticas y sin permisos para anon/authenticated.
 
 create table if not exists public.client_project_milestones (
