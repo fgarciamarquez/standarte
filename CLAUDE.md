@@ -70,6 +70,12 @@ Convención actual: **todo cambio de PHP se aplica en ambas copias**. Los ficher
 - El guardián **`check_fair_search`** ya no comprueba la forma del catálogo sino el COMPORTAMIENTO del motor: cada feria debe salir primera por su nombre, entre las 5 primeras por «nombre + ciudad» y por su nombre sin signos, y cada alias debe llevar a su ficha. Verificado que rompe el build si se revierte el motor. Antes daba verde mientras el buscador echaba clientes.
 - **Las búsquedas fallidas se guardan (23/10/2026)**, a petición del usuario. Antes solo se enviaban por correo a `info@standarte.es` y ahí morían. Tabla `fair_search_misses` en Supabase (una fila por fallo; **sin IP ni ningún dato personal**, ni hasheado: la IP solo vive, hasheada, en el fichero temporal del límite por hora). Escribe `ajax_fair_request.php`, que ahora tiene dos topes sobre el mismo recuento por IP —5 correos/hora como siempre y 40 filas/hora, más alto a propósito porque quien busca seis ferias seguidas es justo el que interesa—. Se consulta en **`admin/buscador.php`** (contraseña del panel), que agrupa por consulta normalizada con veces, idiomas y primera/última. La agrupación se hace en PHP y no con una vista de Postgres **a propósito**: una vista no hereda la RLS de su tabla y expondría los datos por PostgREST. SQL de referencia en `docs/sql/fair_search_misses.sql`. Ese registro es la fuente para decidir altas de feria y nuevos `fairAliases`.
 
+## Preguntas a clientes: ninguna se queda sin respuesta (29/12/2026, norma del usuario)
+
+- Cada vez que se le haga una pregunta a un cliente hay que comprobar que la contesta. Al llegar una respuesta suya, cotejarla con TODAS las preguntas pendientes del hilo, decirle al usuario cuáles siguen sin contestar y volver a preguntarlas en el siguiente correo, aunque el cliente solo hable de otra cosa.
+- Motivo: cambian el coste. Un acabado **lacado**, habitual en el sector sanitario, es bastante más caro que un mueble con pintura normal. Un presupuesto hecho sobre supuestos no es definitivo hasta tener acabados (paredes, mobiliario, suelo), lados abiertos, medidas de pantallas, número de stand, plano y altura máxima.
+- Si se presupuesta con un acabado supuesto, decir en el presupuesto cuál es (pintado o lacado), para que el cambio se pueda valorar aparte.
+
 ## Histórico de precios de los proyectos de cliente (29/09/2026)
 
 - Motivo: el 28/09 el usuario pidió el histórico de totales de un proyecto ya borrado (MEERMEAT) y no existía en ningún sitio: el panel sobrescribe los importes y el borrado arrastra las partidas.
