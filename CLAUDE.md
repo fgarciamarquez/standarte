@@ -74,6 +74,7 @@ Convención actual: **todo cambio de PHP se aplica en ambas copias**. Los ficher
 
 - Cada vez que se le haga una pregunta a un cliente hay que comprobar que la contesta. Al llegar una respuesta suya, cotejarla con TODAS las preguntas pendientes del hilo, decirle al usuario cuáles siguen sin contestar y volver a preguntarlas en el siguiente correo, aunque el cliente solo hable de otra cosa.
 - Motivo: cambian el coste. Un acabado **lacado**, habitual en el sector sanitario, es bastante más caro que un mueble con pintura normal. Un presupuesto hecho sobre supuestos no es definitivo hasta tener acabados (paredes, mobiliario, suelo), lados abiertos, medidas de pantallas, número de stand, plano y altura máxima.
+- **Los plazos se dan siempre en días laborables** (30/12/2026, norma del usuario): en correos, propuestas y cronogramas, escribir «X días laborables», nunca «X días» a secas, y descontar los festivos al calcular la fecha.
 - Si se presupuesta con un acabado supuesto, decir en el presupuesto cuál es (pintado o lacado), para que el cambio se pueda valorar aparte.
 
 ## Histórico de precios de los proyectos de cliente (29/09/2026)
