@@ -91,7 +91,7 @@ foreach ($rows as $p) {
 		$sent = false;
 	}
 	if (!$sent) {
-		$sent = @mail(implode(', ', $to), $subject, $html, "MIME-Version: 1.0\r\nContent-type: text/html; charset=UTF-8\r\nFrom: Standarte <info@standarte.es>\r\n");
+		$sent = @mail(implode(', ', $to), $subject, chunk_split(base64_encode($html)), "MIME-Version: 1.0\r\nContent-type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\nFrom: Standarte <info@standarte.es>\r\n");
 	}
 	if ($sent) {
 		cpx_sb('PATCH', 'client_projects?id=eq.' . urlencode($p['id']), array('offer_notice_sent_at' => date('c')));

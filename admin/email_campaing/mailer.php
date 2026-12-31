@@ -81,6 +81,19 @@
  * exactamente igual que antes (mismas cabeceras, mismo cuerpo): las campañas de email
  * marketing, que son el uso principal de este mailer, no cambian en nada.
  */
+/**
+ * Cuerpo HTML en quoted-printable (31/12/2026): líneas de 76 caracteres como mucho.
+ *
+ * Antes iba tal cual (8bit) y los avisos de proyecto son UNA sola línea de más de 1.000
+ * caracteres. SMTP solo admite 998: el servidor parte la línea metiendo un salto y un
+ * espacio donde caiga. En el aviso de visita caía dentro del enlace al proyecto
+ * («proyecto?t[salto]=…») y el botón no abría nada.
+ */
+ function campaign_encode_html_body($html)
+ {
+     return quoted_printable_encode(preg_replace('/\r\n|\r|\n/', "\r\n", (string) $html));
+ }
+
  function campaign_build_raw_message($config, $to, $subject, $html, $attachments = array())
  {
      $fromEmail = $config['from_email'];
@@ -112,17 +125,17 @@
      // Sin adjuntos, la codificación va en la cabecera principal (como siempre). Con
      // adjuntos va en cada parte, así que aquí no debe aparecer.
      if (!$hasAttachments) {
-         array_splice($headers, 3, 0, 'Content-Transfer-Encoding: 8bit');
+         array_splice($headers, 3, 0, 'Content-Transfer-Encoding: quoted-printable');
      }
 
      if (!$hasAttachments) {
-         return implode("\r\n", $headers) . "\r\n\r\n" . $html;
+         return implode("\r\n", $headers) . "\r\n\r\n" . campaign_encode_html_body($html);
      }
 
      $body = '--' . $boundary . "\r\n"
          . "Content-Type: text/html; charset=UTF-8\r\n"
-         . "Content-Transfer-Encoding: 8bit\r\n\r\n"
-         . $html . "\r\n";
+         . "Content-Transfer-Encoding: quoted-printable\r\n\r\n"
+         . campaign_encode_html_body($html) . "\r\n";
 
      foreach ($attachments as $file) {
          $name = isset($file['name']) ? $file['name'] : 'adjunto';

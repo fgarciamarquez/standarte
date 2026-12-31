@@ -101,7 +101,7 @@ foreach ($rows as $p) {
 		$sent = cpx_send_each($cfg, $to, $subject, $html);
 	} catch (Exception $e) { $sent = false; }
 	if (!$sent) {
-		$sent = @mail(implode(', ', $to), $subject, $html, "MIME-Version: 1.0\r\nContent-type: text/html; charset=UTF-8\r\nFrom: Standarte <info@standarte.es>\r\n");
+		$sent = @mail(implode(', ', $to), $subject, chunk_split(base64_encode($html)), "MIME-Version: 1.0\r\nContent-type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\nFrom: Standarte <info@standarte.es>\r\n");
 	}
 	if ($sent) {
 		cpx_sb('PATCH', 'client_projects?id=eq.' . urlencode($p['id']), array('billing_reminder_sent_at' => date('c'), 'billing_reminder_count' => (int) $p['billing_reminder_count'] + 1));

@@ -81,6 +81,6 @@ try {
 	$sent = false;
 }
 if (!$sent) {
-	$sent = @mail(implode(', ', $to), $asunto, $html, "MIME-Version: 1.0\r\nContent-type: text/html; charset=UTF-8\r\nFrom: Standarte <info@standarte.es>\r\n");
+	$sent = @mail(implode(', ', $to), $asunto, chunk_split(base64_encode($html)), "MIME-Version: 1.0\r\nContent-type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\nFrom: Standarte <info@standarte.es>\r\n");
 }
 echo ($sent ? 'Aviso enviado a ' : 'NO se pudo enviar el aviso a ') . implode(', ', $to) . "\n";

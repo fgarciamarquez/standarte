@@ -473,7 +473,7 @@ if (!function_exists('cpx_key')) {
 			$sent = false;
 		}
 		if (!$sent) {
-			$sent = @mail(implode(', ', $to), $subject, $html, "MIME-Version: 1.0\r\nContent-type: text/html; charset=UTF-8\r\nFrom: Standarte <info@standarte.es>\r\n");
+			$sent = @mail(implode(', ', $to), $subject, chunk_split(base64_encode($html)), "MIME-Version: 1.0\r\nContent-type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\nFrom: Standarte <info@standarte.es>\r\n");
 		}
 		return (bool) $sent;
 	}
@@ -578,7 +578,7 @@ if (!function_exists('cpx_key')) {
 			$sent = false;
 		}
 		if (!$sent) {
-			$sent = @mail(implode(', ', $to), $subject, $html, "MIME-Version: 1.0\r\nContent-type: text/html; charset=UTF-8\r\nFrom: Standarte <info@standarte.es>\r\n");
+			$sent = @mail(implode(', ', $to), $subject, chunk_split(base64_encode($html)), "MIME-Version: 1.0\r\nContent-type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\nFrom: Standarte <info@standarte.es>\r\n");
 		}
 		return (bool) $sent;
 	}

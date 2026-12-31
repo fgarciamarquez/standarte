@@ -416,7 +416,7 @@ try {
 	$sent = false;
 }
 if (!$sent) {
-	@mail(implode(', ', $dest), $subject, $html, "MIME-Version: 1.0\r\nContent-type: text/html; charset=UTF-8\r\nFrom: Standarte <info@standarte.es>\r\n");
+	@mail(implode(', ', $dest), $subject, chunk_split(base64_encode($html)), "MIME-Version: 1.0\r\nContent-type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\nFrom: Standarte <info@standarte.es>\r\n");
 }
 
 /* Primer aviso al cliente de que el proyecto está disponible: a partir de aquí salen
